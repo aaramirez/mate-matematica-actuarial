@@ -1,0 +1,11 @@
+# Matemática actuarial
+
+> La matemática de los seguros de personas: demografía y proyecciones de población, la mortalidad como variable aleatoria, tablas y leyes de mortalidad, seguros y rentas vitalicias, primas netas y comerciales, reservas matemáticas, seguros sobre varias vidas, graduación y proyección de la mortalidad, decrementos múltiples y modelos multiestado, financiamiento de pensiones, la medición según NIIF 17 y la proyección de carteras con escenarios económicos.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/mate-matematica-actuarial/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/mate-matematica-actuarial/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/mate-matematica-actuarial/temario.md)
