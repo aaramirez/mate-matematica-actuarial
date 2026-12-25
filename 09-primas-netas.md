@@ -490,3 +490,5 @@ La prima **natural** de un año es el costo de cubrir ese año, $b\,v\,q_{x+t}$,
 - [Solvency II](https://en.wikipedia.org/wiki/Solvency_II) · el régimen europeo de solvencia de las aseguradoras, en inglés
 - [Tablas de mortalidad de la Society of Actuaries](https://mort.soa.org/) · el repositorio público de tablas, con la SULT, en inglés
 - [lifecontingencies](https://cran.r-project.org/package=lifecontingencies) · paquete de R con Axn, axn y otras funciones actuariales, en inglés
+- [Dickson, Hardy y Waters: Actuarial Mathematics for Life Contingent Risks](https://openlibrary.org/works/OL20746120W) · Cambridge University Press, cap. 6: el cálculo de primas con el principio de equivalencia y con la pérdida
+- [Bowers y otros: Actuarial Mathematics](https://openlibrary.org/works/OL19618854W) · Society of Actuaries, cap. 6: las primas netas anuales y su varianza

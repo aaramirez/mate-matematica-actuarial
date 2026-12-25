@@ -517,3 +517,4 @@ La población cambia por tres puertas y la ecuación compensadora $P(t+1)=P(t)+B
 - [Total fertility rate](https://en.wikipedia.org/wiki/Total_fertility_rate) · la TGF, el nivel de reemplazo y los datos por país, en inglés
 - [Age adjustment](https://en.wikipedia.org/wiki/Age_adjustment) · la estandarización por edad directa e indirecta, en inglés
 - [Standardized mortality ratio](https://en.wikipedia.org/wiki/Standardized_mortality_ratio) · la razón observadas entre esperadas, en inglés
+- [Preston, Heuveline y Guillot: Demography, Measuring and Modeling Population Processes](https://www.wiley.com/en-us/Demography%3A+Measuring+and+Modeling+Population+Processes-p-9781557864512) · el texto de referencia de la demografía formal

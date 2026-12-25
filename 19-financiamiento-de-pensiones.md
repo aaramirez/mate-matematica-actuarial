@@ -496,3 +496,6 @@ Un plan de **beneficio definido** promete la pensión (aquí 1,5 % del salario f
 - [Actuarial present value](https://en.wikipedia.org/wiki/Actuarial_present_value) · el valor actual actuarial, en inglés
 - [IAS 19 Employee Benefits](https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/) · la norma contable que exige la unidad de crédito proyectada, en inglés
 - [Actuarial Standards Board: ASOP 4](https://www.actuarialstandardsboard.org/asops/measuring-pension-obligations-and-determining-pension-plan-costs-or-contributions/) · la norma profesional de Estados Unidos para medir obligaciones y costos de pensiones, en inglés
+- [Anderson: Pension Mathematics for Actuaries](https://openlibrary.org/works/OL3100581W) · el texto clásico de los métodos de costeo
+- [Winklevoss: Pension Mathematics with Numerical Illustrations](https://pensionresearchcouncil.wharton.upenn.edu/publications/books/pension-mathematics-with-numerical-illustrations-second-edition/) · University of Pennsylvania Press: la matemática de las pensiones con ejemplos numéricos
+- [Bowers y otros: Actuarial Mathematics](https://openlibrary.org/works/OL19618854W) · Society of Actuaries: los planes de pensiones como una aplicación de los decrementos múltiples

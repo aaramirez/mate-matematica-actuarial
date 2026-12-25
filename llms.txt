@@ -47,4 +47,4 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 
 - [19. Financiamiento de pensiones](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.md)
 - [20. Medición según NIIF 17](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.md)
-- [21. Escenarios y *model points*](https://aaramirez.github.io/mate-matematica-actuarial/21-escenarios-economicos-y-model-points.md)
+- [21. Escenarios y model points](https://aaramirez.github.io/mate-matematica-actuarial/21-escenarios-economicos-y-model-points.md)

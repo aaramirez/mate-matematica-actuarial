@@ -468,3 +468,5 @@ Una persona es una variable aleatoria: su edad de muerte $X$ tiene una función 
 - [lifelines](https://lifelines.readthedocs.io/) · biblioteca de Python para análisis de supervivencia, con ejemplos, en inglés
 - [SymPy: integrales](https://docs.sympy.org/latest/modules/integrals/integrals.html) · la función integrate de la práctica
 - [SciPy: integrate.quad](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.quad.html) · la integración numérica de la práctica
+- [Dickson, Hardy y Waters: Actuarial Mathematics for Life Contingent Risks](https://openlibrary.org/works/OL20746120W) · Cambridge University Press, cap. 2: el tratamiento de la supervivencia y la fuerza de mortalidad de este capítulo
+- [Bowers y otros: Actuarial Mathematics](https://openlibrary.org/works/OL19618854W) · Society of Actuaries, cap. 3: el modelo de supervivencia y la esperanza de vida

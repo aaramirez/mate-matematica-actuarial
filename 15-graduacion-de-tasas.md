@@ -513,3 +513,5 @@ La tasa bruta $d_x/E_x$ es el estimador de máxima verosimilitud de Poisson, con
 - [Gompertz–Makeham law of mortality](https://en.wikipedia.org/wiki/Gompertz%E2%80%93Makeham_law_of_mortality) · la ley de las fórmulas GM, en inglés
 - [Tablas de la Society of Actuaries](https://mort.soa.org/) · el repositorio público de tablas, con la SULT, en inglés
 - [MortalityLaws](https://cran.r-project.org/package=MortalityLaws) · paquete de R que ajusta leyes de mortalidad, en inglés
+- [Eilers y Marx: Flexible smoothing with B-splines and penalties](https://projecteuclid.org/euclid.ss/1038425655) · Statistical Science 11 (1996): el P-spline
+- [Dickson, Hardy y Waters: Actuarial Mathematics for Life Contingent Risks](https://openlibrary.org/works/OL20746120W) · Cambridge University Press: la estimación de modelos de supervivencia

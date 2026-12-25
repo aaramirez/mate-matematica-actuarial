@@ -537,7 +537,7 @@ La matemática detrás de la norma: cómo se mide un grupo de contratos y cómo 
 
 **La idea clave:** NIIF 17 no cambia cuánto gana un contrato, sino cuándo se reconoce: el CSM guarda la ganancia y la libera a medida que se presta el servicio.
 
-### 21. Generadores de escenarios económicos y *model points* para la proyección actuarial
+### 21. Generadores de escenarios económicos y model points para la proyección actuarial
 
 Cómo se proyecta una cartera entera bajo miles de futuros económicos posibles sin que el cálculo tarde una semana.
 

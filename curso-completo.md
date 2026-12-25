@@ -537,7 +537,7 @@ La matemática detrás de la norma: cómo se mide un grupo de contratos y cómo 
 
 **La idea clave:** NIIF 17 no cambia cuánto gana un contrato, sino cuándo se reconoce: el CSM guarda la ganancia y la libera a medida que se presta el servicio.
 
-### 21. Generadores de escenarios económicos y *model points* para la proyección actuarial
+### 21. Generadores de escenarios económicos y model points para la proyección actuarial
 
 Cómo se proyecta una cartera entera bajo miles de futuros económicos posibles sin que el cálculo tarde una semana.
 
@@ -1537,6 +1537,7 @@ La población cambia por tres puertas y la ecuación compensadora $P(t+1)=P(t)+B
 - [Total fertility rate](https://en.wikipedia.org/wiki/Total_fertility_rate) · la TGF, el nivel de reemplazo y los datos por país, en inglés
 - [Age adjustment](https://en.wikipedia.org/wiki/Age_adjustment) · la estandarización por edad directa e indirecta, en inglés
 - [Standardized mortality ratio](https://en.wikipedia.org/wiki/Standardized_mortality_ratio) · la razón observadas entre esperadas, en inglés
+- [Preston, Heuveline y Guillot: Demography, Measuring and Modeling Population Processes](https://www.wiley.com/en-us/Demography%3A+Measuring+and+Modeling+Population+Processes-p-9781557864512) · el texto de referencia de la demografía formal
 
 ---
 
@@ -2473,6 +2474,8 @@ Una persona es una variable aleatoria: su edad de muerte $X$ tiene una función 
 - [lifelines](https://lifelines.readthedocs.io/) · biblioteca de Python para análisis de supervivencia, con ejemplos, en inglés
 - [SymPy: integrales](https://docs.sympy.org/latest/modules/integrals/integrals.html) · la función integrate de la práctica
 - [SciPy: integrate.quad](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.quad.html) · la integración numérica de la práctica
+- [Dickson, Hardy y Waters: Actuarial Mathematics for Life Contingent Risks](https://openlibrary.org/works/OL20746120W) · Cambridge University Press, cap. 2: el tratamiento de la supervivencia y la fuerza de mortalidad de este capítulo
+- [Bowers y otros: Actuarial Mathematics](https://openlibrary.org/works/OL19618854W) · Society of Actuaries, cap. 3: el modelo de supervivencia y la esperanza de vida
 
 ---
 
@@ -5033,6 +5036,8 @@ La prima **natural** de un año es el costo de cubrir ese año, $b\,v\,q_{x+t}$,
 - [Solvency II](https://en.wikipedia.org/wiki/Solvency_II) · el régimen europeo de solvencia de las aseguradoras, en inglés
 - [Tablas de mortalidad de la Society of Actuaries](https://mort.soa.org/) · el repositorio público de tablas, con la SULT, en inglés
 - [lifecontingencies](https://cran.r-project.org/package=lifecontingencies) · paquete de R con Axn, axn y otras funciones actuariales, en inglés
+- [Dickson, Hardy y Waters: Actuarial Mathematics for Life Contingent Risks](https://openlibrary.org/works/OL20746120W) · Cambridge University Press, cap. 6: el cálculo de primas con el principio de equivalencia y con la pérdida
+- [Bowers y otros: Actuarial Mathematics](https://openlibrary.org/works/OL19618854W) · Society of Actuaries, cap. 6: las primas netas anuales y su varianza
 
 ---
 
@@ -8072,6 +8077,8 @@ La tasa bruta $d_x/E_x$ es el estimador de máxima verosimilitud de Poisson, con
 - [Gompertz–Makeham law of mortality](https://en.wikipedia.org/wiki/Gompertz%E2%80%93Makeham_law_of_mortality) · la ley de las fórmulas GM, en inglés
 - [Tablas de la Society of Actuaries](https://mort.soa.org/) · el repositorio público de tablas, con la SULT, en inglés
 - [MortalityLaws](https://cran.r-project.org/package=MortalityLaws) · paquete de R que ajusta leyes de mortalidad, en inglés
+- [Eilers y Marx: Flexible smoothing with B-splines and penalties](https://projecteuclid.org/euclid.ss/1038425655) · Statistical Science 11 (1996): el P-spline
+- [Dickson, Hardy y Waters: Actuarial Mathematics for Life Contingent Risks](https://openlibrary.org/works/OL20746120W) · Cambridge University Press: la estimación de modelos de supervivencia
 
 ---
 
@@ -10071,6 +10078,9 @@ Un plan de **beneficio definido** promete la pensión (aquí 1,5 % del salario f
 - [Actuarial present value](https://en.wikipedia.org/wiki/Actuarial_present_value) · el valor actual actuarial, en inglés
 - [IAS 19 Employee Benefits](https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/) · la norma contable que exige la unidad de crédito proyectada, en inglés
 - [Actuarial Standards Board: ASOP 4](https://www.actuarialstandardsboard.org/asops/measuring-pension-obligations-and-determining-pension-plan-costs-or-contributions/) · la norma profesional de Estados Unidos para medir obligaciones y costos de pensiones, en inglés
+- [Anderson: Pension Mathematics for Actuaries](https://openlibrary.org/works/OL3100581W) · el texto clásico de los métodos de costeo
+- [Winklevoss: Pension Mathematics with Numerical Illustrations](https://pensionresearchcouncil.wharton.upenn.edu/publications/books/pension-mathematics-with-numerical-illustrations-second-edition/) · University of Pennsylvania Press: la matemática de las pensiones con ejemplos numéricos
+- [Bowers y otros: Actuarial Mathematics](https://openlibrary.org/works/OL19618854W) · Society of Actuaries: los planes de pensiones como una aplicación de los decrementos múltiples
 
 ---
 
