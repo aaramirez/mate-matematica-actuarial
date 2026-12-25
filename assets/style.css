@@ -480,3 +480,6 @@ details.pista,details.solucion{margin-top:-8px}
 /* ---- Propio de este curso ---- */
 /* Tabla de contenido: separa cada capítulo */
 [data-page="temario"] .prose h3{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+
+/* Tablas con fórmulas: el MathML oculto de KaTeX es absoluto y, sin esto, escapa del desplazamiento de la tabla en pantallas angostas */
+.tbl{position:relative}

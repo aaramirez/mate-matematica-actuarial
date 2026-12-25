@@ -4,7 +4,7 @@ La matemática de los seguros de personas: demografía y proyecciones de poblaci
 
 **Ver en línea:** https://aaramirez.github.io/mate-matematica-actuarial/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. Curso completo: 21 capítulos con laboratorios interactivos, diagramas y prácticas.
 
 | # | Capítulo |
 |---|---|

@@ -32,8 +32,8 @@ Qué es una población para el demógrafo, de dónde salen los datos y cómo se 
 **Laboratorios**
 
 - Pirámide de población animada: mueve el año y mira la base angostarse y la cima ensancharse
-- Índice de Whipple: concentra edades en los números redondos y mira cómo lo detecta
 - Edad media y mediana: arrastra el tamaño de los grupos de edad y mira moverse las dos medidas y el índice de masculinidad
+- Índice de Whipple: concentra edades en los números redondos y mira cómo lo detecta
 - Transición demográfica: mueve natalidad y mortalidad fase por fase y mira la población acelerarse y luego estabilizarse
 
 **Prácticas**
@@ -55,9 +55,9 @@ Las tasas que miden cada componente y la ecuación que los suma.
 
 **Laboratorios**
 
-- Estandarización directa: compara la mortalidad de dos poblaciones con estructuras de edad distintas antes y después de estandarizar
 - Ecuación compensadora: ajusta nacimientos, defunciones y saldo migratorio y mira cuadrar la población del año siguiente
 - Fecundidad por edad: arrastra las barras de las tasas por edad y mira la tasa global de fecundidad y la neta de reproducción
+- Estandarización directa: compara la mortalidad de dos poblaciones con estructuras de edad distintas antes y después de estandarizar
 - Mortalidad infantil: reparte las muertes del primer año por edad en días y mira separarse la componente endógena de la exógena
 
 **Prácticas**
@@ -79,8 +79,8 @@ De los modelos de crecimiento simples al método de componentes y la matriz de L
 **Laboratorios**
 
 - Ajusta las curvas aritmética, exponencial y logística a una serie de censos y mira cuánto divergen sus proyecciones
-- Matriz de Leslie: cambia fecundidad y supervivencia y mira la pirámide converger a una forma estable
 - Proyección por componentes paso a paso: envejece cada cohorte cinco años, aplica la supervivencia y agrega los nacimientos
+- Matriz de Leslie: cambia fecundidad y supervivencia y mira la pirámide converger a una forma estable
 - El valor propio dominante: aplica la matriz de Leslie una y otra vez y mira el cociente entre poblaciones sucesivas converger a λ
 
 **Prácticas**
@@ -130,8 +130,8 @@ La tabla como resumen de una cohorte, cómo se construye y cómo se interpola en
 **Laboratorios**
 
 - Diagrama de Lexis: marca un evento y mira a qué edad, año y cohorte pertenece
-- Entre dos edades enteras, compara ₜpₓ bajo los tres supuestos de interpolación
 - Construye la tabla: introduce las tasas centrales y mira derivarse qₓ, lₓ, dₓ, Lₓ, Tₓ y eₓ columna por columna
+- Entre dos edades enteras, compara ₜpₓ bajo los tres supuestos de interpolación
 - Selecta y última: mueve los años transcurridos desde la selección y mira qₓ unirse a la tabla última
 
 **Prácticas**
@@ -153,8 +153,8 @@ De Moivre, Gompertz, Makeham y Weibull, y las poblaciones estacionaria y estable
 **Laboratorios**
 
 - Arrastra los parámetros de Gompertz y Makeham sobre los log qₓ de una tabla real y busca el mejor ajuste
-- Población estacionaria: mira por qué su pirámide tiene la forma de la columna lₓ
 - Cuatro leyes lado a lado: mueve la edad y compara μₓ y la supervivencia de De Moivre, Gompertz, Makeham y Weibull
+- Población estacionaria: mira por qué su pirámide tiene la forma de la columna lₓ
 - Población estable de Lotka: cambia la tasa intrínseca y mira la pirámide estable rejuvenecer o envejecer
 
 **Prácticas**
@@ -184,8 +184,8 @@ El valor actual actuarial como esperanza de un valor actual aleatorio, seguro po
 
 - Elige el tipo de seguro y mira la distribución de Z, su media y su desviación estándar
 - Mueve la tasa de interés y mira cuánto baja la prima única de un vitalicio frente a un temporal
-- Funciones conmutativas: arma Mₓ y Dₓ desde la tabla y mira la prima única salir como un cociente
 - Discreto frente a continuo: compara A y Ā en una gráfica y comprueba la relación i/δ bajo distribución uniforme de muertes
+- Funciones conmutativas: arma Mₓ y Dₓ desde la tabla y mira la prima única salir como un cociente
 - Una cartera simulada: con semilla, simula mil asegurados y mira el promedio de Z acercarse a la prima única
 
 **Prácticas**
@@ -208,9 +208,9 @@ Pagos mientras la persona vive: anticipadas, vencidas, fraccionadas, continuas, 
 
 **Laboratorios**
 
-- Mueve la edad de jubilación y mira el valor de la renta y el capital que hace falta para comprarla
 - A = 1 − d ä: mueve la tasa y la edad y mira las dos piezas sumar siempre uno
 - Woolhouse: cambia m y compara la renta fraccionada exacta con la aproximación
+- Mueve la edad de jubilación y mira el valor de la renta y el capital que hace falta para comprarla
 - Renta garantizada: agrega años ciertos y mira cuánto encarecen la renta según la edad
 
 **Prácticas**
@@ -234,8 +234,8 @@ El principio de equivalencia, las primas anuales y la variable pérdida con su r
 **Laboratorios**
 
 - Prima natural frente a nivelada: mira el excedente de los primeros años y quién lo financia después
-- Distribución de la pérdida L de un vitalicio: mueve la prima y mira la probabilidad de pérdida
 - Principio de equivalencia en una balanza: ajusta la prima hasta igualar el valor actual de primas y de beneficios
+- Distribución de la pérdida L de un vitalicio: mueve la prima y mira la probabilidad de pérdida
 - Prima por percentil: elige la probabilidad de pérdida aceptable y mira la prima subir sobre la de equivalencia
 
 **Prácticas**
@@ -260,9 +260,9 @@ Prospectiva, retrospectiva y por recurrencia, la ecuación de Thiele y el teorem
 **Laboratorios**
 
 - Mira la reserva de un mixto, de un vitalicio y de un temporal crecer o volver a cero a lo largo de la póliza
-- Thiele en vivo: resuelve la ecuación diferencial hacia atrás y compárala con la fórmula prospectiva
 - Fackler paso a paso: separa cada prima en ahorro y riesgo y mira la reserva avanzar un año
-- Contraejemplo: con una cobertura creciente, mira cuándo aparece una reserva negativa y qué la produce
+- Contraejemplo: cambia la pendiente de la cobertura (creciente, o decreciente como la del desgravamen) y mira cuándo aparece una reserva negativa y qué la produce
+- Thiele en vivo: resuelve la ecuación diferencial hacia atrás y compárala con la fórmula prospectiva
 
 **Prácticas**
 
@@ -283,9 +283,9 @@ Los gastos y recargos, lo que se devuelve al cancelar y cómo se ajusta la reser
 
 **Laboratorios**
 
-- Mueve los gastos iniciales y mira la reserva zillmerizada volverse negativa en los primeros años
-- Cancela una póliza en el año que elijas y compara rescate, saldado y prorrogado
 - Recargos: mueve los gastos de adquisición, de administración y de cobranza y mira la prima comercial armarse sobre la neta
+- Cancela una póliza en el año que elijas y compara rescate, saldado y prorrogado
+- Mueve los gastos iniciales y mira la reserva zillmerizada volverse negativa en los primeros años
 - Zillmer frente a comisionados: compara las dos reservas modificadas año a año sobre la misma póliza
 
 **Prácticas**
@@ -313,9 +313,9 @@ El estado conjunto y el del último sobreviviente, sus seguros, rentas, primas y
 **Laboratorios**
 
 - Una pareja de 60 y 65 años: mira las supervivencias individual, conjunta y del último sobreviviente en la misma gráfica
-- Con Gompertz, mueve las edades y mira la edad equivalente de una sola vida
-- Schuette-Nesbitt: elige k y n y mira armarse con la fórmula la probabilidad de que al menos k sigan vivos
 - Conjunto y último sobreviviente: mueve las edades y comprueba que sus primas únicas suman lo mismo que las de las dos vidas por separado
+- Schuette-Nesbitt: elige k y n y mira armarse con la fórmula la probabilidad de que al menos k sigan vivos
+- Con Gompertz, mueve las edades y mira la edad equivalente de una sola vida
 
 **Prácticas**
 
@@ -336,8 +336,8 @@ Seguros que pagan solo si las muertes ocurren en cierto orden.
 **Laboratorios**
 
 - Mueve las edades de dos personas y mira la probabilidad de que cada una muera primero
-- Contingencia compuesta: elige un orden de tres muertes y mira su probabilidad junto a una simulación con semilla
 - Término cierto: limita la contingencia a n años y mira cómo cambia la probabilidad
+- Contingencia compuesta: elige un orden de tres muertes y mira su probabilidad junto a una simulación con semilla
 - Seguro sobre una contingencia: mueve la tasa y mira la prima única de pagar solo si x muere antes que y
 
 **Prácticas**
@@ -388,8 +388,8 @@ Cómo pasar de tasas observadas, ruidosas y con huecos, a una tabla suave que si
 
 **Laboratorios**
 
-- Whittaker-Henderson: mueve λ y el orden de las diferencias y mira la curva pasar de copiar el ruido a volverse una recta
 - Tasas brutas con poca exposición: reduce el tamaño de la cartera simulada y mira crecer las bandas de confianza de cada qₓ
+- Whittaker-Henderson: mueve λ y el orden de las diferencias y mira la curva pasar de copiar el ruido a volverse una recta
 - Gompertz-Makeham por máxima verosimilitud: arrastra los parámetros, mira la log-verosimilitud y compárala con el óptimo
 - Pruebas de bondad: elige una graduación y mira las desviaciones estandarizadas, sus signos y sus rachas; encuentra la que pasa todas
 - Contraejemplo: una graduación con chi cuadrado excelente que falla la prueba de rachas porque queda siempre por debajo en las edades altas
@@ -442,9 +442,9 @@ Cuando una póliza o un afiliado puede salir por varias causas que compiten entr
 **Laboratorios**
 
 - Tres salidas en competencia: mueve las fuerzas de muerte, invalidez y caducidad y mira repartirse la cohorte en el tiempo
+- Contraejemplo: suma sin cuidado las q de decremento único y mira la probabilidad total pasar de uno a edades altas
 - De simple a múltiple: elige el supuesto (uniforme o fuerza constante) y compara las probabilidades absolutas que resultan
 - Caducidad y prima: sube la tasa de caída de los primeros años y mira qué pasa con la prima de un temporal y con la ganancia del asegurador
-- Contraejemplo: suma sin cuidado las q de decremento único y mira la probabilidad total pasar de uno a edades altas
 
 **Prácticas**
 
@@ -525,10 +525,10 @@ La matemática detrás de la norma: cómo se mide un grupo de contratos y cómo 
 
 **Laboratorios**
 
+- Ajuste por riesgo: compara costo de capital y percentil y mira el nivel de confianza equivalente
 - Medición inicial: mueve la prima, los flujos esperados y el ajuste por riesgo y mira el CSM aparecer o el contrato volverse oneroso
 - Liberación del CSM: recorre los años de un grupo de temporales y mira el CSM consumirse según las unidades de cobertura
 - Cambio de supuestos: sube la mortalidad a mitad de la vida del grupo y mira el CSM absorber el cambio hasta agotarse
-- Ajuste por riesgo: compara costo de capital y percentil y mira el nivel de confianza equivalente
 - Asignación de primas frente a modelo general: en una cobertura de un año, compara el pasivo y la ganancia mes a mes
 
 **Prácticas**
