@@ -65,7 +65,7 @@ $$
 \begin{aligned}\int_0^\infty l_{x+t}\,dt&=\sum_{k\ge0}\int_k^{k+1}l_{x+t}\,dt\\ &=\sum_{k\ge0}L_{x+k}.\end{aligned}
 $$
 
-(4) Como ${}_tp_x=l_{x+t}/l_x$ para todo $t$, $\int_0^\infty{}_tp_x\,dt=T_x/l_x$. $\blacksquare$
+(4) Como ${}_tp_x=l_{x+t}/l_x$ para todo $t$, $\int_0^\infty{}_tp_x\,dt=T_x/l_x$.
 
 ∎
 
@@ -124,7 +124,7 @@ Un **evento** (una muerte, un cumpleaños, el inicio de una póliza) es un punto
 
 **Proposición 5.7** (los dos triángulos de un cuadrado). Sea un evento en $(t,x)$ con año de calendario $Y=\lfloor t\rfloor$, edad al último cumpleaños $a=\lfloor x\rfloor$ y cohorte $c=\lfloor t-x\rfloor$. Entonces $c\in\{Y-a-1,\;Y-a\}$, y $c=Y-a-1$ si y solo si $t-Y<x-a$, es decir, si la persona todavía no ha cumplido años en el año $Y$.
 
-**Demostración · [Proposición 5.7](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-triangulos).** Como $Y\le t<Y+1$ y $a\le x<a+1$, el nacimiento $b=t-x$ cumple $Y-a-1<b<Y-a+1$, de modo que $\lfloor b\rfloor$ es $Y-a-1$ o $Y-a$. Se tiene $b=(Y-a)+(t-Y)-(x-a)$, así que $b<Y-a$ si y solo si $t-Y<x-a$; en ese caso $\lfloor b\rfloor=Y-a-1$, y en el otro, $Y-a$. Geométricamente, la diagonal $b=Y-a$ del cuadrado $[Y,Y+1)\times[a,a+1)$ lo parte en un triángulo superior (cohorte $Y-a-1$) y uno inferior (cohorte $Y-a$). $\blacksquare$
+**Demostración · [Proposición 5.7](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-triangulos).** Como $Y\le t<Y+1$ y $a\le x<a+1$, el nacimiento $b=t-x$ cumple $Y-a-1<b<Y-a+1$, de modo que $\lfloor b\rfloor$ es $Y-a-1$ o $Y-a$. Se tiene $b=(Y-a)+(t-Y)-(x-a)$, así que $b<Y-a$ si y solo si $t-Y<x-a$; en ese caso $\lfloor b\rfloor=Y-a-1$, y en el otro, $Y-a$. Geométricamente, la diagonal $b=Y-a$ del cuadrado $[Y,Y+1)\times[a,a+1)$ lo parte en un triángulo superior (cohorte $Y-a-1$) y uno inferior (cohorte $Y-a$).
 
 ∎
 
@@ -160,7 +160,7 @@ $$
 \begin{aligned}q_x&=\frac{m_x}{1+(1-a_x)\,m_x},\\ m_x&=\frac{q_x}{1-(1-a_x)\,q_x}.\end{aligned}\tag{5.2}
 $$
 
-**Demostración · [Proposición 5.8](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-qm).** Como $\frac{d}{dt}l_{x+t}=-l_{x+t}\mu_{x+t}$, integrando por partes, $L_x=\int_0^1l_{x+t}dt=\big[t\,l_{x+t}\big]_0^1+\int_0^1t\,l_{x+t}\mu_{x+t}dt=l_{x+1}+a_xd_x$. Con $l_{x+1}=l_x-d_x$ queda $L_x=l_x-(1-a_x)d_x$, y al dividir entre $l_x$, $L_x/l_x=1-(1-a_x)q_x$. Como $m_x=d_x/L_x=q_x\,l_x/L_x$, resulta $m_x=q_x/[1-(1-a_x)q_x]$. Despejando, $m_x\,[1-(1-a_x)q_x]=q_x$ da $m_x=q_x\,[1+(1-a_x)m_x]$, y de ahí la primera fórmula. $\blacksquare$
+**Demostración · [Proposición 5.8](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-qm).** Como $\frac{d}{dt}l_{x+t}=-l_{x+t}\mu_{x+t}$, integrando por partes, $L_x=\int_0^1l_{x+t}dt=\big[t\,l_{x+t}\big]_0^1+\int_0^1t\,l_{x+t}\mu_{x+t}dt=l_{x+1}+a_xd_x$. Con $l_{x+1}=l_x-d_x$ queda $L_x=l_x-(1-a_x)d_x$, y al dividir entre $l_x$, $L_x/l_x=1-(1-a_x)q_x$. Como $m_x=d_x/L_x=q_x\,l_x/L_x$, resulta $m_x=q_x/[1-(1-a_x)q_x]$. Despejando, $m_x\,[1-(1-a_x)q_x]=q_x$ da $m_x=q_x\,[1+(1-a_x)m_x]$, y de ahí la primera fórmula.
 
 ∎
 
@@ -309,7 +309,7 @@ Una tabla de números da $l_x$ solo para $x$ entero. Pero hay pagos mensuales, p
 - **fuerza constante:** ${}_tp_x=p_x^{\,t}$ y $\mu_{x+t}=-\ln p_x$, constante;
 - **Balducci:** ${}_tp_x=\dfrac{p_x}{1-(1-t)\,q_x}$ y $\mu_{x+t}=\dfrac{q_x}{1-(1-t)\,q_x}$, decreciente en $t$.
 
-**Demostración · [Teorema 5.10](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-formulas).** **DUM.** ${}_tp_x=1-{}_tq_x=1-tq_x$, y $\mu_{x+t}=-\frac{d}{dt}\ln{}_tp_x=q_x/(1-tq_x)$, que crece con $t$ porque el denominador baja. **Fuerza constante.** Con $\mu_{x+s}=\mu$, ${}_tp_x=\exp(-\int_0^t\mu\,ds)=e^{-\mu t}$; en $t=1$, $p_x=e^{-\mu}$, así que $\mu=-\ln p_x$ y ${}_tp_x=p_x^t$. **Balducci.** Supón que $1/l_{x+s}$ es lineal: $1/l_{x+s}=(1-s)/l_x+s/l_{x+1}$. Entonces $l_{x+1}/l_{x+s}=(1-s)p_x+s=1-(1-s)q_x$, que equivale a ${}_{1-s}q_{x+s}=(1-s)q_x$ (la definición, de ida y de vuelta). Entonces $l_x/l_{x+t}=(1-t)+t/p_x$, y ${}_tp_x=l_{x+t}/l_x=1\big/\big[(1-t)+t/p_x\big]=p_x/[(1-t)p_x+t]=p_x/[1-(1-t)q_x]$. Su fuerza es $\mu_{x+t}=\frac{d}{dt}\ln[(1-t)p_x+t]=q_x/[1-(1-t)q_x]$, que **decrece** en $t$. $\blacksquare$
+**Demostración · [Teorema 5.10](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-formulas).** **DUM.** ${}_tp_x=1-{}_tq_x=1-tq_x$, y $\mu_{x+t}=-\frac{d}{dt}\ln{}_tp_x=q_x/(1-tq_x)$, que crece con $t$ porque el denominador baja. **Fuerza constante.** Con $\mu_{x+s}=\mu$, ${}_tp_x=\exp(-\int_0^t\mu\,ds)=e^{-\mu t}$; en $t=1$, $p_x=e^{-\mu}$, así que $\mu=-\ln p_x$ y ${}_tp_x=p_x^t$. **Balducci.** Supón que $1/l_{x+s}$ es lineal: $1/l_{x+s}=(1-s)/l_x+s/l_{x+1}$. Entonces $l_{x+1}/l_{x+s}=(1-s)p_x+s=1-(1-s)q_x$, que equivale a ${}_{1-s}q_{x+s}=(1-s)q_x$ (la definición, de ida y de vuelta). Entonces $l_x/l_{x+t}=(1-t)+t/p_x$, y ${}_tp_x=l_{x+t}/l_x=1\big/\big[(1-t)+t/p_x\big]=p_x/[(1-t)p_x+t]=p_x/[1-(1-t)q_x]$. Su fuerza es $\mu_{x+t}=\frac{d}{dt}\ln[(1-t)p_x+t]=q_x/[1-(1-t)q_x]$, que **decrece** en $t$.
 
 ∎
 
@@ -319,7 +319,7 @@ Observa la consecuencia de Balducci: la fuerza de mortalidad **baja** dentro del
 
 **Proposición 5.11** (orden de los tres supuestos). Para $0<t<1$ y $0<q_x<1$: $\;1-tq_x\;\ge\;p_x^{\,t}\;\ge\;\dfrac{p_x}{1-(1-t)q_x}$, con igualdades solo si $t=0$ o $t=1$.
 
-**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-orden).** Para $0<s<1$ la función $u\mapsto u^s$ es cóncava, así que queda bajo su tangente en $u=1$: $u^s\le1+s(u-1)$. Con $u=p_x=1-q_x$, $p_x^s\le1-sq_x$. Con $s=t$ sale la primera desigualdad. Con $s=1-t$, $p_x^{1-t}\le1-(1-t)q_x$, y dividiendo $p_x$ entre cada lado, $p_x^t=p_x/p_x^{1-t}\ge p_x/[1-(1-t)q_x]$, la segunda. La concavidad es estricta, así que las igualdades solo ocurren en los extremos. $\blacksquare$
+**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-orden).** Para $0<s<1$ la función $u\mapsto u^s$ es cóncava, así que queda bajo su tangente en $u=1$: $u^s\le1+s(u-1)$. Con $u=p_x=1-q_x$, $p_x^s\le1-sq_x$. Con $s=t$ sale la primera desigualdad. Con $s=1-t$, $p_x^{1-t}\le1-(1-t)q_x$, y dividiendo $p_x$ entre cada lado, $p_x^t=p_x/p_x^{1-t}\ge p_x/[1-(1-t)q_x]$, la segunda. La concavidad es estricta, así que las igualdades solo ocurren en los extremos.
 
 ∎
 
@@ -340,13 +340,13 @@ Otra limitación: a los 80 años la probabilidad exacta de morir es $0{,}015991$
 
 **Teorema 5.12** (DUM y la parte fraccionaria de la vida futura). Sea $K_x=\lfloor T_x\rfloor$ la vida futura entera y $U_x=T_x-K_x$ su parte fraccionaria. Se cumple la DUM en todos los años de edad si y solo si $U_x$ es uniforme en $(0,1)$ e independiente de $K_x$.
 
-**Demostración · [Teorema 5.12](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-sk).** Para $k\ge0$ y $0\le s<1$, $P(K_x=k,\,U_x\le s)=P(k\le T_x\le k+s)={}_kp_x\,{}_sq_{x+k}$. Bajo la DUM, ${}_sq_{x+k}=s\,q_{x+k}$, y como $P(K_x=k)={}_kp_x\,q_{x+k}$, resulta $P(K_x=k,U_x\le s)=s\,P(K_x=k)$ para todo $k$: dado $K_x=k$, $U_x$ es uniforme, y como la distribución condicional no depende de $k$, es independiente de $K_x$. Recíprocamente, si $U_x$ es uniforme e independiente de $K_x$, $P(K_x=k,U_x\le s)=s\,P(K_x=k)$ y dividiendo entre ${}_kp_x$ se obtiene ${}_sq_{x+k}=s\,q_{x+k}$. $\blacksquare$
+**Demostración · [Teorema 5.12](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-sk).** Para $k\ge0$ y $0\le s<1$, $P(K_x=k,\,U_x\le s)=P(k\le T_x\le k+s)={}_kp_x\,{}_sq_{x+k}$. Bajo la DUM, ${}_sq_{x+k}=s\,q_{x+k}$, y como $P(K_x=k)={}_kp_x\,q_{x+k}$, resulta $P(K_x=k,U_x\le s)=s\,P(K_x=k)$ para todo $k$: dado $K_x=k$, $U_x$ es uniforme, y como la distribución condicional no depende de $k$, es independiente de $K_x$. Recíprocamente, si $U_x$ es uniforme e independiente de $K_x$, $P(K_x=k,U_x\le s)=s\,P(K_x=k)$ y dividiendo entre ${}_kp_x$ se obtiene ${}_sq_{x+k}=s\,q_{x+k}$.
 
 ∎
 
 **Corolario 5.13** (consecuencias exactas de la DUM). Bajo la DUM, $L_x=l_x-\tfrac12d_x$, $m_x=q_x/(1-\tfrac12q_x)$ y $\mathring e_x=e_x+\tfrac12$ (con $e_x=\sum_{k\ge1}{}_kp_x$ la esperanza abreviada del [cap. 4](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html)).
 
-**Demostración · [Corolario 5.13](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-dum).** Con $l_{x+t}=l_x-t\,d_x$, $L_x=\int_0^1(l_x-t\,d_x)dt=l_x-\tfrac12d_x$ y $m_x=d_x/L_x=q_x/(1-\tfrac12q_x)$ (es [(5.2)](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#eq:mact05-qm) con $a_x=\tfrac12$). Luego $T_x=\sum_{k\ge0}(l_{x+k}-\tfrac12d_{x+k})=\sum_{k\ge0}l_{x+k}-\tfrac12l_x$, porque $\sum_{k\ge0}d_{x+k}=l_x$; dividiendo entre $l_x$, $\mathring e_x=1+e_x-\tfrac12=e_x+\tfrac12$. $\blacksquare$
+**Demostración · [Corolario 5.13](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-dum).** Con $l_{x+t}=l_x-t\,d_x$, $L_x=\int_0^1(l_x-t\,d_x)dt=l_x-\tfrac12d_x$ y $m_x=d_x/L_x=q_x/(1-\tfrac12q_x)$ (es [(5.2)](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#eq:mact05-qm) con $a_x=\tfrac12$). Luego $T_x=\sum_{k\ge0}(l_{x+k}-\tfrac12d_{x+k})=\sum_{k\ge0}l_{x+k}-\tfrac12l_x$, porque $\sum_{k\ge0}d_{x+k}=l_x$; dividiendo entre $l_x$, $\mathring e_x=1+e_x-\tfrac12=e_x+\tfrac12$.
 
 ∎
 
@@ -382,7 +382,7 @@ La tabla se lee por **filas** (la historia de alguien seleccionado a la edad $[x
 
 **Proposición 5.15** (supervivencia con tabla selecta). Con período de selección $r=2$: ${}_2p_{[x]}=(1-q_{[x]})(1-q_{[x]+1})$ y, para $n\ge2$, ${}_np_{[x]}={}_2p_{[x]}\;{}_{n-2}p_{x+2}$.
 
-**Demostración · [Proposición 5.15](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-selsup).** La supervivencia a dos años es el producto de sobrevivir al primer año y, sabiendo eso, al segundo. A partir de los dos años la persona ya está en la tabla última, y la supervivencia de $n-2$ años a la edad alcanzada $x+2$ es ${}_{n-2}p_{x+2}$ por el mismo argumento, de modo que el producto da ${}_np_{[x]}$. $\blacksquare$
+**Demostración · [Proposición 5.15](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-selsup).** La supervivencia a dos años es el producto de sobrevivir al primer año y, sabiendo eso, al segundo. A partir de los dos años la persona ya está en la tabla última, y la supervivencia de $n-2$ años a la edad alcanzada $x+2$ es ${}_{n-2}p_{x+2}$ por el mismo argumento, de modo que el producto da ${}_np_{[x]}$.
 
 ∎
 

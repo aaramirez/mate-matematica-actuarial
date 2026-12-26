@@ -53,7 +53,7 @@ $$
 S_x(t)=P(T_x>t)=\frac{S_0(x+t)}{S_0(x)}.\tag{4.2}
 $$
 
-**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-cond).** Por definición, $T_x>t$ significa $X>x+t$ dado que $X>x$. Como $\{X>x+t\}\subset\{X>x\}$ (si se supera $x+t$, se superó $x$), $P(T_x>t)=P(X>x+t\mid X>x)=P(X>x+t)/P(X>x)=S_0(x+t)/S_0(x)$. $\blacksquare$
+**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-cond).** Por definición, $T_x>t$ significa $X>x+t$ dado que $X>x$. Como $\{X>x+t\}\subset\{X>x\}$ (si se supera $x+t$, se superó $x$), $P(T_x>t)=P(X>x+t\mid X>x)=P(X>x+t)/P(X>x)=S_0(x+t)/S_0(x)$.
 
 ∎
 
@@ -98,7 +98,7 @@ $$
 {}_{s+t}p_x={}_sp_x\cdot{}_tp_{x+s},\qquad{}_{t|u}q_x={}_tp_x\cdot{}_uq_{x+t}.\tag{4.3}
 $$
 
-**Demostración · [Proposición 4.5](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-cadena).** Por [(4.2)](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#eq:mact04-sx), ${}_{s+t}p_x=S_0(x+s+t)/S_0(x)$. Multiplicando y dividiendo por $S_0(x+s)$, ${}_{s+t}p_x=\dfrac{S_0(x+s)}{S_0(x)}\cdot\dfrac{S_0(x+s+t)}{S_0(x+s)}={}_sp_x\,{}_tp_{x+s}$. Para la segunda, ${}_{t|u}q_x={}_tp_x-{}_{t+u}p_x={}_tp_x\,(1-{}_up_{x+t})$, por la primera con $s=t$, $t=u$. $\blacksquare$
+**Demostración · [Proposición 4.5](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-cadena).** Por [(4.2)](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#eq:mact04-sx), ${}_{s+t}p_x=S_0(x+s+t)/S_0(x)$. Multiplicando y dividiendo por $S_0(x+s)$, ${}_{s+t}p_x=\dfrac{S_0(x+s)}{S_0(x)}\cdot\dfrac{S_0(x+s+t)}{S_0(x+s)}={}_sp_x\,{}_tp_{x+s}$. Para la segunda, ${}_{t|u}q_x={}_tp_x-{}_{t+u}p_x={}_tp_x\,(1-{}_up_{x+t})$, por la primera con $s=t$, $t=u$.
 
 ∎
 
@@ -134,7 +134,7 @@ $$
 g'(t)=\frac{S_0'(x+t)}{S_0(x+t)}=-\mu_{x+t}.
 $$
 
-Se integra de $0$ a $t$ con $g(0)=\ln S_x(0)=\ln1=0$: $g(t)=-\int_0^t\mu_{x+s}\,ds$, y tomando la exponencial se tiene la primera fórmula. Para la segunda, $f_x(t)=-S_x'(t)=-\dfrac{d}{dt}\,{}_tp_x$ y, como $\dfrac{d}{dt}\,{}_tp_x={}_tp_x\,g'(t)=-{}_tp_x\,\mu_{x+t}$, resulta $f_x(t)={}_tp_x\,\mu_{x+t}$. $\blacksquare$
+Se integra de $0$ a $t$ con $g(0)=\ln S_x(0)=\ln1=0$: $g(t)=-\int_0^t\mu_{x+s}\,ds$, y tomando la exponencial se tiene la primera fórmula. Para la segunda, $f_x(t)=-S_x'(t)=-\dfrac{d}{dt}\,{}_tp_x$ y, como $\dfrac{d}{dt}\,{}_tp_x={}_tp_x\,g'(t)=-{}_tp_x\,\mu_{x+t}$, resulta $f_x(t)={}_tp_x\,\mu_{x+t}$.
 
 ∎
 
@@ -188,7 +188,7 @@ $$
 \int_0^R t\,f_x(t)\,dt=\bigl[-t\,S_x(t)\bigr]_0^R+\int_0^RS_x(t)\,dt=-R\,S_x(R)+\int_0^RS_x(t)\,dt.
 $$
 
-Si $R\,S_x(R)\to0$, al hacer $R\to\infty$ queda $\mathring e_x=\int_0^\infty{}_tp_x\,dt$. La segunda fórmula se obtiene igual con $E[T_x^2]=\int_0^\infty t^2f_x(t)\,dt=\int_0^\infty2t\,S_x(t)\,dt$, por partes con $u=t^2$ (el término de borde $R^2S_x(R)$ tiende a cero por la hipótesis). $\blacksquare$
+Si $R\,S_x(R)\to0$, al hacer $R\to\infty$ queda $\mathring e_x=\int_0^\infty{}_tp_x\,dt$. La segunda fórmula se obtiene igual con $E[T_x^2]=\int_0^\infty t^2f_x(t)\,dt=\int_0^\infty2t\,S_x(t)\,dt$, por partes con $u=t^2$ (el término de borde $R^2S_x(R)$ tiende a cero por la hipótesis).
 
 ∎
 
@@ -204,7 +204,7 @@ la suma de las alturas de la curva de supervivencia en los años enteros: las **
 
 **Proposición 4.11** (la esperanza completa es la abreviada más un medio). Si las muertes dentro de cada año se reparten uniformemente (**DUM**, *uniform distribution of deaths*, distribución uniforme de muertes, que el [cap. 5](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html) estudia: ${}_{k+s}p_x$ es lineal en $s$ entre dos edades enteras), entonces $\mathring e_x=e_x+\tfrac12$.
 
-**Demostración · [Proposición 4.11](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-medio).** Se parte la integral de [(4.8)](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#eq:mact04-e) por años: $\mathring e_x=\sum_{k=0}^\infty\int_k^{k+1}{}_tp_x\,dt$. Con ${}_tp_x$ lineal entre $k$ y $k+1$, cada integral es el área de un trapecio, $\tfrac12({}_kp_x+{}_{k+1}p_x)$. Sumando, $\mathring e_x=\tfrac12\sum_{k\ge0}{}_kp_x+\tfrac12\sum_{k\ge0}{}_{k+1}p_x=\tfrac12(1+e_x)+\tfrac12e_x=e_x+\tfrac12$, porque ${}_0p_x=1$. $\blacksquare$
+**Demostración · [Proposición 4.11](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-medio).** Se parte la integral de [(4.8)](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#eq:mact04-e) por años: $\mathring e_x=\sum_{k=0}^\infty\int_k^{k+1}{}_tp_x\,dt$. Con ${}_tp_x$ lineal entre $k$ y $k+1$, cada integral es el área de un trapecio, $\tfrac12({}_kp_x+{}_{k+1}p_x)$. Sumando, $\mathring e_x=\tfrac12\sum_{k\ge0}{}_kp_x+\tfrac12\sum_{k\ge0}{}_{k+1}p_x=\tfrac12(1+e_x)+\tfrac12e_x=e_x+\tfrac12$, porque ${}_0p_x=1$.
 
 ∎
 

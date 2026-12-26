@@ -43,7 +43,7 @@ $$
 \ddot a_{x|y}=\ddot a_y-\ddot a_{xy}.\tag{14.2}
 $$
 
-**Demostración · [Teorema 14.3](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-basica).** Para cada $k\ge1$, si $y$ vive en $k$ ($T_y\ge k$), o bien $x$ ya murió ($T_x<k$) o bien sigue vivo ($T_x\ge k$), y no hay otra opción. Por eso $\mathbf 1_{\{T_x<k\le T_y\}}=\mathbf 1_{\{k\le T_y\}}-\mathbf 1_{\{k\le T_x\wedge T_y\}}$, y como el término $k=0$ de las dos rentas es 1 (ambas viven en el origen), se cancela. Se toma la esperanza: $E[\mathbf 1_{\{k\le T_y\}}]={}_kp_y$ y $E[\mathbf 1_{\{k\le T_x\wedge T_y\}}]={}_kp_{xy}$. Entonces $\ddot a_{x|y}=\sum_{k\ge1}v^k({}_kp_y-{}_kp_{xy})=\ddot a_y-\ddot a_{xy}$. $\blacksquare$
+**Demostración · [Teorema 14.3](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-basica).** Para cada $k\ge1$, si $y$ vive en $k$ ($T_y\ge k$), o bien $x$ ya murió ($T_x<k$) o bien sigue vivo ($T_x\ge k$), y no hay otra opción. Por eso $\mathbf 1_{\{T_x<k\le T_y\}}=\mathbf 1_{\{k\le T_y\}}-\mathbf 1_{\{k\le T_x\wedge T_y\}}$, y como el término $k=0$ de las dos rentas es 1 (ambas viven en el origen), se cancela. Se toma la esperanza: $E[\mathbf 1_{\{k\le T_y\}}]={}_kp_y$ y $E[\mathbf 1_{\{k\le T_x\wedge T_y\}}]={}_kp_{xy}$. Entonces $\ddot a_{x|y}=\sum_{k\ge1}v^k({}_kp_y-{}_kp_{xy})=\ddot a_y-\ddot a_{xy}$.
 
 ∎
 
@@ -97,7 +97,7 @@ $$
 \ddot a^{(m)}_{x|y}\approx\ddot a_{x|y}+\frac{m^2-1}{12m^2}\,\mu_x.\tag{14.4}
 $$
 
-**Demostración · [Proposición 14.4](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-wool).** Se aplica Woolhouse de dos términos a $\ddot a_y$ y a $\ddot a_{xy}$, cuyas fuerzas de mortalidad son $\mu_y$ y $\mu_{xy}=\mu_x+\mu_y$ (cap. 12): $\ddot a^{(m)}_y\approx\ddot a_y-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_y+\delta)$ y $\ddot a^{(m)}_{xy}\approx\ddot a_{xy}-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_x+\mu_y+\delta)$. Al restar, el adelanto medio $\frac{m-1}{2m}$ y el término de $\delta$ se cancelan y queda $\frac{m^2-1}{12m^2}\bigl[(\mu_x+\mu_y+\delta)-(\mu_y+\delta)\bigr]=\frac{m^2-1}{12m^2}\mu_x$. $\blacksquare$
+**Demostración · [Proposición 14.4](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-wool).** Se aplica Woolhouse de dos términos a $\ddot a_y$ y a $\ddot a_{xy}$, cuyas fuerzas de mortalidad son $\mu_y$ y $\mu_{xy}=\mu_x+\mu_y$ (cap. 12): $\ddot a^{(m)}_y\approx\ddot a_y-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_y+\delta)$ y $\ddot a^{(m)}_{xy}\approx\ddot a_{xy}-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_x+\mu_y+\delta)$. Al restar, el adelanto medio $\frac{m-1}{2m}$ y el término de $\delta$ se cancelan y queda $\frac{m^2-1}{12m^2}\bigl[(\mu_x+\mu_y+\delta)-(\mu_y+\delta)\bigr]=\frac{m^2-1}{12m^2}\mu_x$.
 
 ∎
 
@@ -115,7 +115,7 @@ $$
 \ddot a_{x|y}=\sum_{k=0}^{\infty}v^{k+1}\;{}_{k|}q_x\;{}_{k+1}p_y\;\ddot a_{y+k+1}.\tag{14.5}
 $$
 
-**Demostración · [Teorema 14.6](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-seguro).** Se condiciona a la muerte de $x$: $Y_{x|y}=\sum_{k\ge0}\mathbf 1_{\{K_x=k\}}\sum_{j\ge0}v^{k+1+j}\,\mathbf 1_{\{T_y\ge k+1+j\}}$, porque si $K_x=k$ los pagos son en $k+1,k+2,\dots$ mientras $y$ viva. Por independencia, $E[\mathbf 1_{\{K_x=k\}}\mathbf 1_{\{T_y\ge k+1+j\}}]={}_{k|}q_x\,{}_{k+1+j}p_y={}_{k|}q_x\,{}_{k+1}p_y\,{}_jp_{y+k+1}$. Sumando sobre $j$, $\sum_jv^j\,{}_jp_{y+k+1}=\ddot a_{y+k+1}$, y queda [(14.5)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-seguro). $\blacksquare$
+**Demostración · [Teorema 14.6](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-seguro).** Se condiciona a la muerte de $x$: $Y_{x|y}=\sum_{k\ge0}\mathbf 1_{\{K_x=k\}}\sum_{j\ge0}v^{k+1+j}\,\mathbf 1_{\{T_y\ge k+1+j\}}$, porque si $K_x=k$ los pagos son en $k+1,k+2,\dots$ mientras $y$ viva. Por independencia, $E[\mathbf 1_{\{K_x=k\}}\mathbf 1_{\{T_y\ge k+1+j\}}]={}_{k|}q_x\,{}_{k+1+j}p_y={}_{k|}q_x\,{}_{k+1}p_y\,{}_jp_{y+k+1}$. Sumando sobre $j$, $\sum_jv^j\,{}_jp_{y+k+1}=\ddot a_{y+k+1}$, y queda [(14.5)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-seguro).
 
 ∎
 
@@ -262,7 +262,7 @@ $$
 \ddot a^{\,\mathrm{gar}(n)}_{x|y}=\ddot a_{x|y}+\sum_{k\ge0}v^{k+1}\,{}_{k|}q_x\;{}_{k+1}p_y\sum_{j=0}^{n-1}v^j\,{}_jq_{y+k+1}.\tag{14.7}
 $$
 
-**Demostración · [Proposición 14.8](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-gar).** En [(14.5)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-seguro) se reemplaza $\ddot a_{y+k+1}$ por $\ddot a^{\,\mathrm{gar}(n)}_{y+k+1}=\ddot a_{y+k+1}+\sum_{j<n}v^j\,{}_jq_{y+k+1}$ (cap. 8) y se separa la suma: el primer término da $\ddot a_{x|y}$. $\blacksquare$
+**Demostración · [Proposición 14.8](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-gar).** En [(14.5)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-seguro) se reemplaza $\ddot a_{y+k+1}$ por $\ddot a^{\,\mathrm{gar}(n)}_{y+k+1}=\ddot a_{y+k+1}+\sum_{j<n}v^j\,{}_jq_{y+k+1}$ (cap. 8) y se separa la suma: el primer término da $\ddot a_{x|y}$.
 
 ∎
 
@@ -280,7 +280,7 @@ $$
 \ddot a_{xy|z}=\ddot a_z-\ddot a_{xyz},\qquad \ddot a_{\overline{xy}|z}=\ddot a_z-\ddot a_{xz}-\ddot a_{yz}+\ddot a_{xyz}.\tag{14.8}
 $$
 
-**Demostración · [Proposición 14.9](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-tres).** El pago del año $k$ a partir del primer fallecimiento existe si $z$ vive y no viven los dos, $E_k=\{T_z\ge k\}\setminus\{T_x\ge k,T_y\ge k,T_z\ge k\}$, con probabilidad ${}_kp_z-{}_kp_{xyz}$. El del último fallecimiento exige que $x$ e $y$ hayan muerto y $z$ viva: $P=P(T_z\ge k)(1-{}_kp_x)(1-{}_kp_y)={}_kp_z-{}_kp_x{}_kp_z-{}_kp_y{}_kp_z+{}_kp_x{}_kp_y{}_kp_z$, por independencia. Multiplicando por $v^k$ y sumando se obtiene [(14.8)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-tres). $\blacksquare$
+**Demostración · [Proposición 14.9](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-tres).** El pago del año $k$ a partir del primer fallecimiento existe si $z$ vive y no viven los dos, $E_k=\{T_z\ge k\}\setminus\{T_x\ge k,T_y\ge k,T_z\ge k\}$, con probabilidad ${}_kp_z-{}_kp_{xyz}$. El del último fallecimiento exige que $x$ e $y$ hayan muerto y $z$ viva: $P=P(T_z\ge k)(1-{}_kp_x)(1-{}_kp_y)={}_kp_z-{}_kp_x{}_kp_z-{}_kp_y{}_kp_z+{}_kp_x{}_kp_y{}_kp_z$, por independencia. Multiplicando por $v^k$ y sumando se obtiene [(14.8)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-tres).
 
 ∎
 
@@ -314,7 +314,7 @@ $$
 \bigl({}_tV^{(2)}+P_1\bigr)(1+i)=p_{x+t}\,p_{y+t}\;{}_{t+1}V^{(2)}+q_{x+t}\,p_{y+t}\;\ddot a_{y+t+1}.\tag{14.11}
 $$
 
-**Demostración · [Proposición 14.10](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-reserva).** Las tres líneas de [(14.10)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-V) son el valor actual actuarial de lo que falta en cada estado: si murió $x$ no quedan primas y los beneficios son la renta de $y$; si murió $y$ no hay nada. En [(14.11)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-rec), el lado izquierdo es la reserva más la prima, capitalizada un año. Al final del año, con probabilidad $p_{x+t}p_{y+t}$ siguen vivos los dos y la reserva es ${}_{t+1}V^{(2)}$; con probabilidad $q_{x+t}p_{y+t}$ murió $x$ y vive $y$, y la reserva es $\ddot a_{y+t+1}$; si murió $y$ (cualquiera de los otros casos) la reserva es cero. La reserva es la esperanza de la reserva del año siguiente, descontada: esta es la recurrencia de Fackler del [cap. 10](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html). $\blacksquare$
+**Demostración · [Proposición 14.10](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-reserva).** Las tres líneas de [(14.10)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-V) son el valor actual actuarial de lo que falta en cada estado: si murió $x$ no quedan primas y los beneficios son la renta de $y$; si murió $y$ no hay nada. En [(14.11)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-rec), el lado izquierdo es la reserva más la prima, capitalizada un año. Al final del año, con probabilidad $p_{x+t}p_{y+t}$ siguen vivos los dos y la reserva es ${}_{t+1}V^{(2)}$; con probabilidad $q_{x+t}p_{y+t}$ murió $x$ y vive $y$, y la reserva es $\ddot a_{y+t+1}$; si murió $y$ (cualquiera de los otros casos) la reserva es cero. La reserva es la esperanza de la reserva del año siguiente, descontada: esta es la recurrencia de Fackler del [cap. 10](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html).
 
 ∎
 

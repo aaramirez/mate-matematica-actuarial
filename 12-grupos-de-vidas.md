@@ -61,7 +61,7 @@ $$
 P(T_{xy}>t)=P(T_x>t)\,P(T_y>t).
 $$
 
-(2) La fuerza de mortalidad es $\mu=-\frac{d}{dt}\ln S(t)$ para una supervivencia $S$ (cap. 4). Con $S(t)={}_tp_x\,{}_tp_y$, $\ln S=\ln{}_tp_x+\ln{}_tp_y$, y al derivar cada sumando se obtiene $\mu_{x+t}$ y $\mu_{y+t}$. (3) La densidad es $S(t)\,\mu_{xy}(t)$, también por el cap. 4. $\blacksquare$
+(2) La fuerza de mortalidad es $\mu=-\frac{d}{dt}\ln S(t)$ para una supervivencia $S$ (cap. 4). Con $S(t)={}_tp_x\,{}_tp_y$, $\ln S=\ln{}_tp_x+\ln{}_tp_y$, y al derivar cada sumando se obtiene $\mu_{x+t}$ y $\mu_{y+t}$. (3) La densidad es $S(t)\,\mu_{xy}(t)$, también por el cap. 4.
 
 ∎
 
@@ -77,7 +77,7 @@ y el **seguro conjunto** (*joint life insurance*), que paga 1 al final del año 
 
 **Proposición 12.4** (la relación A = 1 − d ä vale para cualquier grupo). $A_{xy}=1-d\,\ddot a_{xy}$, con $d=i/(1+i)$.
 
-**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-aaxy).** $A_{xy}=\sum_{k\ge0}v^{k+1}\,{}_kp_{xy}-\sum_{k\ge0}v^{k+1}\,{}_{k+1}p_{xy}=v\,\ddot a_{xy}-(\ddot a_{xy}-1)=1-(1-v)\,\ddot a_{xy}$, porque la segunda suma es $\ddot a_{xy}$ sin su primer término, ${}_0p_{xy}=1$, y $1-v=d$. $\blacksquare$
+**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-aaxy).** $A_{xy}=\sum_{k\ge0}v^{k+1}\,{}_kp_{xy}-\sum_{k\ge0}v^{k+1}\,{}_{k+1}p_{xy}=v\,\ddot a_{xy}-(\ddot a_{xy}-1)=1-(1-v)\,\ddot a_{xy}$, porque la segunda suma es $\ddot a_{xy}$ sin su primer término, ${}_0p_{xy}=1$, y $1-v=d$.
 
 ∎
 
@@ -93,7 +93,7 @@ El último sobreviviente sigue mientras viva al menos una de las dos personas. S
 
 **Proposición 12.5** (supervivencia del último sobreviviente). ${}_tp_{\overline{xy}}={}_tp_x+{}_tp_y-{}_tp_{xy}=1-{}_tq_x\,{}_tq_y$.
 
-**Demostración · [Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo).** $\{T_{\overline{xy}}>t\}=\{T_x>t\}\cup\{T_y>t\}$, y $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ da la primera igualdad con ${}_tp_{xy}$ por la parte (1) del [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj). Para la segunda, el complemento es que mueran los dos antes de $t$: $P(T_x\le t,\,T_y\le t)={}_tq_x\,{}_tq_y$ por independencia. $\blacksquare$
+**Demostración · [Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo).** $\{T_{\overline{xy}}>t\}=\{T_x>t\}\cup\{T_y>t\}$, y $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ da la primera igualdad con ${}_tp_{xy}$ por la parte (1) del [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj). Para la segunda, el complemento es que mueran los dos antes de $t$: $P(T_x\le t,\,T_y\le t)={}_tq_x\,{}_tq_y$ por independencia.
 
 ∎
 
@@ -117,7 +117,7 @@ $$
 
 También valen para las rentas y seguros temporales.
 
-**Demostración · [Teorema 12.6](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-suma).** Por [Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo), ${}_kp_{xy}+{}_kp_{\overline{xy}}={}_kp_x+{}_kp_y$ para cada $k$ (y para cada $t$ real). Multiplicando por $v^k$ y sumando, sale la de las rentas; sumando sobre $0\le k<n$, la de las temporales. La de los seguros sigue de $A=1-d\ddot a$ ([Proposición 12.4](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-aaxy), válida para cualquier grupo): $A_{xy}+A_{\overline{xy}}=2-d(\ddot a_{xy}+\ddot a_{\overline{xy}})=2-d(\ddot a_x+\ddot a_y)=A_x+A_y$. La de las esperanzas se obtiene al integrar ${}_tp_{xy}+{}_tp_{\overline{xy}}={}_tp_x+{}_tp_y$ en $t$. $\blacksquare$
+**Demostración · [Teorema 12.6](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-suma).** Por [Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo), ${}_kp_{xy}+{}_kp_{\overline{xy}}={}_kp_x+{}_kp_y$ para cada $k$ (y para cada $t$ real). Multiplicando por $v^k$ y sumando, sale la de las rentas; sumando sobre $0\le k<n$, la de las temporales. La de los seguros sigue de $A=1-d\ddot a$ ([Proposición 12.4](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-aaxy), válida para cualquier grupo): $A_{xy}+A_{\overline{xy}}=2-d(\ddot a_{xy}+\ddot a_{\overline{xy}})=2-d(\ddot a_x+\ddot a_y)=A_x+A_y$. La de las esperanzas se obtiene al integrar ${}_tp_{xy}+{}_tp_{\overline{xy}}={}_tp_x+{}_tp_y$ en $t$.
 
 ∎
 
@@ -151,7 +151,7 @@ $$
 
 con $f_{T_x}(t)={}_tp_x\,\mu_{x+t}$.
 
-**Demostración · [Proposición 12.7](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-kz).** El suceso $K=k$ es $k\le T<k+1$, de probabilidad ${}_kp-{}_{k+1}p$ con la supervivencia del grupo. La densidad es menos la derivada de la supervivencia: para $T_{xy}$ es ${}_tp_{xy}\,\mu_{xy}(t)$ por el [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj), y para $T_{\overline{xy}}$ sale de derivar ${}_tp_x+{}_tp_y-{}_tp_{xy}$ ([Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo)). $\blacksquare$
+**Demostración · [Proposición 12.7](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-kz).** El suceso $K=k$ es $k\le T<k+1$, de probabilidad ${}_kp-{}_{k+1}p$ con la supervivencia del grupo. La densidad es menos la derivada de la supervivencia: para $T_{xy}$ es ${}_tp_{xy}\,\mu_{xy}(t)$ por el [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj), y para $T_{\overline{xy}}$ sale de derivar ${}_tp_x+{}_tp_y-{}_tp_{xy}$ ([Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo)).
 
 ∎
 
@@ -204,7 +204,7 @@ $$
 P(N\ge k)=\sum_{j=k}^{n}(-1)^{j-k}\binom{j-1}{k-1}\,S_j.\tag{12.7}
 $$
 
-**Demostración · [Teorema 12.8](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-sn).** Sea $I_J$ el indicador de que ocurren todos los sucesos de $J$. Si ocurren exactamente $N$ sucesos, el número de subconjuntos $J$ de tamaño $j$ cuyos sucesos ocurren todos es $\binom Nj$ (se eligen $j$ de los $N$ que ocurrieron): $\binom Nj=\sum_{|J|=j}I_J$, de donde $E\binom Nj=S_j$. Ahora, con el operador de desplazamiento $\mathcal Ec_m=c_{m+1}$ y la diferencia $\Delta=\mathcal E-1$ (que conmutan), $c_N=\mathcal E^Nc_0=(1+\Delta)^Nc_0=\sum_{j}\binom Nj\Delta^jc_0$, la fórmula de Newton. Tomando esperanza, $E[c_N]=\sum_j\Delta^jc_0\,E\binom Nj=\sum_j\Delta^jc_0\,S_j$. Para $c_m=\mathbf 1\{m\ge k\}$, $\Delta^jc_0=\sum_{m=k}^{j}(-1)^{j-m}\binom jm=0$ si $j<k$. Si $j\ge k$, como $\sum_{m=0}^{j}(-1)^m\binom jm=0$ para $j\ge1$, se tiene $\sum_{m=k}^j(-1)^{j-m}\binom jm=-\sum_{m=0}^{k-1}(-1)^{j-m}\binom jm=(-1)^{j-k}\binom{j-1}{k-1}$, por la identidad $\sum_{m=0}^{k-1}(-1)^m\binom jm=(-1)^{k-1}\binom{j-1}{k-1}$, que sale de $\binom jm=\binom{j-1}{m}+\binom{j-1}{m-1}$ al telescopar. $\blacksquare$
+**Demostración · [Teorema 12.8](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-sn).** Sea $I_J$ el indicador de que ocurren todos los sucesos de $J$. Si ocurren exactamente $N$ sucesos, el número de subconjuntos $J$ de tamaño $j$ cuyos sucesos ocurren todos es $\binom Nj$ (se eligen $j$ de los $N$ que ocurrieron): $\binom Nj=\sum_{|J|=j}I_J$, de donde $E\binom Nj=S_j$. Ahora, con el operador de desplazamiento $\mathcal Ec_m=c_{m+1}$ y la diferencia $\Delta=\mathcal E-1$ (que conmutan), $c_N=\mathcal E^Nc_0=(1+\Delta)^Nc_0=\sum_{j}\binom Nj\Delta^jc_0$, la fórmula de Newton. Tomando esperanza, $E[c_N]=\sum_j\Delta^jc_0\,E\binom Nj=\sum_j\Delta^jc_0\,S_j$. Para $c_m=\mathbf 1\{m\ge k\}$, $\Delta^jc_0=\sum_{m=k}^{j}(-1)^{j-m}\binom jm=0$ si $j<k$. Si $j\ge k$, como $\sum_{m=0}^{j}(-1)^m\binom jm=0$ para $j\ge1$, se tiene $\sum_{m=k}^j(-1)^{j-m}\binom jm=-\sum_{m=0}^{k-1}(-1)^{j-m}\binom jm=(-1)^{j-k}\binom{j-1}{k-1}$, por la identidad $\sum_{m=0}^{k-1}(-1)^m\binom jm=(-1)^{k-1}\binom{j-1}{k-1}$, que sale de $\binom jm=\binom{j-1}{m}+\binom{j-1}{m-1}$ al telescopar.
 
 ∎
 
@@ -242,7 +242,7 @@ $$
 
 En particular, ${}_tp_{x_1\cdots x_n}={}_tp_w$ para todo $t$ y $\ddot a_{x_1\cdots x_n}=\ddot a_w$.
 
-**Demostración · [Teorema 12.10](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-gomp).** Por el [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj) (extendido a $n$ vidas), $\mu_{x_1\cdots x_n}(t)=\sum_iBc^{x_i+t}=B\,c^t\sum_ic^{x_i}=B\,c^t\,c^w=Bc^{w+t}=\mu_{w+t}$. Dos grupos con la misma fuerza de mortalidad en todo $t$ tienen la misma supervivencia, porque ${}_tp=\exp(-\int_0^t\mu)$ (cap. 4). Con la misma supervivencia, cualquier renta o seguro del grupo es igual al de la vida $w$. $\blacksquare$
+**Demostración · [Teorema 12.10](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-gomp).** Por el [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj) (extendido a $n$ vidas), $\mu_{x_1\cdots x_n}(t)=\sum_iBc^{x_i+t}=B\,c^t\sum_ic^{x_i}=B\,c^t\,c^w=Bc^{w+t}=\mu_{w+t}$. Dos grupos con la misma fuerza de mortalidad en todo $t$ tienen la misma supervivencia, porque ${}_tp=\exp(-\int_0^t\mu)$ (cap. 4). Con la misma supervivencia, cualquier renta o seguro del grupo es igual al de la vida $w$.
 
 ∎
 
@@ -256,7 +256,7 @@ $$
 
 El seguro se obtiene de $A_{xy}=1-d\,\ddot a_{xy}$ con el $d$ de la tasa original. Con $n$ vidas, $c^w=\sum c^{x_i}$ y el factor es $e^{-(n-1)At}$.
 
-**Demostración · [Teorema 12.11](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-make).** $\mu_{xy}(t)=\mu_{x+t}+\mu_{y+t}=2A+B\,c^t(c^x+c^y)=2A+Bc^{w+t}=A+(A+Bc^{w+t})=A+\mu_{w+t}$. Integrando de $0$ a $t$, ${}_tp_{xy}=\exp(-At-\int_0^t\mu_{w+s}ds)=e^{-At}\,{}_tp_w$. Entonces $\ddot a_{xy}=\sum_kv^ke^{-Ak}\,{}_kp_w=\sum_k(ve^{-A})^k\,{}_kp_w$, y $ve^{-A}=1/(1+i')$ con $1+i'=(1+i)e^{A}$. $\blacksquare$
+**Demostración · [Teorema 12.11](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-make).** $\mu_{xy}(t)=\mu_{x+t}+\mu_{y+t}=2A+B\,c^t(c^x+c^y)=2A+Bc^{w+t}=A+(A+Bc^{w+t})=A+\mu_{w+t}$. Integrando de $0$ a $t$, ${}_tp_{xy}=\exp(-At-\int_0^t\mu_{w+s}ds)=e^{-At}\,{}_tp_w$. Entonces $\ddot a_{xy}=\sum_kv^ke^{-Ak}\,{}_kp_w=\sum_k(ve^{-A})^k\,{}_kp_w$, y $ve^{-A}=1/(1+i')$ con $1+i'=(1+i)e^{A}$.
 
 ∎
 

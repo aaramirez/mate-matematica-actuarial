@@ -109,7 +109,7 @@ Si $\mathrm{VA}_0+RA_0>0$ el contrato es oneroso, el CSM es cero y la pérdida $
 
 **Teorema 20.4** (no hay ganancia el primer día). Sea $L_0=\mathrm{VA}_0+RA_0+\mathrm{CSM}_0$ el pasivo del grupo al reconocerlo, antes de los flujos del primer día. Entonces $L_0=\max(0,\mathrm{VA}_0+RA_0)$. En consecuencia, el resultado de reconocer el grupo es **cero** si el grupo no es oneroso, y **una pérdida igual a $\mathrm{VA}_0+RA_0$** si lo es: nunca una ganancia.
 
-**Demostración · [Teorema 20.4](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#mact20-dia1).** Hay dos casos. Si $\mathrm{VA}_0+RA_0\le0$, por [(20.3)](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#eq:mact20-csm0) $\mathrm{CSM}_0=-(\mathrm{VA}_0+RA_0)$ y $L_0=\mathrm{VA}_0+RA_0-(\mathrm{VA}_0+RA_0)=0$: el pasivo inicial es cero y, como el balance cuadra sin tocar el patrimonio, el resultado es cero. Si $\mathrm{VA}_0+RA_0>0$, $\mathrm{CSM}_0=0$ y $L_0=\mathrm{VA}_0+RA_0>0$: el pasivo se reconoce completo y el aumento se carga a resultados, una pérdida de $\mathrm{VA}_0+RA_0$. En ambos casos $L_0\ge0$ y el resultado es $-\max(0,\mathrm{VA}_0+RA_0)\le0$. $\blacksquare$
+**Demostración · [Teorema 20.4](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#mact20-dia1).** Hay dos casos. Si $\mathrm{VA}_0+RA_0\le0$, por [(20.3)](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#eq:mact20-csm0) $\mathrm{CSM}_0=-(\mathrm{VA}_0+RA_0)$ y $L_0=\mathrm{VA}_0+RA_0-(\mathrm{VA}_0+RA_0)=0$: el pasivo inicial es cero y, como el balance cuadra sin tocar el patrimonio, el resultado es cero. Si $\mathrm{VA}_0+RA_0>0$, $\mathrm{CSM}_0=0$ y $L_0=\mathrm{VA}_0+RA_0>0$: el pasivo se reconoce completo y el aumento se carga a resultados, una pérdida de $\mathrm{VA}_0+RA_0$. En ambos casos $L_0\ge0$ y el resultado es $-\max(0,\mathrm{VA}_0+RA_0)\le0$.
 
 ∎
 
@@ -154,7 +154,7 @@ $$
 
 **Demostración · [Teorema 20.6](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#mact20-rec).** Sea $A_s=(1+r_0)(\mathrm{CSM}_s+\Delta_s)$ el saldo con ajuste e interés, antes de liberar: el ajuste se mide al inicio del año y el interés corre sobre el saldo ya ajustado. Por B119, $A_s$ se reparte en partes iguales entre las $U_s$ unidades, de modo que cada unidad recibe $A_s/U_s$ y la del año $s$ libera $\mathrm{lib}_s=A_s\,u_s/U_s$. El saldo de cierre es lo que queda: $\mathrm{CSM}_{s+1}=A_s-\mathrm{lib}_s=A_s(1-u_s/U_s)=A_s\,U_{s+1}/U_s$, porque $U_s-u_s=U_{s+1}$. Esto es [(20.4)](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#eq:mact20-rec).
 
-Sin cambios, $\mathrm{CSM}_{s+1}/U_{s+1}=(1+r_0)\,\mathrm{CSM}_s/U_s$: el CSM por unidad crece a la tasa $r_0$. Por inducción, $\mathrm{CSM}_s/U_s=(1+r_0)^s \kappa $ y $\mathrm{lib}_s=(1+r_0)\,\mathrm{CSM}_s\,u_s/U_s=\kappa (1+r_0)^{s+1}u_s$. En el último año $U_{n}=0$, luego $\mathrm{CSM}_n=0$. Finalmente $\sum_s v_0^{s+1}\mathrm{lib}_s=\kappa \sum_s u_s=\kappa U_0=\mathrm{CSM}_0$. $\blacksquare$
+Sin cambios, $\mathrm{CSM}_{s+1}/U_{s+1}=(1+r_0)\,\mathrm{CSM}_s/U_s$: el CSM por unidad crece a la tasa $r_0$. Por inducción, $\mathrm{CSM}_s/U_s=(1+r_0)^s \kappa $ y $\mathrm{lib}_s=(1+r_0)\,\mathrm{CSM}_s\,u_s/U_s=\kappa (1+r_0)^{s+1}u_s$. En el último año $U_{n}=0$, luego $\mathrm{CSM}_n=0$. Finalmente $\sum_s v_0^{s+1}\mathrm{lib}_s=\kappa \sum_s u_s=\kappa U_0=\mathrm{CSM}_0$.
 
 ∎
 

@@ -42,7 +42,7 @@ $$
 
 Gompertz es el caso $A=0$. Además $\mu_{x+h}-A=c^h(\mu_x-A)$: el término de la edad se multiplica por $c^h$ al avanzar $h$ años, es decir, se duplica cada $\ln2/\ln c$ años.
 
-**Demostración · [Proposición 6.2](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-gm).** Como $\int_0^x(A+Bc^u)\,du=Ax+B\,(c^x-1)/\ln c$ (porque $\tfrac d{du}c^u=c^u\ln c$), la fórmula de $s(x)$ sale de $s(x)=\exp(-\int_0^x\mu_u\,du)$. Para ${}_tp_x=s(x+t)/s(x)$, el exponente es $-A(x+t)-B(c^{x+t}-1)/\ln c+Ax+B(c^x-1)/\ln c=-At-Bc^x(c^t-1)/\ln c$. Por último, $\mu_{x+h}-A=Bc^{x+h}=c^h\,Bc^x$, y $c^h=2$ cuando $h=\ln2/\ln c$. $\blacksquare$
+**Demostración · [Proposición 6.2](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-gm).** Como $\int_0^x(A+Bc^u)\,du=Ax+B\,(c^x-1)/\ln c$ (porque $\tfrac d{du}c^u=c^u\ln c$), la fórmula de $s(x)$ sale de $s(x)=\exp(-\int_0^x\mu_u\,du)$. Para ${}_tp_x=s(x+t)/s(x)$, el exponente es $-A(x+t)-B(c^{x+t}-1)/\ln c+Ax+B(c^x-1)/\ln c=-At-Bc^x(c^t-1)/\ln c$. Por último, $\mu_{x+h}-A=Bc^{x+h}=c^h\,Bc^x$, y $c^h=2$ cuando $h=\ln2/\ln c$.
 
 ∎
 
@@ -50,7 +50,7 @@ Una propiedad útil de Gompertz y Makeham es la **edad modal** (*modal age at de
 
 **Proposición 6.3** (la moda de las muertes). Con $\mu_x=A+Bc^x$ la densidad de la edad al morir, $f(x)=s(x)\mu_x$, tiene su máximo adulto en la edad $M$ tal que $u=Bc^M$ resuelve $u^2+(2A-\ln c)\,u+A^2=0$, es decir $u=\tfrac12\bigl[\ln c-2A+\sqrt{\ln c\,(\ln c-4A)}\,\bigr]$. Si $A=0$ (Gompertz), $M=\dfrac1{\ln c}\ln\dfrac{\ln c}{B}$.
 
-**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-moda).** Como $s'=-\mu s$, la derivada de $f=s\mu$ es $f'=s(\mu'-\mu^2)$. Se anula donde $\mu'=\mu^2$. Aquí $\mu'=Bc^x\ln c=u\ln c$ y $\mu=A+u$, así que $(A+u)^2=u\ln c$, o sea $u^2+(2A-\ln c)u+A^2=0$. Las dos raíces son reales si $\ln c>4A$, y la mayor es la moda; la menor, del orden de $A^2/\ln c$, corresponde a una edad negativa y no cuenta. Con $A=0$, $u=\ln c$ y $Bc^M=\ln c$. $\blacksquare$
+**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-moda).** Como $s'=-\mu s$, la derivada de $f=s\mu$ es $f'=s(\mu'-\mu^2)$. Se anula donde $\mu'=\mu^2$. Aquí $\mu'=Bc^x\ln c=u\ln c$ y $\mu=A+u$, así que $(A+u)^2=u\ln c$, o sea $u^2+(2A-\ln c)u+A^2=0$. Las dos raíces son reales si $\ln c>4A$, y la mayor es la moda; la menor, del orden de $A^2/\ln c$, corresponde a una edad negativa y no cuenta. Con $A=0$, $u=\ln c$ y $Bc^M=\ln c$.
 
 ∎
 
@@ -131,7 +131,7 @@ La SULT del [cap. 5](https://aaramirez.github.io/mate-matematica-actuarial/05-ta
 
 **Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-sult).** Directa. Por [(6.1)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-makeham), $y_x=\ln l_{20}-A(x-20)-\kappa\,(c^{x-20}-1)$ con $\kappa=Bc^{20}/\ln c$. La diferencia de una función lineal es constante y su segunda diferencia es cero. Para $c^x$, $\Delta c^x=(c-1)c^x$, de donde $\Delta^2c^x=(c-1)^2c^x$ y $\Delta^3c^x=(c-1)^3c^x$. Entonces $\Delta^2y_x=-\kappa c^{-20}(c-1)^2c^x$ y $\Delta^3y_x=-\kappa c^{-20}(c-1)^3c^x=(c-1)\Delta^2y_x$.
 
-Recíproca. Sea $z_x=\Delta^2y_x$. La hipótesis dice $z_{x+1}-z_x=(c-1)z_x$, es decir $z_{x+1}=c\,z_x$, y entonces $z_x=z_{20}\,c^{x-20}$. Se busca $y_x=\alpha+\beta x+\gamma c^x$: su segunda diferencia es $\gamma(c-1)^2c^x$. Eligiendo $\gamma=z_{20}c^{-20}/(c-1)^2$, la función $y_x-\gamma c^x$ tiene segunda diferencia cero en todas las edades, por lo que es lineal: $\alpha+\beta x$. Comparando con $\ln l_x=\ln l_{20}-Ax-\tfrac{B}{\ln c}c^x+\text{cte}$ se identifica $\beta=-A$ y $\gamma=-B/\ln c$. $\blacksquare$
+Recíproca. Sea $z_x=\Delta^2y_x$. La hipótesis dice $z_{x+1}-z_x=(c-1)z_x$, es decir $z_{x+1}=c\,z_x$, y entonces $z_x=z_{20}\,c^{x-20}$. Se busca $y_x=\alpha+\beta x+\gamma c^x$: su segunda diferencia es $\gamma(c-1)^2c^x$. Eligiendo $\gamma=z_{20}c^{-20}/(c-1)^2$, la función $y_x-\gamma c^x$ tiene segunda diferencia cero en todas las edades, por lo que es lineal: $\alpha+\beta x$. Comparando con $\ln l_x=\ln l_{20}-Ax-\tfrac{B}{\ln c}c^x+\text{cte}$ se identifica $\beta=-A$ y $\gamma=-B/\ln c$.
 
 ∎
 
@@ -250,7 +250,7 @@ Las tasas que se usan en demografía salen de aquí. Con $N(t)=\int P(a,t)\,da$ 
 
 **Proposición 6.5** (ecuación compensadora). Sin migración, $N'(t)=B(t)-D(t)$ y $r(t)=b(t)-d(t)$.
 
-**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-balance).** Integrando [(6.4)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-mckendrick) en $a$ de $0$ a $\infty$: $\int\partial_tP\,da=N'(t)$, $\int\partial_aP\,da=P(\infty,t)-P(0,t)=-B(t)$ (porque $P(0,t)=B(t)$ y nadie llega vivo al infinito) y $-\int\mu P\,da=-D(t)$. Entonces $N'+(-B)=-D$, o sea $N'=B-D$. Dividiendo entre $N$ sale $r=b-d$. $\blacksquare$
+**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-balance).** Integrando [(6.4)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-mckendrick) en $a$ de $0$ a $\infty$: $\int\partial_tP\,da=N'(t)$, $\int\partial_aP\,da=P(\infty,t)-P(0,t)=-B(t)$ (porque $P(0,t)=B(t)$ y nadie llega vivo al infinito) y $-\int\mu P\,da=-D(t)$. Entonces $N'+(-B)=-D$, o sea $N'=B-D$. Dividiendo entre $N$ sale $r=b-d$.
 
 ∎
 
@@ -270,7 +270,7 @@ Una población es **estacionaria** (*stationary population*) cuando la mortalida
 
 (iv) La densidad de la edad al morir es $f(a)=l(a)\mu(a)=-l'(a)$, y la edad media es $\int_0^\infty a\,(-l')\,da=[-al]_0^\infty+\int_0^\infty l\,da=\mathring e_0$, por partes y porque $al(a)\to0$ cuando $a\to\infty$.
 
-(v) La edad media de la población es $\int_0^\infty a\,Bl(a)\,da\big/N$. Por partes, $\int_0^\infty al(a)\,da=\tfrac12\int_0^\infty a^2(-l')\,da=\tfrac12E[X^2]$, con $X$ la edad al morir. Luego la media es $E[X^2]/(2\mathring e_0)=(\sigma^2+\mathring e_0^2)/(2\mathring e_0)$. $\blacksquare$
+(v) La edad media de la población es $\int_0^\infty a\,Bl(a)\,da\big/N$. Por partes, $\int_0^\infty al(a)\,da=\tfrac12\int_0^\infty a^2(-l')\,da=\tfrac12E[X^2]$, con $X$ la edad al morir. Luego la media es $E[X^2]/(2\mathring e_0)=(\sigma^2+\mathring e_0^2)/(2\mathring e_0)$.
 
 ∎
 
@@ -318,7 +318,7 @@ Es la **ecuación de Lotka** (*Euler-Lotka equation*) y su raíz $r$ es la **tas
 
 *Límites.* Cuando $r\to+\infty$, $e^{-ra}\le e^{-r\alpha}$ en el soporte, así que $\Phi(r)\le e^{-r\alpha}\int\varphi\to0$. Cuando $r\to-\infty$, hay un intervalo $[a_1,a_2]\subset[\alpha,\beta]$ y $\delta>0$ con $\varphi\ge\delta$ en él, de modo que $\Phi(r)\ge\delta(a_2-a_1)\,e^{-ra_1}\to\infty$.
 
-*Conclusión.* Por el teorema del valor intermedio, $\Phi$ cruza el nivel 1; por ser estrictamente decreciente, lo cruza una sola vez. Como $\Phi(0)=R_0$ y $\Phi$ decrece, $r^*>0$ si y solo si $\Phi(0)>1$, y $r^*<0$ si y solo si $R_0<1$. $\blacksquare$
+*Conclusión.* Por el teorema del valor intermedio, $\Phi$ cruza el nivel 1; por ser estrictamente decreciente, lo cruza una sola vez. Como $\Phi(0)=R_0$ y $\Phi$ decrece, $r^*>0$ si y solo si $\Phi(0)>1$, y $r^*<0$ si y solo si $R_0<1$.
 
 ∎
 
@@ -326,7 +326,7 @@ El teorema dice solo que hay una tasa real; los resultados siguientes (que la po
 
 **Proposición 6.8** (la estructura estable). En la población estable de tasa $r$, la proporción de personas de edad $a$ es $c(a)=b\,e^{-ra}l(a)$, con tasa de natalidad $b=1\Big/\!\int_0^\infty e^{-ra}l(a)\,da$ y tasa de mortalidad $d=b-r$.
 
-**Demostración · [Proposición 6.8](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-estable).** Por [(6.3)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-renov), $P(a,t)=B_0e^{r(t-a)}l(a)$, así que $N(t)=B_0e^{rt}\int e^{-ra}l(a)\,da$ y $c(a)=P/N=e^{-ra}l(a)\big/\int e^{-ra}l$. La natalidad es $b=B/N=1\big/\!\int e^{-ra}l$. Por la ecuación compensadora, $r=b-d$. $\blacksquare$
+**Demostración · [Proposición 6.8](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-estable).** Por [(6.3)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-renov), $P(a,t)=B_0e^{r(t-a)}l(a)$, así que $N(t)=B_0e^{rt}\int e^{-ra}l(a)\,da$ y $c(a)=P/N=e^{-ra}l(a)\big/\int e^{-ra}l$. La natalidad es $b=B/N=1\big/\!\int e^{-ra}l$. Por la ecuación compensadora, $r=b-d$.
 
 ∎
 

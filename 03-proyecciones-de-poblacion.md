@@ -41,7 +41,7 @@ El geométrico y el exponencial son el mismo modelo con dos lenguajes, y la rela
 
 **Proposición 3.2** (tasa relativa y tiempo de duplicación). En el modelo aritmético la tasa relativa de crecimiento $P'(t)/P(t)=c/(P_0+ct)$ decrece con el tiempo; en el exponencial es constante e igual a $\delta$. La población se duplica en $P_0/c$ años en el aritmético y en $\ln 2/\delta$ años en el exponencial; el geométrico tarda $\ln2/\ln(1+r)$, lo mismo que el exponencial con $\delta=\ln(1+r)$.
 
-**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-prop-crec).** En el aritmético, $P'=c$ y $P'/P=c/(P_0+ct)$, que baja porque el denominador crece. En el exponencial, $P'=\delta P_0e^{\delta t}=\delta P$. La duplicación $P(t)=2P_0$ da $ct=P_0$ en el aritmético y $e^{\delta t}=2$, esto es $t=\ln2/\delta$, en el exponencial. En el geométrico, $(1+r)^t=2$ se resuelve tomando logaritmos: $t=\ln2/\ln(1+r)$. $\blacksquare$
+**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-prop-crec).** En el aritmético, $P'=c$ y $P'/P=c/(P_0+ct)$, que baja porque el denominador crece. En el exponencial, $P'=\delta P_0e^{\delta t}=\delta P$. La duplicación $P(t)=2P_0$ da $ct=P_0$ en el aritmético y $e^{\delta t}=2$, esto es $t=\ln2/\delta$, en el exponencial. En el geométrico, $(1+r)^t=2$ se resuelve tomando logaritmos: $t=\ln2/\ln(1+r)$.
 
 ∎
 
@@ -69,7 +69,7 @@ Es creciente y tiende a $K$. Su velocidad $P'$ es máxima cuando $P=K/2$, en $t^
 
 **Demostración · [Teorema 3.3](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-teo-logistica).** La idea: la sustitución $u=1/P$ vuelve lineal la ecuación. Con $P>0$, $u'=-P'/P^2=-r/P+r/K=-ru+r/K$. Es una ecuación lineal, $u'+ru=r/K$, cuya solución es $u=1/K+Ce^{-rt}$ (se comprueba derivando: $u'=-rCe^{-rt}$ y $u'+ru=r/K$). Entonces $P=1/u=K/(1+KCe^{-rt})$. Con $P(0)=P_0$, $KC=K/P_0-1=e^b$, y queda [(3.2)](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#eq:mact03-sol). Como $e^{b-rt}\to0$ cuando $t\to\infty$, $P\to K$; y como $e^{b-rt}$ decrece, $P$ crece.
 
-Para la velocidad, $s=P/K$ da $P'=rKs(1-s)$, una parábola en $s$ con máximo en $s=1/2$ y valor $rK/4$; $s=1/2$ equivale a $e^{b-rt}=1$, es decir, $t=t^*=b/r$. Como $P'$ crece hasta $t^*$ y decrece después, $P''$ cambia de signo ahí: es el punto de inflexión. Por último, $P(t^*+s)=K/(1+e^{-rs})$ y $P(t^*-s)=K/(1+e^{rs})$, y $\frac1{1+e^{-x}}+\frac1{1+e^{x}}=1$ para todo $x$, de donde la suma vale $K$. $\blacksquare$
+Para la velocidad, $s=P/K$ da $P'=rKs(1-s)$, una parábola en $s$ con máximo en $s=1/2$ y valor $rK/4$; $s=1/2$ equivale a $e^{b-rt}=1$, es decir, $t=t^*=b/r$. Como $P'$ crece hasta $t^*$ y decrece después, $P''$ cambia de signo ahí: es el punto de inflexión. Por último, $P(t^*+s)=K/(1+e^{-rs})$ y $P(t^*-s)=K/(1+e^{rs})$, y $\frac1{1+e^{-x}}+\frac1{1+e^{x}}=1$ para todo $x$, de donde la suma vale $K$.
 
 ∎
 
@@ -161,7 +161,7 @@ $$
 
 **Proposición 3.6** (una sola raíz positiva). La ecuación $\varphi(\lambda)=1$ tiene exactamente una raíz positiva $\lambda_1$. Si $\lambda_1>S_{19}$, es valor propio de $L$ con un vector propio $u$ de componentes positivas, $u_i=\pi_i\lambda_1^{-i}$ (hasta el grupo 18).
 
-**Demostración · [Proposición 3.6](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-prop-raiz).** Cada término $a_i\lambda^{-(i+1)}$ es no negativo y estrictamente decreciente en $\lambda$ si $a_i>0$, y hay al menos uno positivo: $\varphi$ es continua y estrictamente decreciente, con $\varphi\to\infty$ cuando $\lambda\to0^+$ y $\varphi\to0$ cuando $\lambda\to\infty$. Por el teorema del valor intermedio hay una raíz de $\varphi=1$, y por la monotonía, solo una. Ahora, $Lu=\lambda u$ significa, en las filas $i\ge1$ (hasta la 18), $\lambda u_i=S_{i-1}u_{i-1}$, de donde $u_i=\pi_i\lambda^{-i}u_0$, y la primera fila, $\lambda u_0=\sum F_iu_i$, da al dividir por $u_0$: $\lambda=\sum F_i\pi_i\lambda^{-i}$, es decir, $\varphi(\lambda)=1$. Recíprocamente, para $\lambda_1$ así definido las $u_i$ cumplen las filas, y la última, $(\lambda_1-S_{19})u_{19}=S_{18}u_{18}$, fija $u_{19}>0$ si $\lambda_1>S_{19}$. $\blacksquare$
+**Demostración · [Proposición 3.6](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-prop-raiz).** Cada término $a_i\lambda^{-(i+1)}$ es no negativo y estrictamente decreciente en $\lambda$ si $a_i>0$, y hay al menos uno positivo: $\varphi$ es continua y estrictamente decreciente, con $\varphi\to\infty$ cuando $\lambda\to0^+$ y $\varphi\to0$ cuando $\lambda\to\infty$. Por el teorema del valor intermedio hay una raíz de $\varphi=1$, y por la monotonía, solo una. Ahora, $Lu=\lambda u$ significa, en las filas $i\ge1$ (hasta la 18), $\lambda u_i=S_{i-1}u_{i-1}$, de donde $u_i=\pi_i\lambda^{-i}u_0$, y la primera fila, $\lambda u_0=\sum F_iu_i$, da al dividir por $u_0$: $\lambda=\sum F_i\pi_i\lambda^{-i}$, es decir, $\varphi(\lambda)=1$. Recíprocamente, para $\lambda_1$ así definido las $u_i$ cumplen las filas, y la última, $(\lambda_1-S_{19})u_{19}=S_{18}u_{18}$, fija $u_{19}>0$ si $\lambda_1>S_{19}$.
 
 ∎
 
@@ -171,7 +171,7 @@ Para el país, $\lambda_1=0{,}977468$ por período de cinco años. Hay un corola
 
 **Corolario 3.7** (λ y la reproducción). $\lambda_1>1$ si y solo si $R_0>1$; $\lambda_1=1$ si y solo si $R_0=1$.
 
-**Demostración · [Corolario 3.7](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-cor-r0).** Como $\varphi$ es estrictamente decreciente y $\varphi(\lambda_1)=1$, se tiene $\varphi(1)>1$ si y solo si $1<\lambda_1$, y $\varphi(1)=1$ si y solo si $1=\lambda_1$. $\blacksquare$
+**Demostración · [Corolario 3.7](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-cor-r0).** Como $\varphi$ es estrictamente decreciente y $\varphi(\lambda_1)=1$, se tiene $\varphi(1)>1$ si y solo si $1<\lambda_1$, y $\varphi(1)=1$ si y solo si $1=\lambda_1$.
 
 ∎
 
@@ -191,7 +191,7 @@ $$
 1=\Bigl|\sum a_i\lambda^{-(i+1)}\Bigr|\le\sum a_i|\lambda|^{-(i+1)}\le\sum a_i\lambda_1^{-(i+1)}=1.
 $$
 
-Hay igualdad en las dos desigualdades. La segunda exige $|\lambda|=\lambda_1$ (si fuera mayor, el término positivo sería estrictamente menor). La primera, de la desigualdad triangular, exige que todos los números $a_i\lambda^{-(i+1)}$ no nulos tengan el mismo argumento; para $i$ e $i+1$ con $a_i,a_{i+1}>0$ el cociente $\lambda^{-(i+1)}/\lambda^{-(i+2)}=\lambda$ debe ser real positivo, y con $|\lambda|=\lambda_1$ resulta $\lambda=\lambda_1$: contradicción. $\blacksquare$
+Hay igualdad en las dos desigualdades. La segunda exige $|\lambda|=\lambda_1$ (si fuera mayor, el término positivo sería estrictamente menor). La primera, de la desigualdad triangular, exige que todos los números $a_i\lambda^{-(i+1)}$ no nulos tengan el mismo argumento; para $i$ e $i+1$ con $a_i,a_{i+1}>0$ el cociente $\lambda^{-(i+1)}/\lambda^{-(i+2)}=\lambda$ debe ser real positivo, y con $|\lambda|=\lambda_1$ resulta $\lambda=\lambda_1$: contradicción.
 
 ∎
 
@@ -199,7 +199,7 @@ En el país, $F_2,\dots,F_9$ son positivas y hay dominancia estricta: los demás
 
 **Teorema 3.10** (convergencia a la estructura estable). Sea $L$ diagonalizable con dominancia estricta, $u$ el vector propio de $\lambda_1$ y $w$ el vector propio por la izquierda ($w^\top L=\lambda_1w^\top$). Si $w^\top n(0)>0$, entonces $\lambda_1^{-t}\,n(t)\to c\,u$ con $c>0$, la estructura por edad $n(t)/\sum n(t)$ tiende a $u/\sum u$ (la **estructura estable**, *stable age structure*), y el cociente $\sum n(t+1)/\sum n(t)\to\lambda_1$.
 
-**Demostración · [Teorema 3.10](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-teo-estable).** Sea $v_1=u,v_2,\dots,v_{20}$ una base de vectores propios con valores propios $\lambda_1,\lambda_2,\dots$, y $n(0)=\sum c_kv_k$. Entonces $n(t)=\sum c_k\lambda_k^{\,t}v_k$ (período a período, cada $L$ multiplica por $\lambda_k$ a su componente) y $\lambda_1^{-t}n(t)=c_1v_1+\sum_{k\ge2}c_k(\lambda_k/\lambda_1)^tv_k$. Como $|\lambda_k/\lambda_1|<1$, los términos con $k\ge2$ tienden a cero, y $\lambda_1^{-t}n(t)\to c_1u$. Multiplicando por $w^\top$ (con $w^\top v_k=0$ para $k\ge2$, porque vectores propios por izquierda y por derecha de valores propios distintos son ortogonales, y $w^\top u\ne0$, pues si no $w$ sería ortogonal a toda la base) se obtiene $c_1=w^\top n(0)/w^\top u>0$. La estructura es $n(t)/\sum n(t)=\bigl(\lambda_1^{-t}n(t)\bigr)/\sum\bigl(\lambda_1^{-t}n(t)\bigr)\to c_1u/\sum c_1u=u/\sum u$, y el cociente de totales es $\lambda_1\sum\lambda_1^{-(t+1)}n(t+1)\big/\sum\lambda_1^{-t}n(t)\to\lambda_1\,c_1\sum u\big/c_1\sum u=\lambda_1$. $\blacksquare$
+**Demostración · [Teorema 3.10](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-teo-estable).** Sea $v_1=u,v_2,\dots,v_{20}$ una base de vectores propios con valores propios $\lambda_1,\lambda_2,\dots$, y $n(0)=\sum c_kv_k$. Entonces $n(t)=\sum c_k\lambda_k^{\,t}v_k$ (período a período, cada $L$ multiplica por $\lambda_k$ a su componente) y $\lambda_1^{-t}n(t)=c_1v_1+\sum_{k\ge2}c_k(\lambda_k/\lambda_1)^tv_k$. Como $|\lambda_k/\lambda_1|<1$, los términos con $k\ge2$ tienden a cero, y $\lambda_1^{-t}n(t)\to c_1u$. Multiplicando por $w^\top$ (con $w^\top v_k=0$ para $k\ge2$, porque vectores propios por izquierda y por derecha de valores propios distintos son ortogonales, y $w^\top u\ne0$, pues si no $w$ sería ortogonal a toda la base) se obtiene $c_1=w^\top n(0)/w^\top u>0$. La estructura es $n(t)/\sum n(t)=\bigl(\lambda_1^{-t}n(t)\bigr)/\sum\bigl(\lambda_1^{-t}n(t)\bigr)\to c_1u/\sum c_1u=u/\sum u$, y el cociente de totales es $\lambda_1\sum\lambda_1^{-(t+1)}n(t+1)\big/\sum\lambda_1^{-t}n(t)\to\lambda_1\,c_1\sum u\big/c_1\sum u=\lambda_1$.
 
 ∎
 

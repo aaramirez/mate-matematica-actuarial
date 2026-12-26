@@ -99,7 +99,7 @@ La media es el centro de gravedad y la mediana el punto medio, y cada una es la 
 
 **Proposición 1.4** (la media y la mediana como resúmenes óptimos). Sean $a_1,\dots,a_n$ las edades de $n$ personas. La media $\bar a$ minimiza $\sum(a_i-c)^2$, y cualquier mediana minimiza $\sum|a_i-c|$.
 
-**Demostración · [Proposición 1.4](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-media-mediana).** Para la media, $\sum(a_i-c)^2=\sum(a_i-\bar a)^2+n(\bar a-c)^2$, porque el término cruzado $2(\bar a-c)\sum(a_i-\bar a)$ vale cero; el segundo sumando se anula solo si $c=\bar a$. Para la mediana, $g(c)=\sum|a_i-c|$ es lineal por tramos, y su pendiente en $c$ es (número de edades menores que $c$) menos (número de las mayores). Mientras haya menos de la mitad de las edades por debajo de $c$, la pendiente es negativa y $g$ baja al mover $c$ a la derecha; cuando hay más de la mitad por debajo, es positiva. El mínimo está donde cambia el signo: la mediana. $\blacksquare$
+**Demostración · [Proposición 1.4](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-media-mediana).** Para la media, $\sum(a_i-c)^2=\sum(a_i-\bar a)^2+n(\bar a-c)^2$, porque el término cruzado $2(\bar a-c)\sum(a_i-\bar a)$ vale cero; el segundo sumando se anula solo si $c=\bar a$. Para la mediana, $g(c)=\sum|a_i-c|$ es lineal por tramos, y su pendiente en $c$ es (número de edades menores que $c$) menos (número de las mayores). Mientras haya menos de la mitad de las edades por debajo de $c$, la pendiente es negativa y $g$ baja al mover $c$ a la derecha; cuando hay más de la mitad por debajo, es positiva. El mínimo está donde cambia el signo: la mediana.
 
 ∎
 
@@ -254,7 +254,7 @@ La figura siguiente muestra el cálculo y la escala con que las Naciones Unidas 
 
 **Proposición 1.5** (el índice de Whipple vale 100 sin atracción y 500 con atracción total). Si la población es la misma en cada una de las 40 edades de 23 a 62 años, $W=100$. Si todas las personas declaran una edad terminada en 0 o en 5, $W=500$. En general, $0\le W\le500$.
 
-**Demostración · [Proposición 1.5](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-whipple).** Sea $P_a$ la población declarada de edad $a$, $P=\sum_{a=23}^{62}P_a$ y $S=\sum_{a\in\{25,30,\dots,60\}}P_a$. Si $P_a=c$ para toda edad, $P=40c$ y $S=8c$ (en el rango hay cuatro edades terminadas en 0, que son 30, 40, 50 y 60, y cuatro terminadas en 5, que son 25, 35, 45 y 55), de donde $W=500\cdot8c/40c=100$. Si todos declaran una edad terminada en 0 o 5, ninguna persona aparece en las otras 32 edades, así que todas las de las 40 edades están en las ocho: $S=P$ y $W=500$. Como $S$ es una parte de $P$, $0\le S\le P$ y $0\le W\le500$. $\blacksquare$
+**Demostración · [Proposición 1.5](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-whipple).** Sea $P_a$ la población declarada de edad $a$, $P=\sum_{a=23}^{62}P_a$ y $S=\sum_{a\in\{25,30,\dots,60\}}P_a$. Si $P_a=c$ para toda edad, $P=40c$ y $S=8c$ (en el rango hay cuatro edades terminadas en 0, que son 30, 40, 50 y 60, y cuatro terminadas en 5, que son 25, 35, 45 y 55), de donde $W=500\cdot8c/40c=100$. Si todos declaran una edad terminada en 0 o 5, ninguna persona aparece en las otras 32 edades, así que todas las de las 40 edades están en las ocho: $S=P$ y $W=500$. Como $S$ es una parte de $P$, $0\le S\le P$ y $0\le W\le500$.
 
 ∎
 
@@ -288,7 +288,7 @@ $$
 \mathrm{SMAM}=\frac{15+5\sum_{g}s_g-50\,s_{50}}{1-s_{50}}.\tag{1.4}
 $$
 
-**Demostración · [Proposición 1.6](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-smam).** Sea $T$ la edad a la primera unión ($T=\infty$ si no hay) y $S(a)=P(T>a)$ la proporción de solteros a la edad $a$. Los años que se pasan solteros antes de los 50 son $\min(T,50)$, con valor esperado $\int_0^{50}S(a)\,da$. Antes de los 15, $S=1$ y aporta 15; cada grupo de 5 años aporta $5\,s_g$ si $s_g$ es el promedio de $S$ en el grupo. Luego $E[\min(T,50)]=15+5\sum_gs_g$. Por otra parte, $E[\min(T,50)]=(1-s_{50})\,E[T\mid T\le50]+50\,s_{50}$: quienes se unen antes de los 50 pasan solteros $E[T\mid T\le50]=\mathrm{SMAM}$ años en promedio, y los que no se unen, 50. Al igualar y despejar sale la fórmula. $\blacksquare$
+**Demostración · [Proposición 1.6](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-smam).** Sea $T$ la edad a la primera unión ($T=\infty$ si no hay) y $S(a)=P(T>a)$ la proporción de solteros a la edad $a$. Los años que se pasan solteros antes de los 50 son $\min(T,50)$, con valor esperado $\int_0^{50}S(a)\,da$. Antes de los 15, $S=1$ y aporta 15; cada grupo de 5 años aporta $5\,s_g$ si $s_g$ es el promedio de $S$ en el grupo. Luego $E[\min(T,50)]=15+5\sum_gs_g$. Por otra parte, $E[\min(T,50)]=(1-s_{50})\,E[T\mid T\le50]+50\,s_{50}$: quienes se unen antes de los 50 pasan solteros $E[T\mid T\le50]=\mathrm{SMAM}$ años en promedio, y los que no se unen, 50. Al igualar y despejar sale la fórmula.
 
 ∎
 
@@ -327,7 +327,7 @@ $$
 P(t)-A(t)\ge P_0\Bigl(tr+\tfrac{t(t-1)}2r^2\Bigr)-ct=t\Bigl[P_0r-c+P_0\tfrac{(t-1)}2r^2\Bigr].
 $$
 
-El corchete crece con $t$ y es positivo cuando $t-1>2(c-P_0r)/(P_0r^2)$; basta tomar $t^\*=\max\{1,\;1+2(c-P_0r)/(P_0r^2)\}$. $\blacksquare$
+El corchete crece con $t$ y es positivo cuando $t-1>2(c-P_0r)/(P_0r^2)$; basta tomar $t^\*=\max\{1,\;1+2(c-P_0r)/(P_0r^2)\}$.
 
 ∎
 
@@ -339,7 +339,7 @@ $$
 P(T)=P(0)\,\exp\!\Bigl(\int_0^T\bigl(b(t)-d(t)\bigr)\,dt\Bigr).\tag{1.6}
 $$
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-brecha).** En una población cerrada, $P'(t)=B(t)-D(t)=\bigl(b(t)-d(t)\bigr)P(t)$. Como $P>0$, $\dfrac{d}{dt}\ln P(t)=P'/P=b(t)-d(t)$, y al integrar de 0 a $T$, $\ln P(T)-\ln P(0)=\int_0^T(b-d)\,dt$. Al exponenciar sale la fórmula. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-brecha).** En una población cerrada, $P'(t)=B(t)-D(t)=\bigl(b(t)-d(t)\bigr)P(t)$. Como $P>0$, $\dfrac{d}{dt}\ln P(t)=P'/P=b(t)-d(t)$, y al integrar de 0 a $T$, $\ln P(T)-\ln P(0)=\int_0^T(b-d)\,dt$. Al exponenciar sale la fórmula.
 
 ∎
 

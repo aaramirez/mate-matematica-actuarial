@@ -39,7 +39,7 @@ La alternativa es **nivelar**: una cuota igual todos los años de pago, que hace
 
 **Proposición 9.3** (el valor de las primas naturales es el del seguro). El valor actual actuarial de las primas naturales de un seguro de suma $b$ es exactamente el del seguro: $\sum_{t=0}^{n-1}v^t\,{}_tp_x\,\pi^{N}_{t+1}=b\,A^1_{x:\overline{n}|}$.
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-vaa-natural).** El término de la suma es $v^t\,{}_tp_x\,b\,v\,q_{x+t}=b\,v^{t+1}\,{}_tp_x\,q_{x+t}=b\,v^{t+1}\,P(K_x=t)$, porque morir en el año $t+1$ es vivir $t$ años y morir en el siguiente. Sumando sobre $t=0,\dots,n-1$ se obtiene $b\sum_{t<n}v^{t+1}P(K_x=t)=b\,A^1_{x:\overline{n}|}$, el valor actuarial del temporal del [cap. 7](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html). $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-vaa-natural).** El término de la suma es $v^t\,{}_tp_x\,b\,v\,q_{x+t}=b\,v^{t+1}\,{}_tp_x\,q_{x+t}=b\,v^{t+1}\,P(K_x=t)$, porque morir en el año $t+1$ es vivir $t$ años y morir en el siguiente. Sumando sobre $t=0,\dots,n-1$ se obtiene $b\sum_{t<n}v^{t+1}P(K_x=t)=b\,A^1_{x:\overline{n}|}$, el valor actuarial del temporal del [cap. 7](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html).
 
 ∎
 
@@ -47,7 +47,7 @@ Pagar año por año o nivelado vale lo mismo **hoy**; cambia el calendario. La p
 
 **Proposición 9.4** (la nivelada es un promedio ponderado de las naturales). Si la prima se paga $n$ años, $P=\sum_{t=0}^{n-1}w_t\,\pi^{N}_{t+1}$, con pesos $w_t=v^t\,{}_tp_x/\ddot a_{x:\overline{n}|}$, que son positivos y suman 1.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-promedio).** Los pesos suman 1 porque $\sum_tv^t\,{}_tp_x=\ddot a_{x:\overline{n}|}$ (la renta del [cap. 8](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html)). Por la proposición anterior, $\sum_tw_t\pi^N_{t+1}=\dfrac{1}{\ddot a_{x:\overline{n}|}}\sum_tv^t\,{}_tp_x\pi^N_{t+1}=\dfrac{b\,A^1_{x:\overline{n}|}}{\ddot a_{x:\overline{n}|}}=P$. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-promedio).** Los pesos suman 1 porque $\sum_tv^t\,{}_tp_x=\ddot a_{x:\overline{n}|}$ (la renta del [cap. 8](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html)). Por la proposición anterior, $\sum_tw_t\pi^N_{t+1}=\dfrac{1}{\ddot a_{x:\overline{n}|}}\sum_tv^t\,{}_tp_x\pi^N_{t+1}=\dfrac{b\,A^1_{x:\overline{n}|}}{\ddot a_{x:\overline{n}|}}=P$.
 
 ∎
 
@@ -105,7 +105,7 @@ $$
 P_x=\frac1{\ddot a_x}-d,\qquad P_{x:\overline{n}|}=\frac1{\ddot a_{x:\overline{n}|}}-d.\tag{9.4}
 $$
 
-**Demostración · [Proposición 9.7](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-pda).** Si $T$ es el tiempo en años enteros hasta que termina el seguro (muerte o vencimiento, lo que ocurra primero), el beneficio de cualquiera de los dos seguros se paga en $T$ y las primas se pagan durante los mismos $T$ años, así que el valor actual del beneficio es $v^T$ y el de las primas, $P\,\ddot a_{\overline{T}|}=P\,(1-v^T)/d$. La equivalencia $E[v^T]=P\,E[(1-v^T)/d]$ da, con $A=E[v^T]$ y $\ddot a=E[(1-v^T)/d]=(1-A)/d$, que $A=1-d\,\ddot a$ y $P=A/\ddot a=(1-d\,\ddot a)/\ddot a=1/\ddot a-d$. $\blacksquare$
+**Demostración · [Proposición 9.7](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-pda).** Si $T$ es el tiempo en años enteros hasta que termina el seguro (muerte o vencimiento, lo que ocurra primero), el beneficio de cualquiera de los dos seguros se paga en $T$ y las primas se pagan durante los mismos $T$ años, así que el valor actual del beneficio es $v^T$ y el de las primas, $P\,\ddot a_{\overline{T}|}=P\,(1-v^T)/d$. La equivalencia $E[v^T]=P\,E[(1-v^T)/d]$ da, con $A=E[v^T]$ y $\ddot a=E[(1-v^T)/d]=(1-A)/d$, que $A=1-d\,\ddot a$ y $P=A/\ddot a=(1-d\,\ddot a)/\ddot a=1/\ddot a-d$.
 
 ∎
 
@@ -134,7 +134,7 @@ Tres relaciones entre estas primas valen la pena. La primera: **el mixto es un t
 
 **Proposición 9.8** (descomposición del mixto). Para el mismo plazo $n$, $P_{x:\overline{n}|}=P^1_{x:\overline{n}|}+P(\text{capital diferido a }n)$, es decir, $b\,A_{x:\overline{n}|}/\ddot a_{x:\overline{n}|}=b\,A^1_{x:\overline{n}|}/\ddot a_{x:\overline{n}|}+b\,{}_nE_x/\ddot a_{x:\overline{n}|}$.
 
-**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-mixto).** El mixto es la suma del temporal y del capital diferido, $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+{}_nE_x$ (cap. 7), y las tres primas se pagan sobre la misma renta de primas $\ddot a_{x:\overline{n}|}$. Se divide la igualdad de los numeradores entre ese denominador común. $\blacksquare$
+**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-mixto).** El mixto es la suma del temporal y del capital diferido, $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+{}_nE_x$ (cap. 7), y las tres primas se pagan sobre la misma renta de primas $\ddot a_{x:\overline{n}|}$. Se divide la igualdad de los numeradores entre ese denominador común.
 
 ∎
 
@@ -190,7 +190,7 @@ $$
 
 con $Z=v^{K_x+1}$, y si $P$ es la de equivalencia, $E[L]=0$. La misma fórmula vale para el mixto con $Z=v^{\min(K_x+1,n)}$ y ${}^2A_{x:\overline{n}|}$.
 
-**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-var).** $L=b\,Z-P\,\ddot a_{\overline{K+1}|}=b\,Z-P\,\dfrac{1-Z}{d}=\Bigl(b+\dfrac Pd\Bigr)Z-\dfrac Pd$. Como $P/d$ es una constante, $\operatorname{Var}(L)=(b+P/d)^2\operatorname{Var}(Z)$ y $\operatorname{Var}(Z)=E[Z^2]-E[Z]^2={}^2A_x-A_x^2$, pues $Z^2=v^{2(K+1)}$ es el valor actual con la tasa $2\delta$ (la segunda esperanza ${}^2A$ del cap. 7). Además $E[L]=(b+P/d)A-P/d=0$ equivale a $P=b\,d\,A/(1-A)=b/\ddot a-b\,d$, la ecuación [(9.4)](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#eq:mact09-pda). Para el mixto, el beneficio y las primas terminan los dos en $T=\min(K+1,n)$ y se repite el cálculo con $Z=v^T$. $\blacksquare$
+**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-var).** $L=b\,Z-P\,\ddot a_{\overline{K+1}|}=b\,Z-P\,\dfrac{1-Z}{d}=\Bigl(b+\dfrac Pd\Bigr)Z-\dfrac Pd$. Como $P/d$ es una constante, $\operatorname{Var}(L)=(b+P/d)^2\operatorname{Var}(Z)$ y $\operatorname{Var}(Z)=E[Z^2]-E[Z]^2={}^2A_x-A_x^2$, pues $Z^2=v^{2(K+1)}$ es el valor actual con la tasa $2\delta$ (la segunda esperanza ${}^2A$ del cap. 7). Además $E[L]=(b+P/d)A-P/d=0$ equivale a $P=b\,d\,A/(1-A)=b/\ddot a-b\,d$, la ecuación [(9.4)](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#eq:mact09-pda). Para el mixto, el beneficio y las primas terminan los dos en $T=\min(K+1,n)$ y se repite el cálculo con $Z=v^T$.
 
 ∎
 
@@ -305,7 +305,7 @@ Entre los dos primeros hay una identidad y una desigualdad.
 
 **Proposición 9.11** (el riesgo lineal es el doble de la pérdida esperada, y no supera al cuadrático). Si $E[L]=0$, entonces $E|L|=2\,E[L^+]$, con $L^+=\max(L,0)$, y $E|L|\le\sigma_L$.
 
-**Demostración · [Proposición 9.11](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-lineal).** Con $L=L^+-L^-$ y $|L|=L^++L^-$, $E[L]=E[L^+]-E[L^-]=0$ da $E[L^-]=E[L^+]$, y $E|L|=E[L^+]+E[L^-]=2E[L^+]$. La segunda afirmación es la desigualdad de Cauchy-Schwarz con $|L|$ y 1: $E|L|=E[|L|\cdot1]\le\sqrt{E[L^2]\,E[1]}=\sigma_L$. $\blacksquare$
+**Demostración · [Proposición 9.11](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-lineal).** Con $L=L^+-L^-$ y $|L|=L^++L^-$, $E[L]=E[L^+]-E[L^-]=0$ da $E[L^-]=E[L^+]$, y $E|L|=E[L^+]+E[L^-]=2E[L^+]$. La segunda afirmación es la desigualdad de Cauchy-Schwarz con $|L|$ y 1: $E|L|=E[|L|\cdot1]\le\sqrt{E[L^2]\,E[1]}=\sigma_L$.
 
 ∎
 
@@ -335,7 +335,7 @@ $$
 P_\alpha=\frac{b\,v^{m+1}}{\ddot a_{\overline{m+1}|}}=\frac{b\,d}{(1+i)^{m+1}-1}.\tag{9.9}
 $$
 
-**Demostración · [Proposición 9.14](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-pct-vit).** $L(k)=b\,v^{k+1}-P\,\ddot a_{\overline{k+1}|}$ es estrictamente decreciente en $k$ para $P>0$: $b\,v^{k+1}$ baja y $P\,\ddot a_{\overline{k+1}|}$ sube. Con la prima $P_\alpha$ definida arriba, $L(m)=0$, luego $L(k)\le0$ para $k\ge m$ y $L>0$ solo si $K\le m-1$, con probabilidad $P(K\le m-1)\le\alpha$ porque $m$ es el menor $k$ con $P(K\le k)>\alpha$. Es la menor: si $P<P_\alpha$ entonces $L(m)>0$ y también $L(k)>0$ para $k\le m$, y $P(L>0)\ge P(K\le m)>\alpha$. La segunda forma sale de $\ddot a_{\overline{m+1}|}=(1-v^{m+1})/d$: $b\,v^{m+1}d/(1-v^{m+1})=b\,d/((1+i)^{m+1}-1)$. $\blacksquare$
+**Demostración · [Proposición 9.14](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-pct-vit).** $L(k)=b\,v^{k+1}-P\,\ddot a_{\overline{k+1}|}$ es estrictamente decreciente en $k$ para $P>0$: $b\,v^{k+1}$ baja y $P\,\ddot a_{\overline{k+1}|}$ sube. Con la prima $P_\alpha$ definida arriba, $L(m)=0$, luego $L(k)\le0$ para $k\ge m$ y $L>0$ solo si $K\le m-1$, con probabilidad $P(K\le m-1)\le\alpha$ porque $m$ es el menor $k$ con $P(K\le k)>\alpha$. Es la menor: si $P<P_\alpha$ entonces $L(m)>0$ y también $L(k)>0$ para $k\le m$, y $P(L>0)\ge P(K\le m)>\alpha$. La segunda forma sale de $\ddot a_{\overline{m+1}|}=(1-v^{m+1})/d$: $b\,v^{m+1}d/(1-v^{m+1})=b\,d/((1+i)^{m+1}-1)$.
 
 ∎
 

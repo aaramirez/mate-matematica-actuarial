@@ -86,7 +86,7 @@ $$
 {}_{t+h}p^{ij}_x={}_tp^{ij}_x\bigl(1-\mu^{j\cdot}_{x+t}h\bigr)+\sum_{k\ne j}{}_tp^{ik}_x\,\mu^{kj}_{x+t}\,h+o(h).
 $$
 
-Se resta ${}_tp^{ij}_x$, se divide entre $h$ y se hace $h\to0^+$: queda [(18.3)](https://aaramirez.github.io/mate-matematica-actuarial/18-modelos-multiestado.html#eq:mact18-kolm). La suma de las probabilidades de una fila se conserva: $\sum_j\partial_t\,{}_tp^{ij}_x=\sum_k{}_tp^{ik}_x\sum_j Q_{kj}=0$, porque cada fila de $Q$ suma cero, y como al inicio vale 1, vale 1 siempre. $\blacksquare$
+Se resta ${}_tp^{ij}_x$, se divide entre $h$ y se hace $h\to0^+$: queda [(18.3)](https://aaramirez.github.io/mate-matematica-actuarial/18-modelos-multiestado.html#eq:mact18-kolm). La suma de las probabilidades de una fila se conserva: $\sum_j\partial_t\,{}_tp^{ij}_x=\sum_k{}_tp^{ik}_x\sum_j Q_{kj}=0$, porque cada fila de $Q$ suma cero, y como al inicio vale 1, vale 1 siempre.
 
 ∎
 
@@ -222,7 +222,7 @@ $$
 {}_tV^{(i)}=b_i\,h+e^{-\delta h}\Bigl[\bigl(1-\mu^{i\cdot}h\bigr){}_{t+h}V^{(i)}+\sum_{j\ne i}\mu^{ij}h\bigl(b_{ij}+{}_{t+h}V^{(j)}\bigr)\Bigr]+o(h).
 $$
 
-Se desarrolla $e^{-\delta h}=1-\delta h+o(h)$ y ${}_{t+h}V^{(i)}={}_tV^{(i)}+h\,\tfrac{d}{dt}{}_tV^{(i)}+o(h)$, se agrupa lo que multiplica a $h$, se pasa ${}_tV^{(i)}$ al otro lado, se divide entre $h$ y se hace $h\to0^+$. Queda $\tfrac{d}{dt}{}_tV^{(i)}=\delta\,{}_tV^{(i)}-b_i-\sum_{j\ne i}\mu^{ij}\bigl(b_{ij}+{}_tV^{(j)}-{}_tV^{(i)}\bigr)$, porque $\mu^{i\cdot}{}_tV^{(i)}$ del término «no se mueve» se combina con el $\sum_j\mu^{ij}{}_tV^{(i)}$. $\blacksquare$
+Se desarrolla $e^{-\delta h}=1-\delta h+o(h)$ y ${}_{t+h}V^{(i)}={}_tV^{(i)}+h\,\tfrac{d}{dt}{}_tV^{(i)}+o(h)$, se agrupa lo que multiplica a $h$, se pasa ${}_tV^{(i)}$ al otro lado, se divide entre $h$ y se hace $h\to0^+$. Queda $\tfrac{d}{dt}{}_tV^{(i)}=\delta\,{}_tV^{(i)}-b_i-\sum_{j\ne i}\mu^{ij}\bigl(b_{ij}+{}_tV^{(j)}-{}_tV^{(i)}\bigr)$, porque $\mu^{i\cdot}{}_tV^{(i)}$ del término «no se mueve» se combina con el $\sum_j\mu^{ij}{}_tV^{(i)}$.
 
 ∎
 
@@ -428,7 +428,7 @@ $$
 \hat\mu^{ij}=\frac{N_{ij}}{R_i},\qquad \widehat{\operatorname{Var}}\bigl(\hat\mu^{ij}\bigr)=\frac{N_{ij}}{R_i^{\,2}}.\tag{18.10}
 $$
 
-**Demostración · [Proposición 18.6](https://aaramirez.github.io/mate-matematica-actuarial/18-modelos-multiestado.html#mact18-mv).** Una persona que está $r$ años en $i$ antes de saltar a $j$ aporta a la verosimilitud la densidad de permanecer $r$ años, $\exp(-\mu^{i\cdot}r)$, por la fuerza del salto, $\mu^{ij}$; una que no ha saltado al final aporta solo $\exp(-\mu^{i\cdot}r)$. Lo propio de varios estados está en el exponente: como $\mu^{i\cdot}=\sum_{j\ne i}\mu^{ij}$, el tiempo $r$ pasado en $i$ resta a cada flecha que sale de $i$, y al multiplicar sobre las personas queda $\prod_{i\ne j}(\mu^{ij})^{N_{ij}}\exp(-\mu^{ij}R_i)$, con $R_i$ la suma de los tiempos pasados en $i$. Cada flecha $i\to j$ aparece en un solo factor, que depende solo de $\mu^{ij}$: se maximizan por separado. Cada una es la verosimilitud del [cap. 15](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html), $\mu^{D}e^{-\mu E}$, cuyo máximo es $D/E$ y cuya varianza estimada es $D/E^2$. $\blacksquare$
+**Demostración · [Proposición 18.6](https://aaramirez.github.io/mate-matematica-actuarial/18-modelos-multiestado.html#mact18-mv).** Una persona que está $r$ años en $i$ antes de saltar a $j$ aporta a la verosimilitud la densidad de permanecer $r$ años, $\exp(-\mu^{i\cdot}r)$, por la fuerza del salto, $\mu^{ij}$; una que no ha saltado al final aporta solo $\exp(-\mu^{i\cdot}r)$. Lo propio de varios estados está en el exponente: como $\mu^{i\cdot}=\sum_{j\ne i}\mu^{ij}$, el tiempo $r$ pasado en $i$ resta a cada flecha que sale de $i$, y al multiplicar sobre las personas queda $\prod_{i\ne j}(\mu^{ij})^{N_{ij}}\exp(-\mu^{ij}R_i)$, con $R_i$ la suma de los tiempos pasados en $i$. Cada flecha $i\to j$ aparece en un solo factor, que depende solo de $\mu^{ij}$: se maximizan por separado. Cada una es la verosimilitud del [cap. 15](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html), $\mu^{D}e^{-\mu E}$, cuyo máximo es $D/E$ y cuya varianza estimada es $D/E^2$.
 
 ∎
 

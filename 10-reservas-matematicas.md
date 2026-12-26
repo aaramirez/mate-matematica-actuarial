@@ -77,7 +77,7 @@ $$
 {}_tE_x\,{}_tV=b\bigl(A^1_{x:\overline{n}|}-A^1_{x:\overline{t}|}\bigr)-P\bigl(\ddot a_{x:\overline{n}|}-\ddot a_{x:\overline{t}|}\bigr)=\bigl(b\,A^1_{x:\overline{n}|}-P\,\ddot a_{x:\overline{n}|}\bigr)+P\,\ddot a_{x:\overline{t}|}-b\,A^1_{x:\overline{t}|}.
 $$
 
-El primer paréntesis es $E[{}_0L]=0$ por equivalencia. Queda ${}_tE_x\,{}_tV=P\,\ddot a_{x:\overline{t}|}-b\,A^1_{x:\overline{t}|}$; se divide entre ${}_tE_x$. $\blacksquare$
+El primer paréntesis es $E[{}_0L]=0$ por equivalencia. Queda ${}_tE_x\,{}_tV=P\,\ddot a_{x:\overline{t}|}-b\,A^1_{x:\overline{t}|}$; se divide entre ${}_tE_x$.
 
 ∎
 
@@ -99,7 +99,7 @@ $$
 \bigl({}_tV+P\bigr)(1+i)=q_{x+t}\,b_{t+1}+p_{x+t}\,{}_{t+1}V,\qquad {}_{t+1}V=\frac{({}_tV+P)(1+i)-q_{x+t}\,b_{t+1}}{p_{x+t}}.\tag{10.3}
 $$
 
-**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-fackler).** La reserva ${}_tV$ es el VAA de lo que viene desde $t$, con la prima de $t$ todavía por cobrar. Se condiciona en el año $t+1$: ${}_tV=-P+v\,q_{x+t}\,b_{t+1}+v\,p_{x+t}\,{}_{t+1}V$, porque se cobra $P$ ahora (cuenta como menos reserva), con probabilidad $q_{x+t}$ se paga $b_{t+1}$ al final del año y con probabilidad $p_{x+t}$ se llega a $t+1$ con una reserva ${}_{t+1}V$ (esto es el VAA a $t+1$ y se descuenta un año). Se pasa $-P$ al otro lado y se multiplica por $1+i$. $\blacksquare$
+**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-fackler).** La reserva ${}_tV$ es el VAA de lo que viene desde $t$, con la prima de $t$ todavía por cobrar. Se condiciona en el año $t+1$: ${}_tV=-P+v\,q_{x+t}\,b_{t+1}+v\,p_{x+t}\,{}_{t+1}V$, porque se cobra $P$ ahora (cuenta como menos reserva), con probabilidad $q_{x+t}$ se paga $b_{t+1}$ al final del año y con probabilidad $p_{x+t}$ se llega a $t+1$ con una reserva ${}_{t+1}V$ (esto es el VAA a $t+1$ y se descuenta un año). Se pasa $-P$ al otro lado y se multiplica por $1+i$.
 
 ∎
 
@@ -170,7 +170,7 @@ $$
 
 y se aproxima por **interpolación lineal** (*linear interpolation*) con $(1-s)\,({}_tV+P)+s\,{}_{t+1}V$.
 
-**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-frac).** Desde $t+s$ quedan $1-s$ años de año de póliza sin prima por cobrar; si $(x+t+s)$ muere antes de $t+1$ se paga $b_{t+1}$ al final del año de póliza, es decir, dentro de $1-s$ años; si vive, la reserva a $t+1$ vale ${}_{t+1}V$ (ya con la prima que vence ahí restada). Se descuenta $1-s$ años. Para $s=0$ la fórmula da $v[q\,b+p\,{}_{t+1}V]={}_tV+P$ por [(10.3)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-fackler); para $s\to1$ da ${}_{t+1}V$. La interpolación lineal une esos dos extremos con una recta. $\blacksquare$
+**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-frac).** Desde $t+s$ quedan $1-s$ años de año de póliza sin prima por cobrar; si $(x+t+s)$ muere antes de $t+1$ se paga $b_{t+1}$ al final del año de póliza, es decir, dentro de $1-s$ años; si vive, la reserva a $t+1$ vale ${}_{t+1}V$ (ya con la prima que vence ahí restada). Se descuenta $1-s$ años. Para $s=0$ la fórmula da $v[q\,b+p\,{}_{t+1}V]={}_tV+P$ por [(10.3)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-fackler); para $s\to1$ da ${}_{t+1}V$. La interpolación lineal une esos dos extremos con una recta.
 
 ∎
 
@@ -192,7 +192,7 @@ $$
 
 Con la condición final ${}_n\bar V=0$ en el temporal, ${}_n\bar V=b$ en el mixto, y ${}_{\omega-x}\bar V=b$ en el vitalicio (a la edad límite).
 
-**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-thiele).** La reserva es ${}_t\bar V=\dfrac{1}{v^t\,{}_tp_x}\Bigl[\displaystyle\int_t^nb\,v^s\,{}_sp_x\,\mu_{x+s}\,ds-\bar P\int_t^nv^s\,{}_sp_x\,ds+(\text{beneficio por vida})\Bigr]$. Sea $F(t)=v^t\,{}_tp_x\,{}_t\bar V$ el corchete. Se deriva con la regla de Leibniz: $F'(t)=-v^t\,{}_tp_x\,(b\,\mu_{x+t}-\bar P)$. Por otro lado, $\frac{d}{dt}\bigl(v^t\,{}_tp_x\bigr)=-(\delta+\mu_{x+t})\,v^t\,{}_tp_x$, así que $F'=v^t\,{}_tp_x\bigl[{}_t\bar V'-(\delta+\mu_{x+t}){}_t\bar V\bigr]$. Se igualan los dos $F'$, se divide entre $v^t\,{}_tp_x$ y se despeja la derivada: ${}_t\bar V'=(\delta+\mu_{x+t}){}_t\bar V-b\mu_{x+t}+\bar P$, que es [(10.6)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-thiele). La condición final sale de la definición: en $t=n$ ya no queda tiempo para pagar primas ni muertes, solo el beneficio por vida. $\blacksquare$
+**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-thiele).** La reserva es ${}_t\bar V=\dfrac{1}{v^t\,{}_tp_x}\Bigl[\displaystyle\int_t^nb\,v^s\,{}_sp_x\,\mu_{x+s}\,ds-\bar P\int_t^nv^s\,{}_sp_x\,ds+(\text{beneficio por vida})\Bigr]$. Sea $F(t)=v^t\,{}_tp_x\,{}_t\bar V$ el corchete. Se deriva con la regla de Leibniz: $F'(t)=-v^t\,{}_tp_x\,(b\,\mu_{x+t}-\bar P)$. Por otro lado, $\frac{d}{dt}\bigl(v^t\,{}_tp_x\bigr)=-(\delta+\mu_{x+t})\,v^t\,{}_tp_x$, así que $F'=v^t\,{}_tp_x\bigl[{}_t\bar V'-(\delta+\mu_{x+t}){}_t\bar V\bigr]$. Se igualan los dos $F'$, se divide entre $v^t\,{}_tp_x$ y se despeja la derivada: ${}_t\bar V'=(\delta+\mu_{x+t}){}_t\bar V-b\mu_{x+t}+\bar P$, que es [(10.6)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-thiele). La condición final sale de la definición: en $t=n$ ya no queda tiempo para pagar primas ni muertes, solo el beneficio por vida.
 
 ∎
 
@@ -316,13 +316,13 @@ $$
 {}_tV=\sum_{h=0}^{t-1}\bigl(P-P^R_h\bigr)\,(1+i)^{t-h}=-\sum_{h=t}^{n-1}\bigl(P-P^R_h\bigr)\,(1+i)^{t-h}\qquad(\text{temporal, }{}_nV=0).\tag{10.8}
 $$
 
-**Demostración · [Teorema 10.9](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-lidstone).** De [(10.4)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-pp), $P-P^R_h=v\,{}_{h+1}V-{}_hV$, es decir, ${}_{h+1}V=\bigl({}_hV+P-P^R_h\bigr)(1+i)$: la reserva solo crece con interés más el ahorro neto, sin mortalidad en la fórmula (la mortalidad ya está dentro de $P^R_h$). Se itera desde ${}_0V=0$: ${}_tV=\sum_{h=0}^{t-1}(P-P^R_h)(1+i)^{t-h}$. Para el segundo miembro, en $t=n$ la suma vale ${}_nV=0$; multiplicada por $(1+i)^{t-n}$ queda $\sum_{h=0}^{n-1}(P-P^R_h)(1+i)^{t-h}=0$, y partiéndola en $h<t$ y $h\ge t$ se pasa el segundo tramo al otro lado. $\blacksquare$
+**Demostración · [Teorema 10.9](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-lidstone).** De [(10.4)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-pp), $P-P^R_h=v\,{}_{h+1}V-{}_hV$, es decir, ${}_{h+1}V=\bigl({}_hV+P-P^R_h\bigr)(1+i)$: la reserva solo crece con interés más el ahorro neto, sin mortalidad en la fórmula (la mortalidad ya está dentro de $P^R_h$). Se itera desde ${}_0V=0$: ${}_tV=\sum_{h=0}^{t-1}(P-P^R_h)(1+i)^{t-h}$. Para el segundo miembro, en $t=n$ la suma vale ${}_nV=0$; multiplicada por $(1+i)^{t-n}$ queda $\sum_{h=0}^{n-1}(P-P^R_h)(1+i)^{t-h}=0$, y partiéndola en $h<t$ y $h\ge t$ se pasa el segundo tramo al otro lado.
 
 ∎
 
 **Corolario 10.10** (el signo de la reserva). Sea un temporal (${}_nV=0$) y $s_h=P-P^R_h$ el ahorro neto del año $h+1$. Si $s_h\ge0$ para $h<m$ y $s_h\le0$ para $h\ge m$ (primero se ahorra y después se gasta), entonces ${}_tV\ge0$ para todo $t$. Si el patrón es el contrario (primero $s_h\le0$ y después $s_h\ge0$), entonces ${}_tV\le0$ para todo $t$.
 
-**Demostración · [Corolario 10.10](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-lid-signo).** Para $t\le m$, ${}_tV=\sum_{h<t}s_h(1+i)^{t-h}$ es suma de términos $\ge0$ (primer miembro de [(10.8)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-lid)). Para $t>m$, la segunda expresión de [(10.8)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-lid) da ${}_tV=-\sum_{h\ge t}s_h(1+i)^{t-h}\ge0$, porque en ese tramo $s_h\le0$. El caso contrario es igual con las desigualdades invertidas. $\blacksquare$
+**Demostración · [Corolario 10.10](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-lid-signo).** Para $t\le m$, ${}_tV=\sum_{h<t}s_h(1+i)^{t-h}$ es suma de términos $\ge0$ (primer miembro de [(10.8)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-lid)). Para $t>m$, la segunda expresión de [(10.8)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-lid) da ${}_tV=-\sum_{h\ge t}s_h(1+i)^{t-h}\ge0$, porque en ese tramo $s_h\le0$. El caso contrario es igual con las desigualdades invertidas.
 
 ∎
 

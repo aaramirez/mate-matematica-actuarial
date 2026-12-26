@@ -110,7 +110,7 @@ $$
 
 y $AL_{65}=\alpha\,(65-x_0)\,S^F\,\ddot a^{(12)}_{65}$, el valor de la pensión completa.
 
-**Demostración · [Teorema 19.4](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-recurrencia).** Con $t=65-x$ y $m=x-x_0$ años de servicio hoy, $AL_x+NC_x={}_tp^{(\tau)}_x\,v^t\,\alpha S^F\ddot a\,(m+1)$, el valor actual de $m+1$ unidades. A la edad $x+1$ quedan $t-1$ años y $AL_{x+1}={}_{t-1}p^{(\tau)}_{x+1}\,v^{t-1}\,\alpha S^F\ddot a\,(m+1)$: el salario final proyectado es el mismo, porque el salario del año $x$ ya sigue la escala. Como ${}_tp^{(\tau)}_x=p^{(\tau)}_x\,{}_{t-1}p^{(\tau)}_{x+1}$ y $v^t=v\,v^{t-1}$, se obtiene $AL_x+NC_x=p^{(\tau)}_x\,v\,AL_{x+1}$, que es la ecuación [(19.6)](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#eq:mact19-rec). Para $x=65$ no hay descuento ni salidas: $AL_{65}$ es el valor de las 30 unidades. $\blacksquare$
+**Demostración · [Teorema 19.4](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-recurrencia).** Con $t=65-x$ y $m=x-x_0$ años de servicio hoy, $AL_x+NC_x={}_tp^{(\tau)}_x\,v^t\,\alpha S^F\ddot a\,(m+1)$, el valor actual de $m+1$ unidades. A la edad $x+1$ quedan $t-1$ años y $AL_{x+1}={}_{t-1}p^{(\tau)}_{x+1}\,v^{t-1}\,\alpha S^F\ddot a\,(m+1)$: el salario final proyectado es el mismo, porque el salario del año $x$ ya sigue la escala. Como ${}_tp^{(\tau)}_x=p^{(\tau)}_x\,{}_{t-1}p^{(\tau)}_{x+1}$ y $v^t=v\,v^{t-1}$, se obtiene $AL_x+NC_x=p^{(\tau)}_x\,v\,AL_{x+1}$, que es la ecuación [(19.6)](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#eq:mact19-rec). Para $x=65$ no hay descuento ni salidas: $AL_{65}$ es el valor de las 30 unidades.
 
 ∎
 
@@ -122,7 +122,7 @@ La recurrencia da la identidad $\mathrm{VB}_x=AL_x+\mathrm{VCN}_x$ del método.
 
 **Proposición 19.5** (el valor de los beneficios se reparte exactamente). Con la recurrencia [(19.6)](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#eq:mact19-rec), $\mathrm{VB}_x=AL_x+\mathrm{VCN}_x$ para cada edad $x$.
 
-**Demostración · [Proposición 19.5](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-identidad).** Se multiplica la recurrencia de la edad $y$ por $v^{y-x}\,{}_{y-x}p^{(\tau)}_x$ y se escribe $AL_y+NC_y=v\,p^{(\tau)}_y\,AL_{y+1}$: $v^{y-x}\,{}_{y-x}p^{(\tau)}_x\,NC_y=v^{y+1-x}\,{}_{y+1-x}p^{(\tau)}_x\,AL_{y+1}-v^{y-x}\,{}_{y-x}p^{(\tau)}_x\,AL_y$. Al sumar en $y=x,\dots,64$ los términos se cancelan de a pares (suma telescópica) y queda $\mathrm{VCN}_x=v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,AL_{65}-AL_x$. Pero $v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,AL_{65}$ es el valor actual de la pensión completa, es decir $\mathrm{VB}_x$. $\blacksquare$
+**Demostración · [Proposición 19.5](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-identidad).** Se multiplica la recurrencia de la edad $y$ por $v^{y-x}\,{}_{y-x}p^{(\tau)}_x$ y se escribe $AL_y+NC_y=v\,p^{(\tau)}_y\,AL_{y+1}$: $v^{y-x}\,{}_{y-x}p^{(\tau)}_x\,NC_y=v^{y+1-x}\,{}_{y+1-x}p^{(\tau)}_x\,AL_{y+1}-v^{y-x}\,{}_{y-x}p^{(\tau)}_x\,AL_y$. Al sumar en $y=x,\dots,64$ los términos se cancelan de a pares (suma telescópica) y queda $\mathrm{VCN}_x=v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,AL_{65}-AL_x$. Pero $v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,AL_{65}$ es el valor actual de la pensión completa, es decir $\mathrm{VB}_x$.
 
 ∎
 
@@ -138,7 +138,7 @@ con $\mathrm{VS}$ el valor actual de los salarios futuros en servicio. El costo 
 
 **Proposición 19.6** (la edad de entrada cumple la misma recurrencia). Con $AL_x=\mathrm{VB}_x-c\,\mathrm{VS}_x$ y $NC_x=c\,S_x$, vale $(AL_x+NC_x)(1+i)=p^{(\tau)}_x\,AL_{x+1}$, y $AL_x=0$ en la entrada.
 
-**Demostración · [Proposición 19.6](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-een-rec).** $\mathrm{VB}_x=v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,B\ddot a$ y $\mathrm{VB}_x=v\,p^{(\tau)}_x\,\mathrm{VB}_{x+1}$ (mismo argumento que en la demostración anterior, con todo el beneficio). Por otro lado $\mathrm{VS}_x=S_x+v\,p^{(\tau)}_x\,\mathrm{VS}_{x+1}$ separando el primer término de la suma. Entonces $AL_x+c\,S_x=\mathrm{VB}_x-c\,\mathrm{VS}_x+c\,S_x=v\,p^{(\tau)}_x\bigl(\mathrm{VB}_{x+1}-c\,\mathrm{VS}_{x+1}\bigr)=v\,p^{(\tau)}_x\,AL_{x+1}$. En la entrada, $\mathrm{VS}_{x_0}$ y $c$ se definen para que $AL_{x_0}=\mathrm{VB}_{x_0}-c\,\mathrm{VS}_{x_0}=0$. $\blacksquare$
+**Demostración · [Proposición 19.6](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-een-rec).** $\mathrm{VB}_x=v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,B\ddot a$ y $\mathrm{VB}_x=v\,p^{(\tau)}_x\,\mathrm{VB}_{x+1}$ (mismo argumento que en la demostración anterior, con todo el beneficio). Por otro lado $\mathrm{VS}_x=S_x+v\,p^{(\tau)}_x\,\mathrm{VS}_{x+1}$ separando el primer término de la suma. Entonces $AL_x+c\,S_x=\mathrm{VB}_x-c\,\mathrm{VS}_x+c\,S_x=v\,p^{(\tau)}_x\bigl(\mathrm{VB}_{x+1}-c\,\mathrm{VS}_{x+1}\bigr)=v\,p^{(\tau)}_x\,AL_{x+1}$. En la entrada, $\mathrm{VS}_{x_0}$ y $c$ se definen para que $AL_{x_0}=\mathrm{VB}_{x_0}-c\,\mathrm{VS}_{x_0}=0$.
 
 ∎
 

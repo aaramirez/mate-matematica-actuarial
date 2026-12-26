@@ -657,7 +657,7 @@ La media es el centro de gravedad y la mediana el punto medio, y cada una es la 
 
 **Proposición 1.4** (la media y la mediana como resúmenes óptimos). Sean $a_1,\dots,a_n$ las edades de $n$ personas. La media $\bar a$ minimiza $\sum(a_i-c)^2$, y cualquier mediana minimiza $\sum|a_i-c|$.
 
-**Demostración · [Proposición 1.4](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-media-mediana).** Para la media, $\sum(a_i-c)^2=\sum(a_i-\bar a)^2+n(\bar a-c)^2$, porque el término cruzado $2(\bar a-c)\sum(a_i-\bar a)$ vale cero; el segundo sumando se anula solo si $c=\bar a$. Para la mediana, $g(c)=\sum|a_i-c|$ es lineal por tramos, y su pendiente en $c$ es (número de edades menores que $c$) menos (número de las mayores). Mientras haya menos de la mitad de las edades por debajo de $c$, la pendiente es negativa y $g$ baja al mover $c$ a la derecha; cuando hay más de la mitad por debajo, es positiva. El mínimo está donde cambia el signo: la mediana. $\blacksquare$
+**Demostración · [Proposición 1.4](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-media-mediana).** Para la media, $\sum(a_i-c)^2=\sum(a_i-\bar a)^2+n(\bar a-c)^2$, porque el término cruzado $2(\bar a-c)\sum(a_i-\bar a)$ vale cero; el segundo sumando se anula solo si $c=\bar a$. Para la mediana, $g(c)=\sum|a_i-c|$ es lineal por tramos, y su pendiente en $c$ es (número de edades menores que $c$) menos (número de las mayores). Mientras haya menos de la mitad de las edades por debajo de $c$, la pendiente es negativa y $g$ baja al mover $c$ a la derecha; cuando hay más de la mitad por debajo, es positiva. El mínimo está donde cambia el signo: la mediana.
 
 ∎
 
@@ -812,7 +812,7 @@ La figura siguiente muestra el cálculo y la escala con que las Naciones Unidas 
 
 **Proposición 1.5** (el índice de Whipple vale 100 sin atracción y 500 con atracción total). Si la población es la misma en cada una de las 40 edades de 23 a 62 años, $W=100$. Si todas las personas declaran una edad terminada en 0 o en 5, $W=500$. En general, $0\le W\le500$.
 
-**Demostración · [Proposición 1.5](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-whipple).** Sea $P_a$ la población declarada de edad $a$, $P=\sum_{a=23}^{62}P_a$ y $S=\sum_{a\in\{25,30,\dots,60\}}P_a$. Si $P_a=c$ para toda edad, $P=40c$ y $S=8c$ (en el rango hay cuatro edades terminadas en 0, que son 30, 40, 50 y 60, y cuatro terminadas en 5, que son 25, 35, 45 y 55), de donde $W=500\cdot8c/40c=100$. Si todos declaran una edad terminada en 0 o 5, ninguna persona aparece en las otras 32 edades, así que todas las de las 40 edades están en las ocho: $S=P$ y $W=500$. Como $S$ es una parte de $P$, $0\le S\le P$ y $0\le W\le500$. $\blacksquare$
+**Demostración · [Proposición 1.5](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-whipple).** Sea $P_a$ la población declarada de edad $a$, $P=\sum_{a=23}^{62}P_a$ y $S=\sum_{a\in\{25,30,\dots,60\}}P_a$. Si $P_a=c$ para toda edad, $P=40c$ y $S=8c$ (en el rango hay cuatro edades terminadas en 0, que son 30, 40, 50 y 60, y cuatro terminadas en 5, que son 25, 35, 45 y 55), de donde $W=500\cdot8c/40c=100$. Si todos declaran una edad terminada en 0 o 5, ninguna persona aparece en las otras 32 edades, así que todas las de las 40 edades están en las ocho: $S=P$ y $W=500$. Como $S$ es una parte de $P$, $0\le S\le P$ y $0\le W\le500$.
 
 ∎
 
@@ -846,7 +846,7 @@ $$
 \mathrm{SMAM}=\frac{15+5\sum_{g}s_g-50\,s_{50}}{1-s_{50}}.\tag{1.4}
 $$
 
-**Demostración · [Proposición 1.6](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-smam).** Sea $T$ la edad a la primera unión ($T=\infty$ si no hay) y $S(a)=P(T>a)$ la proporción de solteros a la edad $a$. Los años que se pasan solteros antes de los 50 son $\min(T,50)$, con valor esperado $\int_0^{50}S(a)\,da$. Antes de los 15, $S=1$ y aporta 15; cada grupo de 5 años aporta $5\,s_g$ si $s_g$ es el promedio de $S$ en el grupo. Luego $E[\min(T,50)]=15+5\sum_gs_g$. Por otra parte, $E[\min(T,50)]=(1-s_{50})\,E[T\mid T\le50]+50\,s_{50}$: quienes se unen antes de los 50 pasan solteros $E[T\mid T\le50]=\mathrm{SMAM}$ años en promedio, y los que no se unen, 50. Al igualar y despejar sale la fórmula. $\blacksquare$
+**Demostración · [Proposición 1.6](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-smam).** Sea $T$ la edad a la primera unión ($T=\infty$ si no hay) y $S(a)=P(T>a)$ la proporción de solteros a la edad $a$. Los años que se pasan solteros antes de los 50 son $\min(T,50)$, con valor esperado $\int_0^{50}S(a)\,da$. Antes de los 15, $S=1$ y aporta 15; cada grupo de 5 años aporta $5\,s_g$ si $s_g$ es el promedio de $S$ en el grupo. Luego $E[\min(T,50)]=15+5\sum_gs_g$. Por otra parte, $E[\min(T,50)]=(1-s_{50})\,E[T\mid T\le50]+50\,s_{50}$: quienes se unen antes de los 50 pasan solteros $E[T\mid T\le50]=\mathrm{SMAM}$ años en promedio, y los que no se unen, 50. Al igualar y despejar sale la fórmula.
 
 ∎
 
@@ -885,7 +885,7 @@ $$
 P(t)-A(t)\ge P_0\Bigl(tr+\tfrac{t(t-1)}2r^2\Bigr)-ct=t\Bigl[P_0r-c+P_0\tfrac{(t-1)}2r^2\Bigr].
 $$
 
-El corchete crece con $t$ y es positivo cuando $t-1>2(c-P_0r)/(P_0r^2)$; basta tomar $t^\*=\max\{1,\;1+2(c-P_0r)/(P_0r^2)\}$. $\blacksquare$
+El corchete crece con $t$ y es positivo cuando $t-1>2(c-P_0r)/(P_0r^2)$; basta tomar $t^\*=\max\{1,\;1+2(c-P_0r)/(P_0r^2)\}$.
 
 ∎
 
@@ -897,7 +897,7 @@ $$
 P(T)=P(0)\,\exp\!\Bigl(\int_0^T\bigl(b(t)-d(t)\bigr)\,dt\Bigr).\tag{1.6}
 $$
 
-**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-brecha).** En una población cerrada, $P'(t)=B(t)-D(t)=\bigl(b(t)-d(t)\bigr)P(t)$. Como $P>0$, $\dfrac{d}{dt}\ln P(t)=P'/P=b(t)-d(t)$, y al integrar de 0 a $T$, $\ln P(T)-\ln P(0)=\int_0^T(b-d)\,dt$. Al exponenciar sale la fórmula. $\blacksquare$
+**Demostración · [Proposición 1.8](https://aaramirez.github.io/mate-matematica-actuarial/01-demografia.html#mact01-brecha).** En una población cerrada, $P'(t)=B(t)-D(t)=\bigl(b(t)-d(t)\bigr)P(t)$. Como $P>0$, $\dfrac{d}{dt}\ln P(t)=P'/P=b(t)-d(t)$, y al integrar de 0 a $T$, $\ln P(T)-\ln P(0)=\int_0^T(b-d)\,dt$. Al exponenciar sale la fórmula.
 
 ∎
 
@@ -1079,7 +1079,7 @@ $$
 \frac{P(t+1)-P(t)}{E_t}=\underbrace{\frac{B}{E_t}}_{\text{natalidad}}-\underbrace{\frac{D}{E_t}}_{\text{mortalidad}}+\underbrace{\frac{M}{E_t}}_{\text{migración neta}}.\tag{2.3}
 $$
 
-**Demostración · [Proposición 2.3](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-tasas).** Se divide la ecuación [(2.1)](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#eq:mact02-comp) entre $E_t>0$; vale con cualquier denominador positivo, y el curso elige uno según la tasa (ver abajo). $\blacksquare$
+**Demostración · [Proposición 2.3](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-tasas).** Se divide la ecuación [(2.1)](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#eq:mact02-comp) entre $E_t>0$; vale con cualquier denominador positivo, y el curso elige uno según la tasa (ver abajo).
 
 ∎
 
@@ -1137,7 +1137,7 @@ y con edades simples, $\sum_x f_x$.
 
 **Proposición 2.7** (lectura de la TGF). La TGF es el número esperado de hijos de una mujer que viviera todos sus años fértiles con las tasas por edad de un año y no muriera antes de los 50.
 
-**Demostración · [Proposición 2.7](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-tgf-lectura).** Una mujer sin mortalidad pasa un año en cada edad simple $x$ y, en ese año, tiene en promedio $f_x$ hijos (una tasa es nacimientos por mujer-año). Por linealidad de la esperanza, el número esperado de hijos es la suma de $f_x$ de 15 a 49. Si la tasa es constante en cada grupo de cinco años, la suma de cinco edades iguales es $5f_g$. $\blacksquare$
+**Demostración · [Proposición 2.7](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-tgf-lectura).** Una mujer sin mortalidad pasa un año en cada edad simple $x$ y, en ese año, tiene en promedio $f_x$ hijos (una tasa es nacimientos por mujer-año). Por linealidad de la esperanza, el número esperado de hijos es la suma de $f_x$ de 15 a 49. Si la tasa es constante en cada grupo de cinco años, la suma de cinco edades iguales es $5f_g$.
 
 ∎
 
@@ -1169,7 +1169,7 @@ $$
 
 con $\bar S$ la supervivencia media de las madres.
 
-**Demostración · [Proposición 2.9](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-reemplazo).** Por definición $\text{TBR}=a\cdot\text{TGF}$ y $\bar S=\text{TNR}/\text{TBR}$, luego $\text{TNR}=a\bar S\cdot\text{TGF}$. Si $\bar S$ no cambia (misma forma de las tasas y misma mortalidad), $\text{TNR}=1$ exactamente cuando $\text{TGF}=1/(a\bar S)$. $\blacksquare$
+**Demostración · [Proposición 2.9](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-reemplazo).** Por definición $\text{TBR}=a\cdot\text{TGF}$ y $\bar S=\text{TNR}/\text{TBR}$, luego $\text{TNR}=a\bar S\cdot\text{TGF}$. Si $\bar S$ no cambia (misma forma de las tasas y misma mortalidad), $\text{TNR}=1$ exactamente cuando $\text{TGF}=1/(a\bar S)$.
 
 ∎
 
@@ -1185,7 +1185,7 @@ $$
 r\approx\frac{\ln R_0}{T}.\tag{2.7}
 $$
 
-**Demostración · [Proposición 2.10](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-r).** Sea $Y$ una variable con densidad $\varphi(y)/R_0$, media $T$ y varianza $\sigma^2$ (la edad de la madre al nacer una hija). La ecuación de Lotka dice $R_0\,E[e^{-rY}]=1$. Al tomar logaritmos, $\ln R_0=-\ln E[e^{-rY}]$, y el desarrollo de los cumulantes da $-\ln E[e^{-rY}]=rT-\tfrac12r^2\sigma^2+O(r^3)$. Si $r$ es pequeña, $\ln R_0\approx rT$. $\blacksquare$
+**Demostración · [Proposición 2.10](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-r).** Sea $Y$ una variable con densidad $\varphi(y)/R_0$, media $T$ y varianza $\sigma^2$ (la edad de la madre al nacer una hija). La ecuación de Lotka dice $R_0\,E[e^{-rY}]=1$. Al tomar logaritmos, $\ln R_0=-\ln E[e^{-rY}]$, y el desarrollo de los cumulantes da $-\ln E[e^{-rY}]=rT-\tfrac12r^2\sigma^2+O(r^3)$. Si $r$ es pequeña, $\ln R_0\approx rT$.
 
 ∎
 
@@ -1317,7 +1317,7 @@ $$
 \text{TBM}=\frac DE=\sum_g c_g\,m_g,\qquad c_g\ge0,\ \sum_gc_g=1.\tag{2.8}
 $$
 
-**Demostración · [Proposición 2.11](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-promedio).** $D=\sum_gD_g=\sum_gm_gE_g$; se divide entre $E$. $\blacksquare$
+**Demostración · [Proposición 2.11](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-promedio).** $D=\sum_gD_g=\sum_gm_gE_g$; se divide entre $E$.
 
 ∎
 
@@ -1337,7 +1337,7 @@ Es la tasa bruta que tendría la población si tuviera la composición por edad 
 
 **Proposición 2.13** (propiedades de la estandarización). Sean $A$ y $B$ dos poblaciones con tasas $m^A_g$, $m^B_g$ y composiciones $c^A_g$, $c^B_g$. 1. $\text{TBM}^{\text{est}}$ es un promedio de las tasas específicas: queda entre $\min_gm_g$ y $\max_gm_g$. 2. Si $m^A_g=k\,m^B_g$ en todos los grupos, las tasas estandarizadas están en la razón $k$, sea cual sea el estándar. 3. (Descomposición) $\text{TBM}^A-\text{TBM}^B=\sum_g(c^A_g-c^B_g)\,\bar m_g+\sum_g(m^A_g-m^B_g)\,\bar c_g$, con $\bar m_g=\tfrac12(m^A_g+m^B_g)$ y $\bar c_g=\tfrac12(c^A_g+c^B_g)$: el primer sumando es el **efecto de composición** y el segundo, el **efecto de las tasas**. 4. Si $m^A_g<m^B_g$ en todos los grupos, entonces $\sum_gw_gm^A_g<\sum_gw_gm^B_g$ para todo estándar $w$.
 
-**Demostración · [Proposición 2.13](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-prop-est).** (1) Los $w_g$ son no negativos y suman 1: la suma ponderada de números está entre su mínimo y su máximo. (2) $\sum_gw_gkm^B_g=k\sum_gw_gm^B_g$. (3) Se desarrolla $\sum_g\bigl(c^A_gm^A_g-c^B_gm^B_g\bigr)$ con la identidad $ab-cd=\tfrac12(a-c)(b+d)+\tfrac12(b-d)(a+c)$, que se comprueba abriendo los dos productos: $\tfrac12(ab+ad-cb-cd)+\tfrac12(ab+bc-ad-cd)=ab-cd$. Aplicada con $a=c^A_g$, $b=m^A_g$, $c=c^B_g$ y $d=m^B_g$ y sumada sobre $g$, da la fórmula. (4) Los $w_g$ son no negativos y suman 1, así que alguno es positivo y $\sum_gw_g(m^B_g-m^A_g)>0$. $\blacksquare$
+**Demostración · [Proposición 2.13](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-prop-est).** (1) Los $w_g$ son no negativos y suman 1: la suma ponderada de números está entre su mínimo y su máximo. (2) $\sum_gw_gkm^B_g=k\sum_gw_gm^B_g$. (3) Se desarrolla $\sum_g\bigl(c^A_gm^A_g-c^B_gm^B_g\bigr)$ con la identidad $ab-cd=\tfrac12(a-c)(b+d)+\tfrac12(b-d)(a+c)$, que se comprueba abriendo los dos productos: $\tfrac12(ab+ad-cb-cd)+\tfrac12(ab+bc-ad-cd)=ab-cd$. Aplicada con $a=c^A_g$, $b=m^A_g$, $c=c^B_g$ y $d=m^B_g$ y sumada sobre $g$, da la fórmula. (4) Los $w_g$ son no negativos y suman 1, así que alguno es positivo y $\sum_gw_g(m^B_g-m^A_g)>0$.
 
 ∎
 
@@ -1575,7 +1575,7 @@ El geométrico y el exponencial son el mismo modelo con dos lenguajes, y la rela
 
 **Proposición 3.2** (tasa relativa y tiempo de duplicación). En el modelo aritmético la tasa relativa de crecimiento $P'(t)/P(t)=c/(P_0+ct)$ decrece con el tiempo; en el exponencial es constante e igual a $\delta$. La población se duplica en $P_0/c$ años en el aritmético y en $\ln 2/\delta$ años en el exponencial; el geométrico tarda $\ln2/\ln(1+r)$, lo mismo que el exponencial con $\delta=\ln(1+r)$.
 
-**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-prop-crec).** En el aritmético, $P'=c$ y $P'/P=c/(P_0+ct)$, que baja porque el denominador crece. En el exponencial, $P'=\delta P_0e^{\delta t}=\delta P$. La duplicación $P(t)=2P_0$ da $ct=P_0$ en el aritmético y $e^{\delta t}=2$, esto es $t=\ln2/\delta$, en el exponencial. En el geométrico, $(1+r)^t=2$ se resuelve tomando logaritmos: $t=\ln2/\ln(1+r)$. $\blacksquare$
+**Demostración · [Proposición 3.2](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-prop-crec).** En el aritmético, $P'=c$ y $P'/P=c/(P_0+ct)$, que baja porque el denominador crece. En el exponencial, $P'=\delta P_0e^{\delta t}=\delta P$. La duplicación $P(t)=2P_0$ da $ct=P_0$ en el aritmético y $e^{\delta t}=2$, esto es $t=\ln2/\delta$, en el exponencial. En el geométrico, $(1+r)^t=2$ se resuelve tomando logaritmos: $t=\ln2/\ln(1+r)$.
 
 ∎
 
@@ -1603,7 +1603,7 @@ Es creciente y tiende a $K$. Su velocidad $P'$ es máxima cuando $P=K/2$, en $t^
 
 **Demostración · [Teorema 3.3](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-teo-logistica).** La idea: la sustitución $u=1/P$ vuelve lineal la ecuación. Con $P>0$, $u'=-P'/P^2=-r/P+r/K=-ru+r/K$. Es una ecuación lineal, $u'+ru=r/K$, cuya solución es $u=1/K+Ce^{-rt}$ (se comprueba derivando: $u'=-rCe^{-rt}$ y $u'+ru=r/K$). Entonces $P=1/u=K/(1+KCe^{-rt})$. Con $P(0)=P_0$, $KC=K/P_0-1=e^b$, y queda [(3.2)](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#eq:mact03-sol). Como $e^{b-rt}\to0$ cuando $t\to\infty$, $P\to K$; y como $e^{b-rt}$ decrece, $P$ crece.
 
-Para la velocidad, $s=P/K$ da $P'=rKs(1-s)$, una parábola en $s$ con máximo en $s=1/2$ y valor $rK/4$; $s=1/2$ equivale a $e^{b-rt}=1$, es decir, $t=t^*=b/r$. Como $P'$ crece hasta $t^*$ y decrece después, $P''$ cambia de signo ahí: es el punto de inflexión. Por último, $P(t^*+s)=K/(1+e^{-rs})$ y $P(t^*-s)=K/(1+e^{rs})$, y $\frac1{1+e^{-x}}+\frac1{1+e^{x}}=1$ para todo $x$, de donde la suma vale $K$. $\blacksquare$
+Para la velocidad, $s=P/K$ da $P'=rKs(1-s)$, una parábola en $s$ con máximo en $s=1/2$ y valor $rK/4$; $s=1/2$ equivale a $e^{b-rt}=1$, es decir, $t=t^*=b/r$. Como $P'$ crece hasta $t^*$ y decrece después, $P''$ cambia de signo ahí: es el punto de inflexión. Por último, $P(t^*+s)=K/(1+e^{-rs})$ y $P(t^*-s)=K/(1+e^{rs})$, y $\frac1{1+e^{-x}}+\frac1{1+e^{x}}=1$ para todo $x$, de donde la suma vale $K$.
 
 ∎
 
@@ -1695,7 +1695,7 @@ $$
 
 **Proposición 3.6** (una sola raíz positiva). La ecuación $\varphi(\lambda)=1$ tiene exactamente una raíz positiva $\lambda_1$. Si $\lambda_1>S_{19}$, es valor propio de $L$ con un vector propio $u$ de componentes positivas, $u_i=\pi_i\lambda_1^{-i}$ (hasta el grupo 18).
 
-**Demostración · [Proposición 3.6](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-prop-raiz).** Cada término $a_i\lambda^{-(i+1)}$ es no negativo y estrictamente decreciente en $\lambda$ si $a_i>0$, y hay al menos uno positivo: $\varphi$ es continua y estrictamente decreciente, con $\varphi\to\infty$ cuando $\lambda\to0^+$ y $\varphi\to0$ cuando $\lambda\to\infty$. Por el teorema del valor intermedio hay una raíz de $\varphi=1$, y por la monotonía, solo una. Ahora, $Lu=\lambda u$ significa, en las filas $i\ge1$ (hasta la 18), $\lambda u_i=S_{i-1}u_{i-1}$, de donde $u_i=\pi_i\lambda^{-i}u_0$, y la primera fila, $\lambda u_0=\sum F_iu_i$, da al dividir por $u_0$: $\lambda=\sum F_i\pi_i\lambda^{-i}$, es decir, $\varphi(\lambda)=1$. Recíprocamente, para $\lambda_1$ así definido las $u_i$ cumplen las filas, y la última, $(\lambda_1-S_{19})u_{19}=S_{18}u_{18}$, fija $u_{19}>0$ si $\lambda_1>S_{19}$. $\blacksquare$
+**Demostración · [Proposición 3.6](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-prop-raiz).** Cada término $a_i\lambda^{-(i+1)}$ es no negativo y estrictamente decreciente en $\lambda$ si $a_i>0$, y hay al menos uno positivo: $\varphi$ es continua y estrictamente decreciente, con $\varphi\to\infty$ cuando $\lambda\to0^+$ y $\varphi\to0$ cuando $\lambda\to\infty$. Por el teorema del valor intermedio hay una raíz de $\varphi=1$, y por la monotonía, solo una. Ahora, $Lu=\lambda u$ significa, en las filas $i\ge1$ (hasta la 18), $\lambda u_i=S_{i-1}u_{i-1}$, de donde $u_i=\pi_i\lambda^{-i}u_0$, y la primera fila, $\lambda u_0=\sum F_iu_i$, da al dividir por $u_0$: $\lambda=\sum F_i\pi_i\lambda^{-i}$, es decir, $\varphi(\lambda)=1$. Recíprocamente, para $\lambda_1$ así definido las $u_i$ cumplen las filas, y la última, $(\lambda_1-S_{19})u_{19}=S_{18}u_{18}$, fija $u_{19}>0$ si $\lambda_1>S_{19}$.
 
 ∎
 
@@ -1705,7 +1705,7 @@ Para el país, $\lambda_1=0{,}977468$ por período de cinco años. Hay un corola
 
 **Corolario 3.7** (λ y la reproducción). $\lambda_1>1$ si y solo si $R_0>1$; $\lambda_1=1$ si y solo si $R_0=1$.
 
-**Demostración · [Corolario 3.7](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-cor-r0).** Como $\varphi$ es estrictamente decreciente y $\varphi(\lambda_1)=1$, se tiene $\varphi(1)>1$ si y solo si $1<\lambda_1$, y $\varphi(1)=1$ si y solo si $1=\lambda_1$. $\blacksquare$
+**Demostración · [Corolario 3.7](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-cor-r0).** Como $\varphi$ es estrictamente decreciente y $\varphi(\lambda_1)=1$, se tiene $\varphi(1)>1$ si y solo si $1<\lambda_1$, y $\varphi(1)=1$ si y solo si $1=\lambda_1$.
 
 ∎
 
@@ -1725,7 +1725,7 @@ $$
 1=\Bigl|\sum a_i\lambda^{-(i+1)}\Bigr|\le\sum a_i|\lambda|^{-(i+1)}\le\sum a_i\lambda_1^{-(i+1)}=1.
 $$
 
-Hay igualdad en las dos desigualdades. La segunda exige $|\lambda|=\lambda_1$ (si fuera mayor, el término positivo sería estrictamente menor). La primera, de la desigualdad triangular, exige que todos los números $a_i\lambda^{-(i+1)}$ no nulos tengan el mismo argumento; para $i$ e $i+1$ con $a_i,a_{i+1}>0$ el cociente $\lambda^{-(i+1)}/\lambda^{-(i+2)}=\lambda$ debe ser real positivo, y con $|\lambda|=\lambda_1$ resulta $\lambda=\lambda_1$: contradicción. $\blacksquare$
+Hay igualdad en las dos desigualdades. La segunda exige $|\lambda|=\lambda_1$ (si fuera mayor, el término positivo sería estrictamente menor). La primera, de la desigualdad triangular, exige que todos los números $a_i\lambda^{-(i+1)}$ no nulos tengan el mismo argumento; para $i$ e $i+1$ con $a_i,a_{i+1}>0$ el cociente $\lambda^{-(i+1)}/\lambda^{-(i+2)}=\lambda$ debe ser real positivo, y con $|\lambda|=\lambda_1$ resulta $\lambda=\lambda_1$: contradicción.
 
 ∎
 
@@ -1733,7 +1733,7 @@ En el país, $F_2,\dots,F_9$ son positivas y hay dominancia estricta: los demás
 
 **Teorema 3.10** (convergencia a la estructura estable). Sea $L$ diagonalizable con dominancia estricta, $u$ el vector propio de $\lambda_1$ y $w$ el vector propio por la izquierda ($w^\top L=\lambda_1w^\top$). Si $w^\top n(0)>0$, entonces $\lambda_1^{-t}\,n(t)\to c\,u$ con $c>0$, la estructura por edad $n(t)/\sum n(t)$ tiende a $u/\sum u$ (la **estructura estable**, *stable age structure*), y el cociente $\sum n(t+1)/\sum n(t)\to\lambda_1$.
 
-**Demostración · [Teorema 3.10](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-teo-estable).** Sea $v_1=u,v_2,\dots,v_{20}$ una base de vectores propios con valores propios $\lambda_1,\lambda_2,\dots$, y $n(0)=\sum c_kv_k$. Entonces $n(t)=\sum c_k\lambda_k^{\,t}v_k$ (período a período, cada $L$ multiplica por $\lambda_k$ a su componente) y $\lambda_1^{-t}n(t)=c_1v_1+\sum_{k\ge2}c_k(\lambda_k/\lambda_1)^tv_k$. Como $|\lambda_k/\lambda_1|<1$, los términos con $k\ge2$ tienden a cero, y $\lambda_1^{-t}n(t)\to c_1u$. Multiplicando por $w^\top$ (con $w^\top v_k=0$ para $k\ge2$, porque vectores propios por izquierda y por derecha de valores propios distintos son ortogonales, y $w^\top u\ne0$, pues si no $w$ sería ortogonal a toda la base) se obtiene $c_1=w^\top n(0)/w^\top u>0$. La estructura es $n(t)/\sum n(t)=\bigl(\lambda_1^{-t}n(t)\bigr)/\sum\bigl(\lambda_1^{-t}n(t)\bigr)\to c_1u/\sum c_1u=u/\sum u$, y el cociente de totales es $\lambda_1\sum\lambda_1^{-(t+1)}n(t+1)\big/\sum\lambda_1^{-t}n(t)\to\lambda_1\,c_1\sum u\big/c_1\sum u=\lambda_1$. $\blacksquare$
+**Demostración · [Teorema 3.10](https://aaramirez.github.io/mate-matematica-actuarial/03-proyecciones-de-poblacion.html#mact03-teo-estable).** Sea $v_1=u,v_2,\dots,v_{20}$ una base de vectores propios con valores propios $\lambda_1,\lambda_2,\dots$, y $n(0)=\sum c_kv_k$. Entonces $n(t)=\sum c_k\lambda_k^{\,t}v_k$ (período a período, cada $L$ multiplica por $\lambda_k$ a su componente) y $\lambda_1^{-t}n(t)=c_1v_1+\sum_{k\ge2}c_k(\lambda_k/\lambda_1)^tv_k$. Como $|\lambda_k/\lambda_1|<1$, los términos con $k\ge2$ tienden a cero, y $\lambda_1^{-t}n(t)\to c_1u$. Multiplicando por $w^\top$ (con $w^\top v_k=0$ para $k\ge2$, porque vectores propios por izquierda y por derecha de valores propios distintos son ortogonales, y $w^\top u\ne0$, pues si no $w$ sería ortogonal a toda la base) se obtiene $c_1=w^\top n(0)/w^\top u>0$. La estructura es $n(t)/\sum n(t)=\bigl(\lambda_1^{-t}n(t)\bigr)/\sum\bigl(\lambda_1^{-t}n(t)\bigr)\to c_1u/\sum c_1u=u/\sum u$, y el cociente de totales es $\lambda_1\sum\lambda_1^{-(t+1)}n(t+1)\big/\sum\lambda_1^{-t}n(t)\to\lambda_1\,c_1\sum u\big/c_1\sum u=\lambda_1$.
 
 ∎
 
@@ -2059,7 +2059,7 @@ $$
 S_x(t)=P(T_x>t)=\frac{S_0(x+t)}{S_0(x)}.\tag{4.2}
 $$
 
-**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-cond).** Por definición, $T_x>t$ significa $X>x+t$ dado que $X>x$. Como $\{X>x+t\}\subset\{X>x\}$ (si se supera $x+t$, se superó $x$), $P(T_x>t)=P(X>x+t\mid X>x)=P(X>x+t)/P(X>x)=S_0(x+t)/S_0(x)$. $\blacksquare$
+**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-cond).** Por definición, $T_x>t$ significa $X>x+t$ dado que $X>x$. Como $\{X>x+t\}\subset\{X>x\}$ (si se supera $x+t$, se superó $x$), $P(T_x>t)=P(X>x+t\mid X>x)=P(X>x+t)/P(X>x)=S_0(x+t)/S_0(x)$.
 
 ∎
 
@@ -2104,7 +2104,7 @@ $$
 {}_{s+t}p_x={}_sp_x\cdot{}_tp_{x+s},\qquad{}_{t|u}q_x={}_tp_x\cdot{}_uq_{x+t}.\tag{4.3}
 $$
 
-**Demostración · [Proposición 4.5](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-cadena).** Por [(4.2)](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#eq:mact04-sx), ${}_{s+t}p_x=S_0(x+s+t)/S_0(x)$. Multiplicando y dividiendo por $S_0(x+s)$, ${}_{s+t}p_x=\dfrac{S_0(x+s)}{S_0(x)}\cdot\dfrac{S_0(x+s+t)}{S_0(x+s)}={}_sp_x\,{}_tp_{x+s}$. Para la segunda, ${}_{t|u}q_x={}_tp_x-{}_{t+u}p_x={}_tp_x\,(1-{}_up_{x+t})$, por la primera con $s=t$, $t=u$. $\blacksquare$
+**Demostración · [Proposición 4.5](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-cadena).** Por [(4.2)](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#eq:mact04-sx), ${}_{s+t}p_x=S_0(x+s+t)/S_0(x)$. Multiplicando y dividiendo por $S_0(x+s)$, ${}_{s+t}p_x=\dfrac{S_0(x+s)}{S_0(x)}\cdot\dfrac{S_0(x+s+t)}{S_0(x+s)}={}_sp_x\,{}_tp_{x+s}$. Para la segunda, ${}_{t|u}q_x={}_tp_x-{}_{t+u}p_x={}_tp_x\,(1-{}_up_{x+t})$, por la primera con $s=t$, $t=u$.
 
 ∎
 
@@ -2140,7 +2140,7 @@ $$
 g'(t)=\frac{S_0'(x+t)}{S_0(x+t)}=-\mu_{x+t}.
 $$
 
-Se integra de $0$ a $t$ con $g(0)=\ln S_x(0)=\ln1=0$: $g(t)=-\int_0^t\mu_{x+s}\,ds$, y tomando la exponencial se tiene la primera fórmula. Para la segunda, $f_x(t)=-S_x'(t)=-\dfrac{d}{dt}\,{}_tp_x$ y, como $\dfrac{d}{dt}\,{}_tp_x={}_tp_x\,g'(t)=-{}_tp_x\,\mu_{x+t}$, resulta $f_x(t)={}_tp_x\,\mu_{x+t}$. $\blacksquare$
+Se integra de $0$ a $t$ con $g(0)=\ln S_x(0)=\ln1=0$: $g(t)=-\int_0^t\mu_{x+s}\,ds$, y tomando la exponencial se tiene la primera fórmula. Para la segunda, $f_x(t)=-S_x'(t)=-\dfrac{d}{dt}\,{}_tp_x$ y, como $\dfrac{d}{dt}\,{}_tp_x={}_tp_x\,g'(t)=-{}_tp_x\,\mu_{x+t}$, resulta $f_x(t)={}_tp_x\,\mu_{x+t}$.
 
 ∎
 
@@ -2194,7 +2194,7 @@ $$
 \int_0^R t\,f_x(t)\,dt=\bigl[-t\,S_x(t)\bigr]_0^R+\int_0^RS_x(t)\,dt=-R\,S_x(R)+\int_0^RS_x(t)\,dt.
 $$
 
-Si $R\,S_x(R)\to0$, al hacer $R\to\infty$ queda $\mathring e_x=\int_0^\infty{}_tp_x\,dt$. La segunda fórmula se obtiene igual con $E[T_x^2]=\int_0^\infty t^2f_x(t)\,dt=\int_0^\infty2t\,S_x(t)\,dt$, por partes con $u=t^2$ (el término de borde $R^2S_x(R)$ tiende a cero por la hipótesis). $\blacksquare$
+Si $R\,S_x(R)\to0$, al hacer $R\to\infty$ queda $\mathring e_x=\int_0^\infty{}_tp_x\,dt$. La segunda fórmula se obtiene igual con $E[T_x^2]=\int_0^\infty t^2f_x(t)\,dt=\int_0^\infty2t\,S_x(t)\,dt$, por partes con $u=t^2$ (el término de borde $R^2S_x(R)$ tiende a cero por la hipótesis).
 
 ∎
 
@@ -2210,7 +2210,7 @@ la suma de las alturas de la curva de supervivencia en los años enteros: las **
 
 **Proposición 4.11** (la esperanza completa es la abreviada más un medio). Si las muertes dentro de cada año se reparten uniformemente (**DUM**, *uniform distribution of deaths*, distribución uniforme de muertes, que el [cap. 5](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html) estudia: ${}_{k+s}p_x$ es lineal en $s$ entre dos edades enteras), entonces $\mathring e_x=e_x+\tfrac12$.
 
-**Demostración · [Proposición 4.11](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-medio).** Se parte la integral de [(4.8)](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#eq:mact04-e) por años: $\mathring e_x=\sum_{k=0}^\infty\int_k^{k+1}{}_tp_x\,dt$. Con ${}_tp_x$ lineal entre $k$ y $k+1$, cada integral es el área de un trapecio, $\tfrac12({}_kp_x+{}_{k+1}p_x)$. Sumando, $\mathring e_x=\tfrac12\sum_{k\ge0}{}_kp_x+\tfrac12\sum_{k\ge0}{}_{k+1}p_x=\tfrac12(1+e_x)+\tfrac12e_x=e_x+\tfrac12$, porque ${}_0p_x=1$. $\blacksquare$
+**Demostración · [Proposición 4.11](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#mact04-medio).** Se parte la integral de [(4.8)](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html#eq:mact04-e) por años: $\mathring e_x=\sum_{k=0}^\infty\int_k^{k+1}{}_tp_x\,dt$. Con ${}_tp_x$ lineal entre $k$ y $k+1$, cada integral es el área de un trapecio, $\tfrac12({}_kp_x+{}_{k+1}p_x)$. Sumando, $\mathring e_x=\tfrac12\sum_{k\ge0}{}_kp_x+\tfrac12\sum_{k\ge0}{}_{k+1}p_x=\tfrac12(1+e_x)+\tfrac12e_x=e_x+\tfrac12$, porque ${}_0p_x=1$.
 
 ∎
 
@@ -2537,7 +2537,7 @@ $$
 \begin{aligned}\int_0^\infty l_{x+t}\,dt&=\sum_{k\ge0}\int_k^{k+1}l_{x+t}\,dt\\ &=\sum_{k\ge0}L_{x+k}.\end{aligned}
 $$
 
-(4) Como ${}_tp_x=l_{x+t}/l_x$ para todo $t$, $\int_0^\infty{}_tp_x\,dt=T_x/l_x$. $\blacksquare$
+(4) Como ${}_tp_x=l_{x+t}/l_x$ para todo $t$, $\int_0^\infty{}_tp_x\,dt=T_x/l_x$.
 
 ∎
 
@@ -2596,7 +2596,7 @@ Un **evento** (una muerte, un cumpleaños, el inicio de una póliza) es un punto
 
 **Proposición 5.7** (los dos triángulos de un cuadrado). Sea un evento en $(t,x)$ con año de calendario $Y=\lfloor t\rfloor$, edad al último cumpleaños $a=\lfloor x\rfloor$ y cohorte $c=\lfloor t-x\rfloor$. Entonces $c\in\{Y-a-1,\;Y-a\}$, y $c=Y-a-1$ si y solo si $t-Y<x-a$, es decir, si la persona todavía no ha cumplido años en el año $Y$.
 
-**Demostración · [Proposición 5.7](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-triangulos).** Como $Y\le t<Y+1$ y $a\le x<a+1$, el nacimiento $b=t-x$ cumple $Y-a-1<b<Y-a+1$, de modo que $\lfloor b\rfloor$ es $Y-a-1$ o $Y-a$. Se tiene $b=(Y-a)+(t-Y)-(x-a)$, así que $b<Y-a$ si y solo si $t-Y<x-a$; en ese caso $\lfloor b\rfloor=Y-a-1$, y en el otro, $Y-a$. Geométricamente, la diagonal $b=Y-a$ del cuadrado $[Y,Y+1)\times[a,a+1)$ lo parte en un triángulo superior (cohorte $Y-a-1$) y uno inferior (cohorte $Y-a$). $\blacksquare$
+**Demostración · [Proposición 5.7](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-triangulos).** Como $Y\le t<Y+1$ y $a\le x<a+1$, el nacimiento $b=t-x$ cumple $Y-a-1<b<Y-a+1$, de modo que $\lfloor b\rfloor$ es $Y-a-1$ o $Y-a$. Se tiene $b=(Y-a)+(t-Y)-(x-a)$, así que $b<Y-a$ si y solo si $t-Y<x-a$; en ese caso $\lfloor b\rfloor=Y-a-1$, y en el otro, $Y-a$. Geométricamente, la diagonal $b=Y-a$ del cuadrado $[Y,Y+1)\times[a,a+1)$ lo parte en un triángulo superior (cohorte $Y-a-1$) y uno inferior (cohorte $Y-a$).
 
 ∎
 
@@ -2632,7 +2632,7 @@ $$
 \begin{aligned}q_x&=\frac{m_x}{1+(1-a_x)\,m_x},\\ m_x&=\frac{q_x}{1-(1-a_x)\,q_x}.\end{aligned}\tag{5.2}
 $$
 
-**Demostración · [Proposición 5.8](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-qm).** Como $\frac{d}{dt}l_{x+t}=-l_{x+t}\mu_{x+t}$, integrando por partes, $L_x=\int_0^1l_{x+t}dt=\big[t\,l_{x+t}\big]_0^1+\int_0^1t\,l_{x+t}\mu_{x+t}dt=l_{x+1}+a_xd_x$. Con $l_{x+1}=l_x-d_x$ queda $L_x=l_x-(1-a_x)d_x$, y al dividir entre $l_x$, $L_x/l_x=1-(1-a_x)q_x$. Como $m_x=d_x/L_x=q_x\,l_x/L_x$, resulta $m_x=q_x/[1-(1-a_x)q_x]$. Despejando, $m_x\,[1-(1-a_x)q_x]=q_x$ da $m_x=q_x\,[1+(1-a_x)m_x]$, y de ahí la primera fórmula. $\blacksquare$
+**Demostración · [Proposición 5.8](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-qm).** Como $\frac{d}{dt}l_{x+t}=-l_{x+t}\mu_{x+t}$, integrando por partes, $L_x=\int_0^1l_{x+t}dt=\big[t\,l_{x+t}\big]_0^1+\int_0^1t\,l_{x+t}\mu_{x+t}dt=l_{x+1}+a_xd_x$. Con $l_{x+1}=l_x-d_x$ queda $L_x=l_x-(1-a_x)d_x$, y al dividir entre $l_x$, $L_x/l_x=1-(1-a_x)q_x$. Como $m_x=d_x/L_x=q_x\,l_x/L_x$, resulta $m_x=q_x/[1-(1-a_x)q_x]$. Despejando, $m_x\,[1-(1-a_x)q_x]=q_x$ da $m_x=q_x\,[1+(1-a_x)m_x]$, y de ahí la primera fórmula.
 
 ∎
 
@@ -2781,7 +2781,7 @@ Una tabla de números da $l_x$ solo para $x$ entero. Pero hay pagos mensuales, p
 - **fuerza constante:** ${}_tp_x=p_x^{\,t}$ y $\mu_{x+t}=-\ln p_x$, constante;
 - **Balducci:** ${}_tp_x=\dfrac{p_x}{1-(1-t)\,q_x}$ y $\mu_{x+t}=\dfrac{q_x}{1-(1-t)\,q_x}$, decreciente en $t$.
 
-**Demostración · [Teorema 5.10](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-formulas).** **DUM.** ${}_tp_x=1-{}_tq_x=1-tq_x$, y $\mu_{x+t}=-\frac{d}{dt}\ln{}_tp_x=q_x/(1-tq_x)$, que crece con $t$ porque el denominador baja. **Fuerza constante.** Con $\mu_{x+s}=\mu$, ${}_tp_x=\exp(-\int_0^t\mu\,ds)=e^{-\mu t}$; en $t=1$, $p_x=e^{-\mu}$, así que $\mu=-\ln p_x$ y ${}_tp_x=p_x^t$. **Balducci.** Supón que $1/l_{x+s}$ es lineal: $1/l_{x+s}=(1-s)/l_x+s/l_{x+1}$. Entonces $l_{x+1}/l_{x+s}=(1-s)p_x+s=1-(1-s)q_x$, que equivale a ${}_{1-s}q_{x+s}=(1-s)q_x$ (la definición, de ida y de vuelta). Entonces $l_x/l_{x+t}=(1-t)+t/p_x$, y ${}_tp_x=l_{x+t}/l_x=1\big/\big[(1-t)+t/p_x\big]=p_x/[(1-t)p_x+t]=p_x/[1-(1-t)q_x]$. Su fuerza es $\mu_{x+t}=\frac{d}{dt}\ln[(1-t)p_x+t]=q_x/[1-(1-t)q_x]$, que **decrece** en $t$. $\blacksquare$
+**Demostración · [Teorema 5.10](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-formulas).** **DUM.** ${}_tp_x=1-{}_tq_x=1-tq_x$, y $\mu_{x+t}=-\frac{d}{dt}\ln{}_tp_x=q_x/(1-tq_x)$, que crece con $t$ porque el denominador baja. **Fuerza constante.** Con $\mu_{x+s}=\mu$, ${}_tp_x=\exp(-\int_0^t\mu\,ds)=e^{-\mu t}$; en $t=1$, $p_x=e^{-\mu}$, así que $\mu=-\ln p_x$ y ${}_tp_x=p_x^t$. **Balducci.** Supón que $1/l_{x+s}$ es lineal: $1/l_{x+s}=(1-s)/l_x+s/l_{x+1}$. Entonces $l_{x+1}/l_{x+s}=(1-s)p_x+s=1-(1-s)q_x$, que equivale a ${}_{1-s}q_{x+s}=(1-s)q_x$ (la definición, de ida y de vuelta). Entonces $l_x/l_{x+t}=(1-t)+t/p_x$, y ${}_tp_x=l_{x+t}/l_x=1\big/\big[(1-t)+t/p_x\big]=p_x/[(1-t)p_x+t]=p_x/[1-(1-t)q_x]$. Su fuerza es $\mu_{x+t}=\frac{d}{dt}\ln[(1-t)p_x+t]=q_x/[1-(1-t)q_x]$, que **decrece** en $t$.
 
 ∎
 
@@ -2791,7 +2791,7 @@ Observa la consecuencia de Balducci: la fuerza de mortalidad **baja** dentro del
 
 **Proposición 5.11** (orden de los tres supuestos). Para $0<t<1$ y $0<q_x<1$: $\;1-tq_x\;\ge\;p_x^{\,t}\;\ge\;\dfrac{p_x}{1-(1-t)q_x}$, con igualdades solo si $t=0$ o $t=1$.
 
-**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-orden).** Para $0<s<1$ la función $u\mapsto u^s$ es cóncava, así que queda bajo su tangente en $u=1$: $u^s\le1+s(u-1)$. Con $u=p_x=1-q_x$, $p_x^s\le1-sq_x$. Con $s=t$ sale la primera desigualdad. Con $s=1-t$, $p_x^{1-t}\le1-(1-t)q_x$, y dividiendo $p_x$ entre cada lado, $p_x^t=p_x/p_x^{1-t}\ge p_x/[1-(1-t)q_x]$, la segunda. La concavidad es estricta, así que las igualdades solo ocurren en los extremos. $\blacksquare$
+**Demostración · [Proposición 5.11](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-orden).** Para $0<s<1$ la función $u\mapsto u^s$ es cóncava, así que queda bajo su tangente en $u=1$: $u^s\le1+s(u-1)$. Con $u=p_x=1-q_x$, $p_x^s\le1-sq_x$. Con $s=t$ sale la primera desigualdad. Con $s=1-t$, $p_x^{1-t}\le1-(1-t)q_x$, y dividiendo $p_x$ entre cada lado, $p_x^t=p_x/p_x^{1-t}\ge p_x/[1-(1-t)q_x]$, la segunda. La concavidad es estricta, así que las igualdades solo ocurren en los extremos.
 
 ∎
 
@@ -2812,13 +2812,13 @@ Otra limitación: a los 80 años la probabilidad exacta de morir es $0{,}015991$
 
 **Teorema 5.12** (DUM y la parte fraccionaria de la vida futura). Sea $K_x=\lfloor T_x\rfloor$ la vida futura entera y $U_x=T_x-K_x$ su parte fraccionaria. Se cumple la DUM en todos los años de edad si y solo si $U_x$ es uniforme en $(0,1)$ e independiente de $K_x$.
 
-**Demostración · [Teorema 5.12](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-sk).** Para $k\ge0$ y $0\le s<1$, $P(K_x=k,\,U_x\le s)=P(k\le T_x\le k+s)={}_kp_x\,{}_sq_{x+k}$. Bajo la DUM, ${}_sq_{x+k}=s\,q_{x+k}$, y como $P(K_x=k)={}_kp_x\,q_{x+k}$, resulta $P(K_x=k,U_x\le s)=s\,P(K_x=k)$ para todo $k$: dado $K_x=k$, $U_x$ es uniforme, y como la distribución condicional no depende de $k$, es independiente de $K_x$. Recíprocamente, si $U_x$ es uniforme e independiente de $K_x$, $P(K_x=k,U_x\le s)=s\,P(K_x=k)$ y dividiendo entre ${}_kp_x$ se obtiene ${}_sq_{x+k}=s\,q_{x+k}$. $\blacksquare$
+**Demostración · [Teorema 5.12](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-sk).** Para $k\ge0$ y $0\le s<1$, $P(K_x=k,\,U_x\le s)=P(k\le T_x\le k+s)={}_kp_x\,{}_sq_{x+k}$. Bajo la DUM, ${}_sq_{x+k}=s\,q_{x+k}$, y como $P(K_x=k)={}_kp_x\,q_{x+k}$, resulta $P(K_x=k,U_x\le s)=s\,P(K_x=k)$ para todo $k$: dado $K_x=k$, $U_x$ es uniforme, y como la distribución condicional no depende de $k$, es independiente de $K_x$. Recíprocamente, si $U_x$ es uniforme e independiente de $K_x$, $P(K_x=k,U_x\le s)=s\,P(K_x=k)$ y dividiendo entre ${}_kp_x$ se obtiene ${}_sq_{x+k}=s\,q_{x+k}$.
 
 ∎
 
 **Corolario 5.13** (consecuencias exactas de la DUM). Bajo la DUM, $L_x=l_x-\tfrac12d_x$, $m_x=q_x/(1-\tfrac12q_x)$ y $\mathring e_x=e_x+\tfrac12$ (con $e_x=\sum_{k\ge1}{}_kp_x$ la esperanza abreviada del [cap. 4](https://aaramirez.github.io/mate-matematica-actuarial/04-funcion-de-supervivencia.html)).
 
-**Demostración · [Corolario 5.13](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-dum).** Con $l_{x+t}=l_x-t\,d_x$, $L_x=\int_0^1(l_x-t\,d_x)dt=l_x-\tfrac12d_x$ y $m_x=d_x/L_x=q_x/(1-\tfrac12q_x)$ (es [(5.2)](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#eq:mact05-qm) con $a_x=\tfrac12$). Luego $T_x=\sum_{k\ge0}(l_{x+k}-\tfrac12d_{x+k})=\sum_{k\ge0}l_{x+k}-\tfrac12l_x$, porque $\sum_{k\ge0}d_{x+k}=l_x$; dividiendo entre $l_x$, $\mathring e_x=1+e_x-\tfrac12=e_x+\tfrac12$. $\blacksquare$
+**Demostración · [Corolario 5.13](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-dum).** Con $l_{x+t}=l_x-t\,d_x$, $L_x=\int_0^1(l_x-t\,d_x)dt=l_x-\tfrac12d_x$ y $m_x=d_x/L_x=q_x/(1-\tfrac12q_x)$ (es [(5.2)](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#eq:mact05-qm) con $a_x=\tfrac12$). Luego $T_x=\sum_{k\ge0}(l_{x+k}-\tfrac12d_{x+k})=\sum_{k\ge0}l_{x+k}-\tfrac12l_x$, porque $\sum_{k\ge0}d_{x+k}=l_x$; dividiendo entre $l_x$, $\mathring e_x=1+e_x-\tfrac12=e_x+\tfrac12$.
 
 ∎
 
@@ -2854,7 +2854,7 @@ La tabla se lee por **filas** (la historia de alguien seleccionado a la edad $[x
 
 **Proposición 5.15** (supervivencia con tabla selecta). Con período de selección $r=2$: ${}_2p_{[x]}=(1-q_{[x]})(1-q_{[x]+1})$ y, para $n\ge2$, ${}_np_{[x]}={}_2p_{[x]}\;{}_{n-2}p_{x+2}$.
 
-**Demostración · [Proposición 5.15](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-selsup).** La supervivencia a dos años es el producto de sobrevivir al primer año y, sabiendo eso, al segundo. A partir de los dos años la persona ya está en la tabla última, y la supervivencia de $n-2$ años a la edad alcanzada $x+2$ es ${}_{n-2}p_{x+2}$ por el mismo argumento, de modo que el producto da ${}_np_{[x]}$. $\blacksquare$
+**Demostración · [Proposición 5.15](https://aaramirez.github.io/mate-matematica-actuarial/05-tablas-de-mortalidad.html#mact05-selsup).** La supervivencia a dos años es el producto de sobrevivir al primer año y, sabiendo eso, al segundo. A partir de los dos años la persona ya está en la tabla última, y la supervivencia de $n-2$ años a la edad alcanzada $x+2$ es ${}_{n-2}p_{x+2}$ por el mismo argumento, de modo que el producto da ${}_np_{[x]}$.
 
 ∎
 
@@ -3025,7 +3025,7 @@ $$
 
 Gompertz es el caso $A=0$. Además $\mu_{x+h}-A=c^h(\mu_x-A)$: el término de la edad se multiplica por $c^h$ al avanzar $h$ años, es decir, se duplica cada $\ln2/\ln c$ años.
 
-**Demostración · [Proposición 6.2](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-gm).** Como $\int_0^x(A+Bc^u)\,du=Ax+B\,(c^x-1)/\ln c$ (porque $\tfrac d{du}c^u=c^u\ln c$), la fórmula de $s(x)$ sale de $s(x)=\exp(-\int_0^x\mu_u\,du)$. Para ${}_tp_x=s(x+t)/s(x)$, el exponente es $-A(x+t)-B(c^{x+t}-1)/\ln c+Ax+B(c^x-1)/\ln c=-At-Bc^x(c^t-1)/\ln c$. Por último, $\mu_{x+h}-A=Bc^{x+h}=c^h\,Bc^x$, y $c^h=2$ cuando $h=\ln2/\ln c$. $\blacksquare$
+**Demostración · [Proposición 6.2](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-gm).** Como $\int_0^x(A+Bc^u)\,du=Ax+B\,(c^x-1)/\ln c$ (porque $\tfrac d{du}c^u=c^u\ln c$), la fórmula de $s(x)$ sale de $s(x)=\exp(-\int_0^x\mu_u\,du)$. Para ${}_tp_x=s(x+t)/s(x)$, el exponente es $-A(x+t)-B(c^{x+t}-1)/\ln c+Ax+B(c^x-1)/\ln c=-At-Bc^x(c^t-1)/\ln c$. Por último, $\mu_{x+h}-A=Bc^{x+h}=c^h\,Bc^x$, y $c^h=2$ cuando $h=\ln2/\ln c$.
 
 ∎
 
@@ -3033,7 +3033,7 @@ Una propiedad útil de Gompertz y Makeham es la **edad modal** (*modal age at de
 
 **Proposición 6.3** (la moda de las muertes). Con $\mu_x=A+Bc^x$ la densidad de la edad al morir, $f(x)=s(x)\mu_x$, tiene su máximo adulto en la edad $M$ tal que $u=Bc^M$ resuelve $u^2+(2A-\ln c)\,u+A^2=0$, es decir $u=\tfrac12\bigl[\ln c-2A+\sqrt{\ln c\,(\ln c-4A)}\,\bigr]$. Si $A=0$ (Gompertz), $M=\dfrac1{\ln c}\ln\dfrac{\ln c}{B}$.
 
-**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-moda).** Como $s'=-\mu s$, la derivada de $f=s\mu$ es $f'=s(\mu'-\mu^2)$. Se anula donde $\mu'=\mu^2$. Aquí $\mu'=Bc^x\ln c=u\ln c$ y $\mu=A+u$, así que $(A+u)^2=u\ln c$, o sea $u^2+(2A-\ln c)u+A^2=0$. Las dos raíces son reales si $\ln c>4A$, y la mayor es la moda; la menor, del orden de $A^2/\ln c$, corresponde a una edad negativa y no cuenta. Con $A=0$, $u=\ln c$ y $Bc^M=\ln c$. $\blacksquare$
+**Demostración · [Proposición 6.3](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-moda).** Como $s'=-\mu s$, la derivada de $f=s\mu$ es $f'=s(\mu'-\mu^2)$. Se anula donde $\mu'=\mu^2$. Aquí $\mu'=Bc^x\ln c=u\ln c$ y $\mu=A+u$, así que $(A+u)^2=u\ln c$, o sea $u^2+(2A-\ln c)u+A^2=0$. Las dos raíces son reales si $\ln c>4A$, y la mayor es la moda; la menor, del orden de $A^2/\ln c$, corresponde a una edad negativa y no cuenta. Con $A=0$, $u=\ln c$ y $Bc^M=\ln c$.
 
 ∎
 
@@ -3114,7 +3114,7 @@ La SULT del [cap. 5](https://aaramirez.github.io/mate-matematica-actuarial/05-ta
 
 **Demostración · [Proposición 6.4](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-sult).** Directa. Por [(6.1)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-makeham), $y_x=\ln l_{20}-A(x-20)-\kappa\,(c^{x-20}-1)$ con $\kappa=Bc^{20}/\ln c$. La diferencia de una función lineal es constante y su segunda diferencia es cero. Para $c^x$, $\Delta c^x=(c-1)c^x$, de donde $\Delta^2c^x=(c-1)^2c^x$ y $\Delta^3c^x=(c-1)^3c^x$. Entonces $\Delta^2y_x=-\kappa c^{-20}(c-1)^2c^x$ y $\Delta^3y_x=-\kappa c^{-20}(c-1)^3c^x=(c-1)\Delta^2y_x$.
 
-Recíproca. Sea $z_x=\Delta^2y_x$. La hipótesis dice $z_{x+1}-z_x=(c-1)z_x$, es decir $z_{x+1}=c\,z_x$, y entonces $z_x=z_{20}\,c^{x-20}$. Se busca $y_x=\alpha+\beta x+\gamma c^x$: su segunda diferencia es $\gamma(c-1)^2c^x$. Eligiendo $\gamma=z_{20}c^{-20}/(c-1)^2$, la función $y_x-\gamma c^x$ tiene segunda diferencia cero en todas las edades, por lo que es lineal: $\alpha+\beta x$. Comparando con $\ln l_x=\ln l_{20}-Ax-\tfrac{B}{\ln c}c^x+\text{cte}$ se identifica $\beta=-A$ y $\gamma=-B/\ln c$. $\blacksquare$
+Recíproca. Sea $z_x=\Delta^2y_x$. La hipótesis dice $z_{x+1}-z_x=(c-1)z_x$, es decir $z_{x+1}=c\,z_x$, y entonces $z_x=z_{20}\,c^{x-20}$. Se busca $y_x=\alpha+\beta x+\gamma c^x$: su segunda diferencia es $\gamma(c-1)^2c^x$. Eligiendo $\gamma=z_{20}c^{-20}/(c-1)^2$, la función $y_x-\gamma c^x$ tiene segunda diferencia cero en todas las edades, por lo que es lineal: $\alpha+\beta x$. Comparando con $\ln l_x=\ln l_{20}-Ax-\tfrac{B}{\ln c}c^x+\text{cte}$ se identifica $\beta=-A$ y $\gamma=-B/\ln c$.
 
 ∎
 
@@ -3233,7 +3233,7 @@ Las tasas que se usan en demografía salen de aquí. Con $N(t)=\int P(a,t)\,da$ 
 
 **Proposición 6.5** (ecuación compensadora). Sin migración, $N'(t)=B(t)-D(t)$ y $r(t)=b(t)-d(t)$.
 
-**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-balance).** Integrando [(6.4)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-mckendrick) en $a$ de $0$ a $\infty$: $\int\partial_tP\,da=N'(t)$, $\int\partial_aP\,da=P(\infty,t)-P(0,t)=-B(t)$ (porque $P(0,t)=B(t)$ y nadie llega vivo al infinito) y $-\int\mu P\,da=-D(t)$. Entonces $N'+(-B)=-D$, o sea $N'=B-D$. Dividiendo entre $N$ sale $r=b-d$. $\blacksquare$
+**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-balance).** Integrando [(6.4)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-mckendrick) en $a$ de $0$ a $\infty$: $\int\partial_tP\,da=N'(t)$, $\int\partial_aP\,da=P(\infty,t)-P(0,t)=-B(t)$ (porque $P(0,t)=B(t)$ y nadie llega vivo al infinito) y $-\int\mu P\,da=-D(t)$. Entonces $N'+(-B)=-D$, o sea $N'=B-D$. Dividiendo entre $N$ sale $r=b-d$.
 
 ∎
 
@@ -3253,7 +3253,7 @@ Una población es **estacionaria** (*stationary population*) cuando la mortalida
 
 (iv) La densidad de la edad al morir es $f(a)=l(a)\mu(a)=-l'(a)$, y la edad media es $\int_0^\infty a\,(-l')\,da=[-al]_0^\infty+\int_0^\infty l\,da=\mathring e_0$, por partes y porque $al(a)\to0$ cuando $a\to\infty$.
 
-(v) La edad media de la población es $\int_0^\infty a\,Bl(a)\,da\big/N$. Por partes, $\int_0^\infty al(a)\,da=\tfrac12\int_0^\infty a^2(-l')\,da=\tfrac12E[X^2]$, con $X$ la edad al morir. Luego la media es $E[X^2]/(2\mathring e_0)=(\sigma^2+\mathring e_0^2)/(2\mathring e_0)$. $\blacksquare$
+(v) La edad media de la población es $\int_0^\infty a\,Bl(a)\,da\big/N$. Por partes, $\int_0^\infty al(a)\,da=\tfrac12\int_0^\infty a^2(-l')\,da=\tfrac12E[X^2]$, con $X$ la edad al morir. Luego la media es $E[X^2]/(2\mathring e_0)=(\sigma^2+\mathring e_0^2)/(2\mathring e_0)$.
 
 ∎
 
@@ -3301,7 +3301,7 @@ Es la **ecuación de Lotka** (*Euler-Lotka equation*) y su raíz $r$ es la **tas
 
 *Límites.* Cuando $r\to+\infty$, $e^{-ra}\le e^{-r\alpha}$ en el soporte, así que $\Phi(r)\le e^{-r\alpha}\int\varphi\to0$. Cuando $r\to-\infty$, hay un intervalo $[a_1,a_2]\subset[\alpha,\beta]$ y $\delta>0$ con $\varphi\ge\delta$ en él, de modo que $\Phi(r)\ge\delta(a_2-a_1)\,e^{-ra_1}\to\infty$.
 
-*Conclusión.* Por el teorema del valor intermedio, $\Phi$ cruza el nivel 1; por ser estrictamente decreciente, lo cruza una sola vez. Como $\Phi(0)=R_0$ y $\Phi$ decrece, $r^*>0$ si y solo si $\Phi(0)>1$, y $r^*<0$ si y solo si $R_0<1$. $\blacksquare$
+*Conclusión.* Por el teorema del valor intermedio, $\Phi$ cruza el nivel 1; por ser estrictamente decreciente, lo cruza una sola vez. Como $\Phi(0)=R_0$ y $\Phi$ decrece, $r^*>0$ si y solo si $\Phi(0)>1$, y $r^*<0$ si y solo si $R_0<1$.
 
 ∎
 
@@ -3309,7 +3309,7 @@ El teorema dice solo que hay una tasa real; los resultados siguientes (que la po
 
 **Proposición 6.8** (la estructura estable). En la población estable de tasa $r$, la proporción de personas de edad $a$ es $c(a)=b\,e^{-ra}l(a)$, con tasa de natalidad $b=1\Big/\!\int_0^\infty e^{-ra}l(a)\,da$ y tasa de mortalidad $d=b-r$.
 
-**Demostración · [Proposición 6.8](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-estable).** Por [(6.3)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-renov), $P(a,t)=B_0e^{r(t-a)}l(a)$, así que $N(t)=B_0e^{rt}\int e^{-ra}l(a)\,da$ y $c(a)=P/N=e^{-ra}l(a)\big/\int e^{-ra}l$. La natalidad es $b=B/N=1\big/\!\int e^{-ra}l$. Por la ecuación compensadora, $r=b-d$. $\blacksquare$
+**Demostración · [Proposición 6.8](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#mact06-estable).** Por [(6.3)](https://aaramirez.github.io/mate-matematica-actuarial/06-leyes-de-mortalidad-y-poblacion.html#eq:mact06-renov), $P(a,t)=B_0e^{r(t-a)}l(a)$, así que $N(t)=B_0e^{rt}\int e^{-ra}l(a)\,da$ y $c(a)=P/N=e^{-ra}l(a)\big/\int e^{-ra}l$. La natalidad es $b=B/N=1\big/\!\int e^{-ra}l$. Por la ecuación compensadora, $r=b-d$.
 
 ∎
 
@@ -3514,7 +3514,7 @@ $$
 
 con ${}_kp_x\,q_{x+k}={}_{k|}q_x$ la probabilidad de que la muerte ocurra en el año $k+1$.
 
-**Demostración · [Teorema 7.3](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-vaa).** $K=k$ equivale a $k\le T_x<k+1$, de modo que $P(K=k)={}_kp_x-{}_{k+1}p_x={}_kp_x(1-p_{x+k})={}_kp_x\,q_{x+k}$. Como $Z=g(K)$ es función de $K$, que es discreta, $E[Z]=\sum_kg(k)P(K=k)$. $\blacksquare$
+**Demostración · [Teorema 7.3](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-vaa).** $K=k$ equivale a $k\le T_x<k+1$, de modo que $P(K=k)={}_kp_x-{}_{k+1}p_x={}_kp_x(1-p_{x+k})={}_kp_x\,q_{x+k}$. Como $Z=g(K)$ es función de $K$, que es discreta, $E[Z]=\sum_kg(k)P(K=k)$.
 
 ∎
 
@@ -3534,7 +3534,7 @@ Con la SULT, $A_{35}=0{,}096535$: el vitalicio de 100 000 de Emilia cuesta $9\,6
 
 **Proposición 7.5** (recurrencia de Aₓ). $A_x=v\,q_x+v\,p_x\,A_{x+1}$.
 
-**Demostración · [Proposición 7.5](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-rec).** Se condiciona en el primer año. Si $(x)$ muere en él (probabilidad $q_x$), el pago es 1 al final del año, con valor actual $v$. Si sobrevive ($p_x$), el seguro que queda es el de una persona de $x+1$, que vale $A_{x+1}$ al comenzar el segundo año y $v\,A_{x+1}$ hoy. Se suman los dos casos. $\blacksquare$
+**Demostración · [Proposición 7.5](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-rec).** Se condiciona en el primer año. Si $(x)$ muere en él (probabilidad $q_x$), el pago es 1 al final del año, con valor actual $v$. Si sobrevive ($p_x$), el seguro que queda es el de una persona de $x+1$, que vale $A_{x+1}$ al comenzar el segundo año y $v\,A_{x+1}$ hoy. Se suman los dos casos.
 
 ∎
 
@@ -3601,7 +3601,7 @@ $$
 \sum_{k\ge m}v^{k+1}{}_kp_xq_{x+k}=v^m{}_mp_x\sum_{j\ge0}v^{j+1}{}_jp_{x+m}q_{x+m+j}={}_mE_x\,A_{x+m},
 $$
 
-con $j=k-m$. $\blacksquare$
+con $j=k-m$.
 
 ∎
 
@@ -3650,7 +3650,7 @@ $$
 E[v^U]=\int_0^1e^{-\delta s}\,ds=\frac{1-e^{-\delta}}{\delta}=\frac{1-v}{\delta}=\frac{d}{\delta},
 $$
 
-con $d=i/(1+i)=1-v$. Así, $\bar A_x=(1+i)A_x\,d/\delta=(i/\delta)A_x$, porque $(1+i)d=i$. $\blacksquare$
+con $d=i/(1+i)=1-v$. Así, $\bar A_x=(1+i)A_x\,d/\delta=(i/\delta)A_x$, porque $(1+i)d=i$.
 
 ∎
 
@@ -3694,7 +3694,7 @@ $$
 v^{k+1}{}_kp_xq_{x+k}=\frac{v^{x+k+1}\,d_{x+k}}{v^x\,l_x}=\frac{C_{x+k}}{D_x}.
 $$
 
-Sumando de $k=0$ a infinito sale $M_x/D_x$; sumando solo hasta $n-1$ sale $(M_x-M_{x+n})/D_x$ porque la diferencia de dos sumas hacia atrás deja los términos de $x$ a $x+n-1$. Del dotal, ${}_nE_x=v^n\,l_{x+n}/l_x=v^{x+n}l_{x+n}/(v^xl_x)=D_{x+n}/D_x$. El mixto es la suma de la temporal y el dotal, y el diferido sale de omitir los primeros $m$ términos. $\blacksquare$
+Sumando de $k=0$ a infinito sale $M_x/D_x$; sumando solo hasta $n-1$ sale $(M_x-M_{x+n})/D_x$ porque la diferencia de dos sumas hacia atrás deja los términos de $x$ a $x+n-1$. Del dotal, ${}_nE_x=v^n\,l_{x+n}/l_x=v^{x+n}l_{x+n}/(v^xl_x)=D_{x+n}/D_x$. El mixto es la suma de la temporal y el dotal, y el diferido sale de omitir los primeros $m$ términos.
 
 ∎
 
@@ -3724,7 +3724,7 @@ $$
 
 y ${}^2A_x$ es el mismo $A_x$ **calculado con la tasa** $i'=2i+i^2$ (con $\delta'=2\delta$).
 
-**Demostración · [Teorema 7.13](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-var).** La fórmula de la varianza es la definición. Como $Z^2=v^{2(K+1)}=(v^2)^{K+1}$, es el valor actual del mismo pago pero con factor de descuento $v^2$, y su esperanza es [(7.3)](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#eq:mact07-ax) con $v^2$ en lugar de $v$. Ese factor corresponde a una tasa $i'$ con $1+i'=(1+i)^2$, es decir, $i'=2i+i^2$. $\blacksquare$
+**Demostración · [Teorema 7.13](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-var).** La fórmula de la varianza es la definición. Como $Z^2=v^{2(K+1)}=(v^2)^{K+1}$, es el valor actual del mismo pago pero con factor de descuento $v^2$, y su esperanza es [(7.3)](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#eq:mact07-ax) con $v^2$ en lugar de $v$. Ese factor corresponde a una tasa $i'$ con $1+i'=(1+i)^2$, es decir, $i'=2i+i^2$.
 
 ∎
 
@@ -3881,7 +3881,7 @@ Los seguros no son independientes: unos se arman con otros. Las dos relaciones b
 1. $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+{}_nE_x$ (el mixto es la temporal más el dotal).
 2. $A_x=A^1_{x:\overline{n}|}+{}_nE_x\,A_{x+n}$ (el vitalicio es la temporal más el diferido).
 
-**Demostración · [Proposición 7.14](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-rel).** (1) es la identidad entre las variables $Z_{mixto}=Z_{temporal}+Z_{dotal}$: si la muerte ocurre en los $n$ años solo el primer sumando es distinto de cero, y si no, solo el segundo, y vale $v^n$; se toma esperanza. (2) Se parte la suma [(7.3)](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#eq:mact07-ax) en $k<n$ y $k\ge n$: la primera parte es $A^1_{x:\overline{n}|}$ y la segunda es ${}_{n|}A_x={}_nE_xA_{x+n}$ por [Proposición 7.7](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-dif). $\blacksquare$
+**Demostración · [Proposición 7.14](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-rel).** (1) es la identidad entre las variables $Z_{mixto}=Z_{temporal}+Z_{dotal}$: si la muerte ocurre en los $n$ años solo el primer sumando es distinto de cero, y si no, solo el segundo, y vale $v^n$; se toma esperanza. (2) Se parte la suma [(7.3)](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#eq:mact07-ax) en $k<n$ y $k\ge n$: la primera parte es $A^1_{x:\overline{n}|}$ y la segunda es ${}_{n|}A_x={}_nE_xA_{x+n}$ por [Proposición 7.7](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-dif).
 
 ∎
 
@@ -4059,7 +4059,7 @@ $$
 \ddot a_x=E[Y_x]=\sum_{k=0}^{\infty}v^k\,{}_kp_x.\tag{8.2}
 $$
 
-**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-vaa).** El pago del año $k$ se hace si y solo si $(x)$ llega viva al instante $k$, es decir, si $K_x\ge k$. Con el indicador $\mathbf 1_{\{K_x\ge k\}}$ se puede escribir $Y_x=\sum_{k=0}^{\infty}v^k\,\mathbf 1_{\{K_x\ge k\}}$ (para $k>K_x$ el término es cero). La esperanza es lineal y $E[\mathbf 1_{\{K_x\ge k\}}]=P(T_x\ge k)={}_kp_x$, de modo que $E[Y_x]=\sum_kv^k\,{}_kp_x$. $\blacksquare$
+**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-vaa).** El pago del año $k$ se hace si y solo si $(x)$ llega viva al instante $k$, es decir, si $K_x\ge k$. Con el indicador $\mathbf 1_{\{K_x\ge k\}}$ se puede escribir $Y_x=\sum_{k=0}^{\infty}v^k\,\mathbf 1_{\{K_x\ge k\}}$ (para $k>K_x$ el término es cero). La esperanza es lineal y $E[\mathbf 1_{\{K_x\ge k\}}]=P(T_x\ge k)={}_kp_x$, de modo que $E[Y_x]=\sum_kv^k\,{}_kp_x$.
 
 ∎
 
@@ -4089,7 +4089,7 @@ porque el primer pago de la anticipada, el del instante 0, es seguro y vale 1. C
 
 **Proposición 8.5** (recurrencia de la renta). $\ddot a_x=1+v\,p_x\,\ddot a_{x+1}$.
 
-**Demostración · [Proposición 8.5](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-rec).** Separando el primer término, $\ddot a_x=1+\sum_{k\ge1}v^k\,{}_kp_x$. Como ${}_kp_x=p_x\,{}_{k-1}p_{x+1}$, con $j=k-1$ queda $\sum_{k\ge1}v^k\,{}_kp_x=v\,p_x\sum_{j\ge0}v^j\,{}_jp_{x+1}=v\,p_x\,\ddot a_{x+1}$. $\blacksquare$
+**Demostración · [Proposición 8.5](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-rec).** Separando el primer término, $\ddot a_x=1+\sum_{k\ge1}v^k\,{}_kp_x$. Como ${}_kp_x=p_x\,{}_{k-1}p_{x+1}$, con $j=k-1$ queda $\sum_{k\ge1}v^k\,{}_kp_x=v\,p_x\sum_{j\ge0}v^j\,{}_jp_{x+1}=v\,p_x\,\ddot a_{x+1}$.
 
 ∎
 
@@ -4130,7 +4130,7 @@ $$
 
 o, lo que es igual, $d\,\ddot a_x+A_x=1$.
 
-**Demostración · [Teorema 8.7](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-A).** De [(8.1)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-Y), $d\,Y_x=1-v^{K_x+1}=1-Z_x$, una igualdad entre variables aleatorias que vale en todo resultado posible. Tomando esperanzas, $d\,E[Y_x]=1-E[Z_x]$, es decir, $d\,\ddot a_x=1-A_x$. $\blacksquare$
+**Demostración · [Teorema 8.7](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-A).** De [(8.1)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-Y), $d\,Y_x=1-v^{K_x+1}=1-Z_x$, una igualdad entre variables aleatorias que vale en todo resultado posible. Tomando esperanzas, $d\,E[Y_x]=1-E[Z_x]$, es decir, $d\,\ddot a_x=1-A_x$.
 
 ∎
 
@@ -4188,7 +4188,7 @@ $$
 \ddot a^{(m)}_x-\ddot a_x=\Bigl(\frac1{2m}-\frac12\Bigr)f(0)-\Bigl(\frac1{12m^2}-\frac1{12}\Bigr)f'(0)+\cdots=-\frac{m-1}{2m}\,f(0)+\frac{m^2-1}{12m^2}\,f'(0)+\cdots.
 $$
 
-Pero $f(0)=1$ y, como $\dfrac{d}{dt}\,{}_tp_x=-\mu_{x+t}\,{}_tp_x$ y $\dfrac{d}{dt}v^t=-\delta v^t$, $f'(0)=-(\delta+\mu_x)$. Sustituyendo se obtiene [(8.9)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-wool). El término siguiente lleva $f'''(0)$ y el factor $(1-m^{-4})/720$: es de orden 10⁻⁷ a las edades usuales. $\blacksquare$
+Pero $f(0)=1$ y, como $\dfrac{d}{dt}\,{}_tp_x=-\mu_{x+t}\,{}_tp_x$ y $\dfrac{d}{dt}v^t=-\delta v^t$, $f'(0)=-(\delta+\mu_x)$. Sustituyendo se obtiene [(8.9)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-wool). El término siguiente lleva $f'''(0)$ y el factor $(1-m^{-4})/720$: es de orden 10⁻⁷ a las edades usuales.
 
 ∎
 
@@ -4322,7 +4322,7 @@ $$
 \bar A_x=1-\delta\,\bar a_x.\tag{8.12}
 $$
 
-**Demostración · [Teorema 8.11](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-Abar).** El valor actual de la renta continua es $\bar Y_x=(1-v^{T_x})/\delta$. Despejando, $\delta\bar Y_x=1-v^{T_x}$ en todo resultado posible. Se toman esperanzas: $\delta\,\bar a_x=1-\bar A_x$. $\blacksquare$
+**Demostración · [Teorema 8.11](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-Abar).** El valor actual de la renta continua es $\bar Y_x=(1-v^{T_x})/\delta$. Despejando, $\delta\bar Y_x=1-v^{T_x}$ en todo resultado posible. Se toman esperanzas: $\delta\,\bar a_x=1-\bar A_x$.
 
 ∎
 
@@ -4354,7 +4354,7 @@ $$
 \ddot a^{\,\mathrm{gar}(n)}_x=\ddot a_x+\sum_{k=0}^{n-1}v^k\,{}_kq_x.\tag{8.15}
 $$
 
-**Demostración · [Proposición 8.13](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-costo).** De [(8.4)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-td), $\ddot a_x=\ddot a_{x:\overline{n}|}+{}_{n|}\ddot a_x$, de modo que ${}_{n|}\ddot a_x=\ddot a_x-\sum_{k=0}^{n-1}v^k\,{}_kp_x$. Además $\ddot a_{\overline{n}|}=\sum_{k=0}^{n-1}v^k$. Sumando, $\ddot a^{\,\mathrm{gar}(n)}_x=\ddot a_x+\sum_{k=0}^{n-1}v^k\bigl(1-{}_kp_x\bigr)=\ddot a_x+\sum_{k=0}^{n-1}v^k\,{}_kq_x$. $\blacksquare$
+**Demostración · [Proposición 8.13](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-costo).** De [(8.4)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-td), $\ddot a_x=\ddot a_{x:\overline{n}|}+{}_{n|}\ddot a_x$, de modo que ${}_{n|}\ddot a_x=\ddot a_x-\sum_{k=0}^{n-1}v^k\,{}_kp_x$. Además $\ddot a_{\overline{n}|}=\sum_{k=0}^{n-1}v^k$. Sumando, $\ddot a^{\,\mathrm{gar}(n)}_x=\ddot a_x+\sum_{k=0}^{n-1}v^k\bigl(1-{}_kp_x\bigr)=\ddot a_x+\sum_{k=0}^{n-1}v^k\,{}_kq_x$.
 
 ∎
 
@@ -4585,7 +4585,7 @@ La alternativa es **nivelar**: una cuota igual todos los años de pago, que hace
 
 **Proposición 9.3** (el valor de las primas naturales es el del seguro). El valor actual actuarial de las primas naturales de un seguro de suma $b$ es exactamente el del seguro: $\sum_{t=0}^{n-1}v^t\,{}_tp_x\,\pi^{N}_{t+1}=b\,A^1_{x:\overline{n}|}$.
 
-**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-vaa-natural).** El término de la suma es $v^t\,{}_tp_x\,b\,v\,q_{x+t}=b\,v^{t+1}\,{}_tp_x\,q_{x+t}=b\,v^{t+1}\,P(K_x=t)$, porque morir en el año $t+1$ es vivir $t$ años y morir en el siguiente. Sumando sobre $t=0,\dots,n-1$ se obtiene $b\sum_{t<n}v^{t+1}P(K_x=t)=b\,A^1_{x:\overline{n}|}$, el valor actuarial del temporal del [cap. 7](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html). $\blacksquare$
+**Demostración · [Proposición 9.3](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-vaa-natural).** El término de la suma es $v^t\,{}_tp_x\,b\,v\,q_{x+t}=b\,v^{t+1}\,{}_tp_x\,q_{x+t}=b\,v^{t+1}\,P(K_x=t)$, porque morir en el año $t+1$ es vivir $t$ años y morir en el siguiente. Sumando sobre $t=0,\dots,n-1$ se obtiene $b\sum_{t<n}v^{t+1}P(K_x=t)=b\,A^1_{x:\overline{n}|}$, el valor actuarial del temporal del [cap. 7](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html).
 
 ∎
 
@@ -4593,7 +4593,7 @@ Pagar año por año o nivelado vale lo mismo **hoy**; cambia el calendario. La p
 
 **Proposición 9.4** (la nivelada es un promedio ponderado de las naturales). Si la prima se paga $n$ años, $P=\sum_{t=0}^{n-1}w_t\,\pi^{N}_{t+1}$, con pesos $w_t=v^t\,{}_tp_x/\ddot a_{x:\overline{n}|}$, que son positivos y suman 1.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-promedio).** Los pesos suman 1 porque $\sum_tv^t\,{}_tp_x=\ddot a_{x:\overline{n}|}$ (la renta del [cap. 8](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html)). Por la proposición anterior, $\sum_tw_t\pi^N_{t+1}=\dfrac{1}{\ddot a_{x:\overline{n}|}}\sum_tv^t\,{}_tp_x\pi^N_{t+1}=\dfrac{b\,A^1_{x:\overline{n}|}}{\ddot a_{x:\overline{n}|}}=P$. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-promedio).** Los pesos suman 1 porque $\sum_tv^t\,{}_tp_x=\ddot a_{x:\overline{n}|}$ (la renta del [cap. 8](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html)). Por la proposición anterior, $\sum_tw_t\pi^N_{t+1}=\dfrac{1}{\ddot a_{x:\overline{n}|}}\sum_tv^t\,{}_tp_x\pi^N_{t+1}=\dfrac{b\,A^1_{x:\overline{n}|}}{\ddot a_{x:\overline{n}|}}=P$.
 
 ∎
 
@@ -4651,7 +4651,7 @@ $$
 P_x=\frac1{\ddot a_x}-d,\qquad P_{x:\overline{n}|}=\frac1{\ddot a_{x:\overline{n}|}}-d.\tag{9.4}
 $$
 
-**Demostración · [Proposición 9.7](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-pda).** Si $T$ es el tiempo en años enteros hasta que termina el seguro (muerte o vencimiento, lo que ocurra primero), el beneficio de cualquiera de los dos seguros se paga en $T$ y las primas se pagan durante los mismos $T$ años, así que el valor actual del beneficio es $v^T$ y el de las primas, $P\,\ddot a_{\overline{T}|}=P\,(1-v^T)/d$. La equivalencia $E[v^T]=P\,E[(1-v^T)/d]$ da, con $A=E[v^T]$ y $\ddot a=E[(1-v^T)/d]=(1-A)/d$, que $A=1-d\,\ddot a$ y $P=A/\ddot a=(1-d\,\ddot a)/\ddot a=1/\ddot a-d$. $\blacksquare$
+**Demostración · [Proposición 9.7](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-pda).** Si $T$ es el tiempo en años enteros hasta que termina el seguro (muerte o vencimiento, lo que ocurra primero), el beneficio de cualquiera de los dos seguros se paga en $T$ y las primas se pagan durante los mismos $T$ años, así que el valor actual del beneficio es $v^T$ y el de las primas, $P\,\ddot a_{\overline{T}|}=P\,(1-v^T)/d$. La equivalencia $E[v^T]=P\,E[(1-v^T)/d]$ da, con $A=E[v^T]$ y $\ddot a=E[(1-v^T)/d]=(1-A)/d$, que $A=1-d\,\ddot a$ y $P=A/\ddot a=(1-d\,\ddot a)/\ddot a=1/\ddot a-d$.
 
 ∎
 
@@ -4680,7 +4680,7 @@ Tres relaciones entre estas primas valen la pena. La primera: **el mixto es un t
 
 **Proposición 9.8** (descomposición del mixto). Para el mismo plazo $n$, $P_{x:\overline{n}|}=P^1_{x:\overline{n}|}+P(\text{capital diferido a }n)$, es decir, $b\,A_{x:\overline{n}|}/\ddot a_{x:\overline{n}|}=b\,A^1_{x:\overline{n}|}/\ddot a_{x:\overline{n}|}+b\,{}_nE_x/\ddot a_{x:\overline{n}|}$.
 
-**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-mixto).** El mixto es la suma del temporal y del capital diferido, $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+{}_nE_x$ (cap. 7), y las tres primas se pagan sobre la misma renta de primas $\ddot a_{x:\overline{n}|}$. Se divide la igualdad de los numeradores entre ese denominador común. $\blacksquare$
+**Demostración · [Proposición 9.8](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-mixto).** El mixto es la suma del temporal y del capital diferido, $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+{}_nE_x$ (cap. 7), y las tres primas se pagan sobre la misma renta de primas $\ddot a_{x:\overline{n}|}$. Se divide la igualdad de los numeradores entre ese denominador común.
 
 ∎
 
@@ -4736,7 +4736,7 @@ $$
 
 con $Z=v^{K_x+1}$, y si $P$ es la de equivalencia, $E[L]=0$. La misma fórmula vale para el mixto con $Z=v^{\min(K_x+1,n)}$ y ${}^2A_{x:\overline{n}|}$.
 
-**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-var).** $L=b\,Z-P\,\ddot a_{\overline{K+1}|}=b\,Z-P\,\dfrac{1-Z}{d}=\Bigl(b+\dfrac Pd\Bigr)Z-\dfrac Pd$. Como $P/d$ es una constante, $\operatorname{Var}(L)=(b+P/d)^2\operatorname{Var}(Z)$ y $\operatorname{Var}(Z)=E[Z^2]-E[Z]^2={}^2A_x-A_x^2$, pues $Z^2=v^{2(K+1)}$ es el valor actual con la tasa $2\delta$ (la segunda esperanza ${}^2A$ del cap. 7). Además $E[L]=(b+P/d)A-P/d=0$ equivale a $P=b\,d\,A/(1-A)=b/\ddot a-b\,d$, la ecuación [(9.4)](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#eq:mact09-pda). Para el mixto, el beneficio y las primas terminan los dos en $T=\min(K+1,n)$ y se repite el cálculo con $Z=v^T$. $\blacksquare$
+**Demostración · [Teorema 9.9](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-var).** $L=b\,Z-P\,\ddot a_{\overline{K+1}|}=b\,Z-P\,\dfrac{1-Z}{d}=\Bigl(b+\dfrac Pd\Bigr)Z-\dfrac Pd$. Como $P/d$ es una constante, $\operatorname{Var}(L)=(b+P/d)^2\operatorname{Var}(Z)$ y $\operatorname{Var}(Z)=E[Z^2]-E[Z]^2={}^2A_x-A_x^2$, pues $Z^2=v^{2(K+1)}$ es el valor actual con la tasa $2\delta$ (la segunda esperanza ${}^2A$ del cap. 7). Además $E[L]=(b+P/d)A-P/d=0$ equivale a $P=b\,d\,A/(1-A)=b/\ddot a-b\,d$, la ecuación [(9.4)](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#eq:mact09-pda). Para el mixto, el beneficio y las primas terminan los dos en $T=\min(K+1,n)$ y se repite el cálculo con $Z=v^T$.
 
 ∎
 
@@ -4851,7 +4851,7 @@ Entre los dos primeros hay una identidad y una desigualdad.
 
 **Proposición 9.11** (el riesgo lineal es el doble de la pérdida esperada, y no supera al cuadrático). Si $E[L]=0$, entonces $E|L|=2\,E[L^+]$, con $L^+=\max(L,0)$, y $E|L|\le\sigma_L$.
 
-**Demostración · [Proposición 9.11](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-lineal).** Con $L=L^+-L^-$ y $|L|=L^++L^-$, $E[L]=E[L^+]-E[L^-]=0$ da $E[L^-]=E[L^+]$, y $E|L|=E[L^+]+E[L^-]=2E[L^+]$. La segunda afirmación es la desigualdad de Cauchy-Schwarz con $|L|$ y 1: $E|L|=E[|L|\cdot1]\le\sqrt{E[L^2]\,E[1]}=\sigma_L$. $\blacksquare$
+**Demostración · [Proposición 9.11](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-lineal).** Con $L=L^+-L^-$ y $|L|=L^++L^-$, $E[L]=E[L^+]-E[L^-]=0$ da $E[L^-]=E[L^+]$, y $E|L|=E[L^+]+E[L^-]=2E[L^+]$. La segunda afirmación es la desigualdad de Cauchy-Schwarz con $|L|$ y 1: $E|L|=E[|L|\cdot1]\le\sqrt{E[L^2]\,E[1]}=\sigma_L$.
 
 ∎
 
@@ -4881,7 +4881,7 @@ $$
 P_\alpha=\frac{b\,v^{m+1}}{\ddot a_{\overline{m+1}|}}=\frac{b\,d}{(1+i)^{m+1}-1}.\tag{9.9}
 $$
 
-**Demostración · [Proposición 9.14](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-pct-vit).** $L(k)=b\,v^{k+1}-P\,\ddot a_{\overline{k+1}|}$ es estrictamente decreciente en $k$ para $P>0$: $b\,v^{k+1}$ baja y $P\,\ddot a_{\overline{k+1}|}$ sube. Con la prima $P_\alpha$ definida arriba, $L(m)=0$, luego $L(k)\le0$ para $k\ge m$ y $L>0$ solo si $K\le m-1$, con probabilidad $P(K\le m-1)\le\alpha$ porque $m$ es el menor $k$ con $P(K\le k)>\alpha$. Es la menor: si $P<P_\alpha$ entonces $L(m)>0$ y también $L(k)>0$ para $k\le m$, y $P(L>0)\ge P(K\le m)>\alpha$. La segunda forma sale de $\ddot a_{\overline{m+1}|}=(1-v^{m+1})/d$: $b\,v^{m+1}d/(1-v^{m+1})=b\,d/((1+i)^{m+1}-1)$. $\blacksquare$
+**Demostración · [Proposición 9.14](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html#mact09-pct-vit).** $L(k)=b\,v^{k+1}-P\,\ddot a_{\overline{k+1}|}$ es estrictamente decreciente en $k$ para $P>0$: $b\,v^{k+1}$ baja y $P\,\ddot a_{\overline{k+1}|}$ sube. Con la prima $P_\alpha$ definida arriba, $L(m)=0$, luego $L(k)\le0$ para $k\ge m$ y $L>0$ solo si $K\le m-1$, con probabilidad $P(K\le m-1)\le\alpha$ porque $m$ es el menor $k$ con $P(K\le k)>\alpha$. Es la menor: si $P<P_\alpha$ entonces $L(m)>0$ y también $L(k)>0$ para $k\le m$, y $P(L>0)\ge P(K\le m)>\alpha$. La segunda forma sale de $\ddot a_{\overline{m+1}|}=(1-v^{m+1})/d$: $b\,v^{m+1}d/(1-v^{m+1})=b\,d/((1+i)^{m+1}-1)$.
 
 ∎
 
@@ -5111,7 +5111,7 @@ $$
 {}_tE_x\,{}_tV=b\bigl(A^1_{x:\overline{n}|}-A^1_{x:\overline{t}|}\bigr)-P\bigl(\ddot a_{x:\overline{n}|}-\ddot a_{x:\overline{t}|}\bigr)=\bigl(b\,A^1_{x:\overline{n}|}-P\,\ddot a_{x:\overline{n}|}\bigr)+P\,\ddot a_{x:\overline{t}|}-b\,A^1_{x:\overline{t}|}.
 $$
 
-El primer paréntesis es $E[{}_0L]=0$ por equivalencia. Queda ${}_tE_x\,{}_tV=P\,\ddot a_{x:\overline{t}|}-b\,A^1_{x:\overline{t}|}$; se divide entre ${}_tE_x$. $\blacksquare$
+El primer paréntesis es $E[{}_0L]=0$ por equivalencia. Queda ${}_tE_x\,{}_tV=P\,\ddot a_{x:\overline{t}|}-b\,A^1_{x:\overline{t}|}$; se divide entre ${}_tE_x$.
 
 ∎
 
@@ -5133,7 +5133,7 @@ $$
 \bigl({}_tV+P\bigr)(1+i)=q_{x+t}\,b_{t+1}+p_{x+t}\,{}_{t+1}V,\qquad {}_{t+1}V=\frac{({}_tV+P)(1+i)-q_{x+t}\,b_{t+1}}{p_{x+t}}.\tag{10.3}
 $$
 
-**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-fackler).** La reserva ${}_tV$ es el VAA de lo que viene desde $t$, con la prima de $t$ todavía por cobrar. Se condiciona en el año $t+1$: ${}_tV=-P+v\,q_{x+t}\,b_{t+1}+v\,p_{x+t}\,{}_{t+1}V$, porque se cobra $P$ ahora (cuenta como menos reserva), con probabilidad $q_{x+t}$ se paga $b_{t+1}$ al final del año y con probabilidad $p_{x+t}$ se llega a $t+1$ con una reserva ${}_{t+1}V$ (esto es el VAA a $t+1$ y se descuenta un año). Se pasa $-P$ al otro lado y se multiplica por $1+i$. $\blacksquare$
+**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-fackler).** La reserva ${}_tV$ es el VAA de lo que viene desde $t$, con la prima de $t$ todavía por cobrar. Se condiciona en el año $t+1$: ${}_tV=-P+v\,q_{x+t}\,b_{t+1}+v\,p_{x+t}\,{}_{t+1}V$, porque se cobra $P$ ahora (cuenta como menos reserva), con probabilidad $q_{x+t}$ se paga $b_{t+1}$ al final del año y con probabilidad $p_{x+t}$ se llega a $t+1$ con una reserva ${}_{t+1}V$ (esto es el VAA a $t+1$ y se descuenta un año). Se pasa $-P$ al otro lado y se multiplica por $1+i$.
 
 ∎
 
@@ -5204,7 +5204,7 @@ $$
 
 y se aproxima por **interpolación lineal** (*linear interpolation*) con $(1-s)\,({}_tV+P)+s\,{}_{t+1}V$.
 
-**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-frac).** Desde $t+s$ quedan $1-s$ años de año de póliza sin prima por cobrar; si $(x+t+s)$ muere antes de $t+1$ se paga $b_{t+1}$ al final del año de póliza, es decir, dentro de $1-s$ años; si vive, la reserva a $t+1$ vale ${}_{t+1}V$ (ya con la prima que vence ahí restada). Se descuenta $1-s$ años. Para $s=0$ la fórmula da $v[q\,b+p\,{}_{t+1}V]={}_tV+P$ por [(10.3)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-fackler); para $s\to1$ da ${}_{t+1}V$. La interpolación lineal une esos dos extremos con una recta. $\blacksquare$
+**Demostración · [Proposición 10.7](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-frac).** Desde $t+s$ quedan $1-s$ años de año de póliza sin prima por cobrar; si $(x+t+s)$ muere antes de $t+1$ se paga $b_{t+1}$ al final del año de póliza, es decir, dentro de $1-s$ años; si vive, la reserva a $t+1$ vale ${}_{t+1}V$ (ya con la prima que vence ahí restada). Se descuenta $1-s$ años. Para $s=0$ la fórmula da $v[q\,b+p\,{}_{t+1}V]={}_tV+P$ por [(10.3)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-fackler); para $s\to1$ da ${}_{t+1}V$. La interpolación lineal une esos dos extremos con una recta.
 
 ∎
 
@@ -5226,7 +5226,7 @@ $$
 
 Con la condición final ${}_n\bar V=0$ en el temporal, ${}_n\bar V=b$ en el mixto, y ${}_{\omega-x}\bar V=b$ en el vitalicio (a la edad límite).
 
-**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-thiele).** La reserva es ${}_t\bar V=\dfrac{1}{v^t\,{}_tp_x}\Bigl[\displaystyle\int_t^nb\,v^s\,{}_sp_x\,\mu_{x+s}\,ds-\bar P\int_t^nv^s\,{}_sp_x\,ds+(\text{beneficio por vida})\Bigr]$. Sea $F(t)=v^t\,{}_tp_x\,{}_t\bar V$ el corchete. Se deriva con la regla de Leibniz: $F'(t)=-v^t\,{}_tp_x\,(b\,\mu_{x+t}-\bar P)$. Por otro lado, $\frac{d}{dt}\bigl(v^t\,{}_tp_x\bigr)=-(\delta+\mu_{x+t})\,v^t\,{}_tp_x$, así que $F'=v^t\,{}_tp_x\bigl[{}_t\bar V'-(\delta+\mu_{x+t}){}_t\bar V\bigr]$. Se igualan los dos $F'$, se divide entre $v^t\,{}_tp_x$ y se despeja la derivada: ${}_t\bar V'=(\delta+\mu_{x+t}){}_t\bar V-b\mu_{x+t}+\bar P$, que es [(10.6)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-thiele). La condición final sale de la definición: en $t=n$ ya no queda tiempo para pagar primas ni muertes, solo el beneficio por vida. $\blacksquare$
+**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-thiele).** La reserva es ${}_t\bar V=\dfrac{1}{v^t\,{}_tp_x}\Bigl[\displaystyle\int_t^nb\,v^s\,{}_sp_x\,\mu_{x+s}\,ds-\bar P\int_t^nv^s\,{}_sp_x\,ds+(\text{beneficio por vida})\Bigr]$. Sea $F(t)=v^t\,{}_tp_x\,{}_t\bar V$ el corchete. Se deriva con la regla de Leibniz: $F'(t)=-v^t\,{}_tp_x\,(b\,\mu_{x+t}-\bar P)$. Por otro lado, $\frac{d}{dt}\bigl(v^t\,{}_tp_x\bigr)=-(\delta+\mu_{x+t})\,v^t\,{}_tp_x$, así que $F'=v^t\,{}_tp_x\bigl[{}_t\bar V'-(\delta+\mu_{x+t}){}_t\bar V\bigr]$. Se igualan los dos $F'$, se divide entre $v^t\,{}_tp_x$ y se despeja la derivada: ${}_t\bar V'=(\delta+\mu_{x+t}){}_t\bar V-b\mu_{x+t}+\bar P$, que es [(10.6)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-thiele). La condición final sale de la definición: en $t=n$ ya no queda tiempo para pagar primas ni muertes, solo el beneficio por vida.
 
 ∎
 
@@ -5350,13 +5350,13 @@ $$
 {}_tV=\sum_{h=0}^{t-1}\bigl(P-P^R_h\bigr)\,(1+i)^{t-h}=-\sum_{h=t}^{n-1}\bigl(P-P^R_h\bigr)\,(1+i)^{t-h}\qquad(\text{temporal, }{}_nV=0).\tag{10.8}
 $$
 
-**Demostración · [Teorema 10.9](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-lidstone).** De [(10.4)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-pp), $P-P^R_h=v\,{}_{h+1}V-{}_hV$, es decir, ${}_{h+1}V=\bigl({}_hV+P-P^R_h\bigr)(1+i)$: la reserva solo crece con interés más el ahorro neto, sin mortalidad en la fórmula (la mortalidad ya está dentro de $P^R_h$). Se itera desde ${}_0V=0$: ${}_tV=\sum_{h=0}^{t-1}(P-P^R_h)(1+i)^{t-h}$. Para el segundo miembro, en $t=n$ la suma vale ${}_nV=0$; multiplicada por $(1+i)^{t-n}$ queda $\sum_{h=0}^{n-1}(P-P^R_h)(1+i)^{t-h}=0$, y partiéndola en $h<t$ y $h\ge t$ se pasa el segundo tramo al otro lado. $\blacksquare$
+**Demostración · [Teorema 10.9](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-lidstone).** De [(10.4)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-pp), $P-P^R_h=v\,{}_{h+1}V-{}_hV$, es decir, ${}_{h+1}V=\bigl({}_hV+P-P^R_h\bigr)(1+i)$: la reserva solo crece con interés más el ahorro neto, sin mortalidad en la fórmula (la mortalidad ya está dentro de $P^R_h$). Se itera desde ${}_0V=0$: ${}_tV=\sum_{h=0}^{t-1}(P-P^R_h)(1+i)^{t-h}$. Para el segundo miembro, en $t=n$ la suma vale ${}_nV=0$; multiplicada por $(1+i)^{t-n}$ queda $\sum_{h=0}^{n-1}(P-P^R_h)(1+i)^{t-h}=0$, y partiéndola en $h<t$ y $h\ge t$ se pasa el segundo tramo al otro lado.
 
 ∎
 
 **Corolario 10.10** (el signo de la reserva). Sea un temporal (${}_nV=0$) y $s_h=P-P^R_h$ el ahorro neto del año $h+1$. Si $s_h\ge0$ para $h<m$ y $s_h\le0$ para $h\ge m$ (primero se ahorra y después se gasta), entonces ${}_tV\ge0$ para todo $t$. Si el patrón es el contrario (primero $s_h\le0$ y después $s_h\ge0$), entonces ${}_tV\le0$ para todo $t$.
 
-**Demostración · [Corolario 10.10](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-lid-signo).** Para $t\le m$, ${}_tV=\sum_{h<t}s_h(1+i)^{t-h}$ es suma de términos $\ge0$ (primer miembro de [(10.8)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-lid)). Para $t>m$, la segunda expresión de [(10.8)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-lid) da ${}_tV=-\sum_{h\ge t}s_h(1+i)^{t-h}\ge0$, porque en ese tramo $s_h\le0$. El caso contrario es igual con las desigualdades invertidas. $\blacksquare$
+**Demostración · [Corolario 10.10](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#mact10-lid-signo).** Para $t\le m$, ${}_tV=\sum_{h<t}s_h(1+i)^{t-h}$ es suma de términos $\ge0$ (primer miembro de [(10.8)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-lid)). Para $t>m$, la segunda expresión de [(10.8)](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html#eq:mact10-lid) da ${}_tV=-\sum_{h\ge t}s_h(1+i)^{t-h}\ge0$, porque en ese tramo $s_h\le0$. El caso contrario es igual con las desigualdades invertidas.
 
 ∎
 
@@ -5570,7 +5570,7 @@ $$
 
 Si todos los gastos son cero, $G=b\,A/\ddot a_{x:\overline{n}|}=P$, la prima neta.
 
-**Demostración · [Teorema 11.3](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-g).** En [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv) se pasan al lado izquierdo los términos que llevan $G$: $G\,\ddot a-c_0G-c_rG(\ddot a-1)=bA+e+m\ddot a$. Se saca $G$ como factor común: $G\,[\ddot a-c_0-c_r(\ddot a-1)]=bA+e+m\ddot a$, y se divide. El denominador vale $(1-c_0)+(1-c_r)(\ddot a-1)$, que es positivo porque $c_0$ y $c_r$ son menores que uno y $\ddot a\ge1$. Con gastos nulos queda $G\ddot a=bA$, la prima neta del [cap. 9](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html). $\blacksquare$
+**Demostración · [Teorema 11.3](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-g).** En [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv) se pasan al lado izquierdo los términos que llevan $G$: $G\,\ddot a-c_0G-c_rG(\ddot a-1)=bA+e+m\ddot a$. Se saca $G$ como factor común: $G\,[\ddot a-c_0-c_r(\ddot a-1)]=bA+e+m\ddot a$, y se divide. El denominador vale $(1-c_0)+(1-c_r)(\ddot a-1)$, que es positivo porque $c_0$ y $c_r$ son menores que uno y $\ddot a\ge1$. Con gastos nulos queda $G\ddot a=bA$, la prima neta del [cap. 9](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html).
 
 ∎
 
@@ -5589,7 +5589,7 @@ $$
 G-P=\underbrace{\frac{c_0G+e}{\ddot a}}_{\text{adquisición}}+\underbrace{\frac{c_rG(\ddot a-1)}{\ddot a}}_{\text{renovación}}+\underbrace{m}_{\text{administración}}.\tag{11.3}
 $$
 
-**Demostración · [Proposición 11.5](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-reparto).** Se divide [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv) entre $\ddot a$: $G=bA/\ddot a+(c_0G+e)/\ddot a+c_rG(\ddot a-1)/\ddot a+m$. Como $bA/\ddot a=P$, se pasa $P$ al lado izquierdo. $\blacksquare$
+**Demostración · [Proposición 11.5](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-reparto).** Se divide [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv) entre $\ddot a$: $G=bA/\ddot a+(c_0G+e)/\ddot a+c_rG(\ddot a-1)/\ddot a+m$. Como $bA/\ddot a=P$, se pasa $P$ al lado izquierdo.
 
 ∎
 
@@ -5648,7 +5648,7 @@ $$
 
 **Teorema 11.9** (las tres opciones valen lo mismo). Por el principio de equivalencia, el valor actual de los beneficios de un seguro saldado o prorrogado, sin primas futuras, es igual a $CSV_t$.
 
-**Demostración · [Teorema 11.9](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-equivalencia).** En [(11.5)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-saldado) el valor actual del seguro saldado es $b_t\,A_{x+t:\overline{n-t}|}=CSV_t$ por definición de $b_t$. El valor del prorrogado es $b\,A^1_{x+t:\overline{m}|}+F_t\,{}_mE_{x+t}=b\,A^1_{x+t:\overline{m}|}+CSV_t-b\,A^1_{x+t:\overline{m}|}=CSV_t$. Ninguno cobra primas futuras, de modo que su reserva inmediata es ese mismo valor. $\blacksquare$
+**Demostración · [Teorema 11.9](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-equivalencia).** En [(11.5)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-saldado) el valor actual del seguro saldado es $b_t\,A_{x+t:\overline{n-t}|}=CSV_t$ por definición de $b_t$. El valor del prorrogado es $b\,A^1_{x+t:\overline{m}|}+F_t\,{}_mE_{x+t}=b\,A^1_{x+t:\overline{m}|}+CSV_t-b\,A^1_{x+t:\overline{m}|}=CSV_t$. Ninguno cobra primas futuras, de modo que su reserva inmediata es ese mismo valor.
 
 ∎
 
@@ -5705,7 +5705,7 @@ $$
 
 En particular ${}_0V^Z=-\alpha$ y ${}_nV^Z={}_nV$.
 
-**Demostración · [Teorema 11.11](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-zil-formula).** Se sustituye $P^Z=P+\alpha/\ddot a_{x:\overline{n}|}$ en [(11.6)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-zillmer): ${}_tV^Z=\bigl[b\,A_{x+t:\overline{n-t}|}-P\,\ddot a_{x+t:\overline{n-t}|}\bigr]-\alpha\,\ddot a_{x+t:\overline{n-t}|}/\ddot a_{x:\overline{n}|}$, y el corchete es la reserva neta ${}_tV$. En $t=0$ la reserva neta es cero y la razón de rentas es 1, de modo que ${}_0V^Z=-\alpha$. En $t=n$ no quedan primas y ${}_nV^Z={}_nV$. $\blacksquare$
+**Demostración · [Teorema 11.11](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-zil-formula).** Se sustituye $P^Z=P+\alpha/\ddot a_{x:\overline{n}|}$ en [(11.6)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-zillmer): ${}_tV^Z=\bigl[b\,A_{x+t:\overline{n-t}|}-P\,\ddot a_{x+t:\overline{n-t}|}\bigr]-\alpha\,\ddot a_{x+t:\overline{n-t}|}/\ddot a_{x:\overline{n}|}$, y el corchete es la reserva neta ${}_tV$. En $t=0$ la reserva neta es cero y la razón de rentas es 1, de modo que ${}_0V^Z=-\alpha$. En $t=n$ no quedan primas y ${}_nV^Z={}_nV$.
 
 ∎
 
@@ -5746,7 +5746,7 @@ $$
 
 con $\alpha=c_0G+e$: la reserva de Zillmer con $\alpha-c_rG$ en lugar de $\alpha$.
 
-**Demostración · [Proposición 11.12](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-comercial-zillmer).** Cada año futuro cuesta $m+c_rG$ al inicio y trae $G$, de modo que ${}_tV^g=b\,A_{x+t:\overline{n-t}|}-\bigl[G(1-c_r)-m\bigr]\ddot a_{x+t:\overline{n-t}|}$. De [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv): $G\ddot a(1-c_r)-m\ddot a=bA+(c_0-c_r)G+e$, de modo que $G(1-c_r)-m=P+(\alpha-c_rG)/\ddot a$. Se sustituye y queda [(11.7)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-zil) con $\alpha-c_rG$. $\blacksquare$
+**Demostración · [Proposición 11.12](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-comercial-zillmer).** Cada año futuro cuesta $m+c_rG$ al inicio y trae $G$, de modo que ${}_tV^g=b\,A_{x+t:\overline{n-t}|}-\bigl[G(1-c_r)-m\bigr]\ddot a_{x+t:\overline{n-t}|}$. De [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv): $G\ddot a(1-c_r)-m\ddot a=bA+(c_0-c_r)G+e$, de modo que $G(1-c_r)-m=P+(\alpha-c_rG)/\ddot a$. Se sustituye y queda [(11.7)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-zil) con $\alpha-c_rG$.
 
 ∎
 
@@ -5765,7 +5765,7 @@ El FPT trata el primer año como un seguro de un año, con lo justo para pagar s
 
 **Proposición 11.14** (reserva de los comisionados y reserva neta). ${}_tV^C={}_tV-(\beta_c-P)\,\ddot a_{x+t:\overline{n-t}|}$, y en el FPT ${}_1V^C=0$.
 
-**Demostración · [Proposición 11.14](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-crvm-formula).** Se restan las dos reservas prospectivas. En el FPT, ${}_1V^C=b\,A_{x+1:\overline{n-1}|}-\beta_c\,\ddot a_{x+1:\overline{n-1}|}=0$ por la definición de $\beta_c$. $\blacksquare$
+**Demostración · [Proposición 11.14](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-crvm-formula).** Se restan las dos reservas prospectivas. En el FPT, ${}_1V^C=b\,A_{x+1:\overline{n-1}|}-\beta_c\,\ddot a_{x+1:\overline{n-1}|}=0$ por la definición de $\beta_c$.
 
 ∎
 
@@ -6091,7 +6091,7 @@ $$
 P(T_{xy}>t)=P(T_x>t)\,P(T_y>t).
 $$
 
-(2) La fuerza de mortalidad es $\mu=-\frac{d}{dt}\ln S(t)$ para una supervivencia $S$ (cap. 4). Con $S(t)={}_tp_x\,{}_tp_y$, $\ln S=\ln{}_tp_x+\ln{}_tp_y$, y al derivar cada sumando se obtiene $\mu_{x+t}$ y $\mu_{y+t}$. (3) La densidad es $S(t)\,\mu_{xy}(t)$, también por el cap. 4. $\blacksquare$
+(2) La fuerza de mortalidad es $\mu=-\frac{d}{dt}\ln S(t)$ para una supervivencia $S$ (cap. 4). Con $S(t)={}_tp_x\,{}_tp_y$, $\ln S=\ln{}_tp_x+\ln{}_tp_y$, y al derivar cada sumando se obtiene $\mu_{x+t}$ y $\mu_{y+t}$. (3) La densidad es $S(t)\,\mu_{xy}(t)$, también por el cap. 4.
 
 ∎
 
@@ -6107,7 +6107,7 @@ y el **seguro conjunto** (*joint life insurance*), que paga 1 al final del año 
 
 **Proposición 12.4** (la relación A = 1 − d ä vale para cualquier grupo). $A_{xy}=1-d\,\ddot a_{xy}$, con $d=i/(1+i)$.
 
-**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-aaxy).** $A_{xy}=\sum_{k\ge0}v^{k+1}\,{}_kp_{xy}-\sum_{k\ge0}v^{k+1}\,{}_{k+1}p_{xy}=v\,\ddot a_{xy}-(\ddot a_{xy}-1)=1-(1-v)\,\ddot a_{xy}$, porque la segunda suma es $\ddot a_{xy}$ sin su primer término, ${}_0p_{xy}=1$, y $1-v=d$. $\blacksquare$
+**Demostración · [Proposición 12.4](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-aaxy).** $A_{xy}=\sum_{k\ge0}v^{k+1}\,{}_kp_{xy}-\sum_{k\ge0}v^{k+1}\,{}_{k+1}p_{xy}=v\,\ddot a_{xy}-(\ddot a_{xy}-1)=1-(1-v)\,\ddot a_{xy}$, porque la segunda suma es $\ddot a_{xy}$ sin su primer término, ${}_0p_{xy}=1$, y $1-v=d$.
 
 ∎
 
@@ -6123,7 +6123,7 @@ El último sobreviviente sigue mientras viva al menos una de las dos personas. S
 
 **Proposición 12.5** (supervivencia del último sobreviviente). ${}_tp_{\overline{xy}}={}_tp_x+{}_tp_y-{}_tp_{xy}=1-{}_tq_x\,{}_tq_y$.
 
-**Demostración · [Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo).** $\{T_{\overline{xy}}>t\}=\{T_x>t\}\cup\{T_y>t\}$, y $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ da la primera igualdad con ${}_tp_{xy}$ por la parte (1) del [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj). Para la segunda, el complemento es que mueran los dos antes de $t$: $P(T_x\le t,\,T_y\le t)={}_tq_x\,{}_tq_y$ por independencia. $\blacksquare$
+**Demostración · [Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo).** $\{T_{\overline{xy}}>t\}=\{T_x>t\}\cup\{T_y>t\}$, y $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ da la primera igualdad con ${}_tp_{xy}$ por la parte (1) del [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj). Para la segunda, el complemento es que mueran los dos antes de $t$: $P(T_x\le t,\,T_y\le t)={}_tq_x\,{}_tq_y$ por independencia.
 
 ∎
 
@@ -6147,7 +6147,7 @@ $$
 
 También valen para las rentas y seguros temporales.
 
-**Demostración · [Teorema 12.6](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-suma).** Por [Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo), ${}_kp_{xy}+{}_kp_{\overline{xy}}={}_kp_x+{}_kp_y$ para cada $k$ (y para cada $t$ real). Multiplicando por $v^k$ y sumando, sale la de las rentas; sumando sobre $0\le k<n$, la de las temporales. La de los seguros sigue de $A=1-d\ddot a$ ([Proposición 12.4](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-aaxy), válida para cualquier grupo): $A_{xy}+A_{\overline{xy}}=2-d(\ddot a_{xy}+\ddot a_{\overline{xy}})=2-d(\ddot a_x+\ddot a_y)=A_x+A_y$. La de las esperanzas se obtiene al integrar ${}_tp_{xy}+{}_tp_{\overline{xy}}={}_tp_x+{}_tp_y$ en $t$. $\blacksquare$
+**Demostración · [Teorema 12.6](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-suma).** Por [Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo), ${}_kp_{xy}+{}_kp_{\overline{xy}}={}_kp_x+{}_kp_y$ para cada $k$ (y para cada $t$ real). Multiplicando por $v^k$ y sumando, sale la de las rentas; sumando sobre $0\le k<n$, la de las temporales. La de los seguros sigue de $A=1-d\ddot a$ ([Proposición 12.4](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-aaxy), válida para cualquier grupo): $A_{xy}+A_{\overline{xy}}=2-d(\ddot a_{xy}+\ddot a_{\overline{xy}})=2-d(\ddot a_x+\ddot a_y)=A_x+A_y$. La de las esperanzas se obtiene al integrar ${}_tp_{xy}+{}_tp_{\overline{xy}}={}_tp_x+{}_tp_y$ en $t$.
 
 ∎
 
@@ -6181,7 +6181,7 @@ $$
 
 con $f_{T_x}(t)={}_tp_x\,\mu_{x+t}$.
 
-**Demostración · [Proposición 12.7](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-kz).** El suceso $K=k$ es $k\le T<k+1$, de probabilidad ${}_kp-{}_{k+1}p$ con la supervivencia del grupo. La densidad es menos la derivada de la supervivencia: para $T_{xy}$ es ${}_tp_{xy}\,\mu_{xy}(t)$ por el [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj), y para $T_{\overline{xy}}$ sale de derivar ${}_tp_x+{}_tp_y-{}_tp_{xy}$ ([Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo)). $\blacksquare$
+**Demostración · [Proposición 12.7](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-kz).** El suceso $K=k$ es $k\le T<k+1$, de probabilidad ${}_kp-{}_{k+1}p$ con la supervivencia del grupo. La densidad es menos la derivada de la supervivencia: para $T_{xy}$ es ${}_tp_{xy}\,\mu_{xy}(t)$ por el [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj), y para $T_{\overline{xy}}$ sale de derivar ${}_tp_x+{}_tp_y-{}_tp_{xy}$ ([Proposición 12.5](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-ultimo)).
 
 ∎
 
@@ -6234,7 +6234,7 @@ $$
 P(N\ge k)=\sum_{j=k}^{n}(-1)^{j-k}\binom{j-1}{k-1}\,S_j.\tag{12.7}
 $$
 
-**Demostración · [Teorema 12.8](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-sn).** Sea $I_J$ el indicador de que ocurren todos los sucesos de $J$. Si ocurren exactamente $N$ sucesos, el número de subconjuntos $J$ de tamaño $j$ cuyos sucesos ocurren todos es $\binom Nj$ (se eligen $j$ de los $N$ que ocurrieron): $\binom Nj=\sum_{|J|=j}I_J$, de donde $E\binom Nj=S_j$. Ahora, con el operador de desplazamiento $\mathcal Ec_m=c_{m+1}$ y la diferencia $\Delta=\mathcal E-1$ (que conmutan), $c_N=\mathcal E^Nc_0=(1+\Delta)^Nc_0=\sum_{j}\binom Nj\Delta^jc_0$, la fórmula de Newton. Tomando esperanza, $E[c_N]=\sum_j\Delta^jc_0\,E\binom Nj=\sum_j\Delta^jc_0\,S_j$. Para $c_m=\mathbf 1\{m\ge k\}$, $\Delta^jc_0=\sum_{m=k}^{j}(-1)^{j-m}\binom jm=0$ si $j<k$. Si $j\ge k$, como $\sum_{m=0}^{j}(-1)^m\binom jm=0$ para $j\ge1$, se tiene $\sum_{m=k}^j(-1)^{j-m}\binom jm=-\sum_{m=0}^{k-1}(-1)^{j-m}\binom jm=(-1)^{j-k}\binom{j-1}{k-1}$, por la identidad $\sum_{m=0}^{k-1}(-1)^m\binom jm=(-1)^{k-1}\binom{j-1}{k-1}$, que sale de $\binom jm=\binom{j-1}{m}+\binom{j-1}{m-1}$ al telescopar. $\blacksquare$
+**Demostración · [Teorema 12.8](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-sn).** Sea $I_J$ el indicador de que ocurren todos los sucesos de $J$. Si ocurren exactamente $N$ sucesos, el número de subconjuntos $J$ de tamaño $j$ cuyos sucesos ocurren todos es $\binom Nj$ (se eligen $j$ de los $N$ que ocurrieron): $\binom Nj=\sum_{|J|=j}I_J$, de donde $E\binom Nj=S_j$. Ahora, con el operador de desplazamiento $\mathcal Ec_m=c_{m+1}$ y la diferencia $\Delta=\mathcal E-1$ (que conmutan), $c_N=\mathcal E^Nc_0=(1+\Delta)^Nc_0=\sum_{j}\binom Nj\Delta^jc_0$, la fórmula de Newton. Tomando esperanza, $E[c_N]=\sum_j\Delta^jc_0\,E\binom Nj=\sum_j\Delta^jc_0\,S_j$. Para $c_m=\mathbf 1\{m\ge k\}$, $\Delta^jc_0=\sum_{m=k}^{j}(-1)^{j-m}\binom jm=0$ si $j<k$. Si $j\ge k$, como $\sum_{m=0}^{j}(-1)^m\binom jm=0$ para $j\ge1$, se tiene $\sum_{m=k}^j(-1)^{j-m}\binom jm=-\sum_{m=0}^{k-1}(-1)^{j-m}\binom jm=(-1)^{j-k}\binom{j-1}{k-1}$, por la identidad $\sum_{m=0}^{k-1}(-1)^m\binom jm=(-1)^{k-1}\binom{j-1}{k-1}$, que sale de $\binom jm=\binom{j-1}{m}+\binom{j-1}{m-1}$ al telescopar.
 
 ∎
 
@@ -6272,7 +6272,7 @@ $$
 
 En particular, ${}_tp_{x_1\cdots x_n}={}_tp_w$ para todo $t$ y $\ddot a_{x_1\cdots x_n}=\ddot a_w$.
 
-**Demostración · [Teorema 12.10](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-gomp).** Por el [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj) (extendido a $n$ vidas), $\mu_{x_1\cdots x_n}(t)=\sum_iBc^{x_i+t}=B\,c^t\sum_ic^{x_i}=B\,c^t\,c^w=Bc^{w+t}=\mu_{w+t}$. Dos grupos con la misma fuerza de mortalidad en todo $t$ tienen la misma supervivencia, porque ${}_tp=\exp(-\int_0^t\mu)$ (cap. 4). Con la misma supervivencia, cualquier renta o seguro del grupo es igual al de la vida $w$. $\blacksquare$
+**Demostración · [Teorema 12.10](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-gomp).** Por el [Teorema 12.3](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-conj) (extendido a $n$ vidas), $\mu_{x_1\cdots x_n}(t)=\sum_iBc^{x_i+t}=B\,c^t\sum_ic^{x_i}=B\,c^t\,c^w=Bc^{w+t}=\mu_{w+t}$. Dos grupos con la misma fuerza de mortalidad en todo $t$ tienen la misma supervivencia, porque ${}_tp=\exp(-\int_0^t\mu)$ (cap. 4). Con la misma supervivencia, cualquier renta o seguro del grupo es igual al de la vida $w$.
 
 ∎
 
@@ -6286,7 +6286,7 @@ $$
 
 El seguro se obtiene de $A_{xy}=1-d\,\ddot a_{xy}$ con el $d$ de la tasa original. Con $n$ vidas, $c^w=\sum c^{x_i}$ y el factor es $e^{-(n-1)At}$.
 
-**Demostración · [Teorema 12.11](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-make).** $\mu_{xy}(t)=\mu_{x+t}+\mu_{y+t}=2A+B\,c^t(c^x+c^y)=2A+Bc^{w+t}=A+(A+Bc^{w+t})=A+\mu_{w+t}$. Integrando de $0$ a $t$, ${}_tp_{xy}=\exp(-At-\int_0^t\mu_{w+s}ds)=e^{-At}\,{}_tp_w$. Entonces $\ddot a_{xy}=\sum_kv^ke^{-Ak}\,{}_kp_w=\sum_k(ve^{-A})^k\,{}_kp_w$, y $ve^{-A}=1/(1+i')$ con $1+i'=(1+i)e^{A}$. $\blacksquare$
+**Demostración · [Teorema 12.11](https://aaramirez.github.io/mate-matematica-actuarial/12-grupos-de-vidas.html#mact12-make).** $\mu_{xy}(t)=\mu_{x+t}+\mu_{y+t}=2A+B\,c^t(c^x+c^y)=2A+Bc^{w+t}=A+(A+Bc^{w+t})=A+\mu_{w+t}$. Integrando de $0$ a $t$, ${}_tp_{xy}=\exp(-At-\int_0^t\mu_{w+s}ds)=e^{-At}\,{}_tp_w$. Entonces $\ddot a_{xy}=\sum_kv^ke^{-Ak}\,{}_kp_w=\sum_k(ve^{-A})^k\,{}_kp_w$, y $ve^{-A}=1/(1+i')$ con $1+i'=(1+i)e^{A}$.
 
 ∎
 
@@ -6662,7 +6662,7 @@ $$
 P(T_x<T_y)=\int_0^\infty P(T_y>t\mid T_x=t)\,f_{T_x}(t)\,dt=\int_0^\infty{}_tp_y\,{}_tp_x\,\mu_{x+t}\,dt .
 $$
 
-El segundo igual usa ${}_tp_x{}_tp_y={}_tp_{xy}$ (cap. 12). Con término cierto, la integral se corta en $n$: ${}_nq^1_{xy}=\int_0^n{}_tp_{xy}\mu_{x+t}\,dt$. $\blacksquare$
+El segundo igual usa ${}_tp_x{}_tp_y={}_tp_{xy}$ (cap. 12). Con término cierto, la integral se corta en $n$: ${}_nq^1_{xy}=\int_0^n{}_tp_{xy}\mu_{x+t}\,dt$.
 
 ∎
 
@@ -6674,7 +6674,7 @@ La probabilidad opuesta sale con el papel de las dos personas cambiado, y juntas
 
 **Proposición 13.4** (alguien muere primero). $q^1_{xy}+q^1_{yx}=1$.
 
-**Demostración · [Proposición 13.4](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-suma).** Se suman las dos integrales: $\int_0^\infty{}_tp_{xy}(\mu_{x+t}+\mu_{y+t})\,dt$. La suma de las fuerzas es la fuerza de la vida conjunta, $\mu_{xy}(t)=\mu_{x+t}+\mu_{y+t}$ (cap. 12), y ${}_tp_{xy}\mu_{xy}(t)=-\frac{d}{dt}{}_tp_{xy}$. Entonces la integral es ${}_0p_{xy}-{}_\infty p_{xy}=1-0=1$. $\blacksquare$
+**Demostración · [Proposición 13.4](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-suma).** Se suman las dos integrales: $\int_0^\infty{}_tp_{xy}(\mu_{x+t}+\mu_{y+t})\,dt$. La suma de las fuerzas es la fuerza de la vida conjunta, $\mu_{xy}(t)=\mu_{x+t}+\mu_{y+t}$ (cap. 12), y ${}_tp_{xy}\mu_{xy}(t)=-\frac{d}{dt}{}_tp_{xy}$. Entonces la integral es ${}_0p_{xy}-{}_\infty p_{xy}=1-0=1$.
 
 ∎
 
@@ -6703,7 +6703,7 @@ Dos extensiones naturales de la contingencia simple: ponerle un **plazo** y suma
 1. ${}_nq^{1}_{xy}+{}_nq^{1}_{yx}+{}_np_{xy}=1$.
 2. Si ${}_nq^{\ 2}_{xy}=P(T_x<T_y\le n)$ es la probabilidad de que $x$ muera primero y $y$ muera segundo, ambos dentro del plazo, entonces ${}_nq^{\ 2}_{xy}={}_nq_y-{}_nq^{1}_{yx}$.
 
-**Demostración · [Proposición 13.5](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-plazo).** (1) Los eventos «$T_x<T_y$ y $T_x\le n$», «$T_y<T_x$ y $T_y\le n$» y «$T_x>n$ y $T_y>n$» son excluyentes (el primero y el segundo no pueden ocurrir a la vez, y el tercero niega que alguien muera en $n$ años) y exhaustivos: si alguien muere dentro de $n$ años, muere primero el que muere antes; si nadie, ambos pasan de $n$. La probabilidad del tercero es ${}_np_x{}_np_y={}_np_{xy}$. (2) El evento «$y$ muere dentro de $n$ años» se parte en «$y$ muere antes que $x$» (probabilidad ${}_nq^1_{yx}$) y «$x$ muere antes que $y$, y $y$ muere dentro de $n$ años», que es $T_x<T_y\le n$. Restando, sale la fórmula. $\blacksquare$
+**Demostración · [Proposición 13.5](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-plazo).** (1) Los eventos «$T_x<T_y$ y $T_x\le n$», «$T_y<T_x$ y $T_y\le n$» y «$T_x>n$ y $T_y>n$» son excluyentes (el primero y el segundo no pueden ocurrir a la vez, y el tercero niega que alguien muera en $n$ años) y exhaustivos: si alguien muere dentro de $n$ años, muere primero el que muere antes; si nadie, ambos pasan de $n$. La probabilidad del tercero es ${}_np_x{}_np_y={}_np_{xy}$. (2) El evento «$y$ muere dentro de $n$ años» se parte en «$y$ muere antes que $x$» (probabilidad ${}_nq^1_{yx}$) y «$x$ muere antes que $y$, y $y$ muere dentro de $n$ años», que es $T_x<T_y\le n$. Restando, sale la fórmula.
 
 ∎
 
@@ -6759,7 +6759,7 @@ $$
 Se hace el cambio de variable $u=B(c^x+c^y)(c^t-1)/\ln c$, que crece de $0$ a $\infty$ y cuyo diferencial es $du=B(c^x+c^y)c^t\,dt$. Entonces ${}_tp_{xy}\mu_{x+t}\,dt=e^{-u}\,\dfrac{Bc^xc^t\,dt}{1}=e^{-u}\,\dfrac{c^x}{c^x+c^y}\,du$, y
 
 $$
-q^1_{xy}=\frac{c^x}{c^x+c^y}\int_0^\infty e^{-u}\,du=\frac{c^x}{c^x+c^y}. \qquad\blacksquare
+q^1_{xy}=\frac{c^x}{c^x+c^y}\int_0^\infty e^{-u}\,du=\frac{c^x}{c^x+c^y}.
 $$
 
 ∎
@@ -6780,7 +6780,7 @@ $$
 \mu_{x+t}=\frac{c^x}{c^x+c^y}\,\mu_{xy}(t)+\Bigl(A-\frac{2Ac^x}{c^x+c^y}\Bigr)=\frac{c^x}{c^x+c^y}\,\mu_{xy}(t)+A\,\frac{c^y-c^x}{c^x+c^y}.
 $$
 
-Al multiplicar por ${}_tp_{xy}$ e integrar, el primer sumando da $\frac{c^x}{c^x+c^y}\int_0^\infty{}_tp_{xy}\mu_{xy}(t)\,dt=\frac{c^x}{c^x+c^y}\cdot1$, porque ${}_tp_{xy}\mu_{xy}(t)$ es la densidad del primer fallecimiento y suma 1; el segundo da $A\frac{c^y-c^x}{c^x+c^y}\int_0^\infty{}_tp_{xy}\,dt$. $\blacksquare$
+Al multiplicar por ${}_tp_{xy}$ e integrar, el primer sumando da $\frac{c^x}{c^x+c^y}\int_0^\infty{}_tp_{xy}\mu_{xy}(t)\,dt=\frac{c^x}{c^x+c^y}\cdot1$, porque ${}_tp_{xy}\mu_{xy}(t)$ es la densidad del primer fallecimiento y suma 1; el segundo da $A\frac{c^y-c^x}{c^x+c^y}\int_0^\infty{}_tp_{xy}\,dt$.
 
 ∎
 
@@ -6814,7 +6814,7 @@ $$
 P(T_x<T_y<T_z)=\int_0^\infty{}_tp_y\,\mu_{y+t}\;{}_tq_x\;{}_tp_z\,dt .\tag{13.7}
 $$
 
-**Demostración · [Teorema 13.8](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-orden).** Se condiciona en el instante $T_y=t$ de la muerte **del medio**, cuya densidad es ${}_tp_y\mu_{y+t}$. En ese instante el orden exige dos cosas: que $x$ ya haya muerto ($T_x<t$, con probabilidad ${}_tq_x=1-{}_tp_x$) y que $z$ todavía viva ($T_z>t$, con probabilidad ${}_tp_z$). Por independencia, las tres se multiplican, y la ley de la probabilidad total (como en [Teorema 13.3](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-integral)) da la integral. $\blacksquare$
+**Demostración · [Teorema 13.8](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-orden).** Se condiciona en el instante $T_y=t$ de la muerte **del medio**, cuya densidad es ${}_tp_y\mu_{y+t}$. En ese instante el orden exige dos cosas: que $x$ ya haya muerto ($T_x<t$, con probabilidad ${}_tq_x=1-{}_tp_x$) y que $z$ todavía viva ($T_z>t$, con probabilidad ${}_tp_z$). Por independencia, las tres se multiplican, y la ley de la probabilidad total (como en [Teorema 13.3](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-integral)) da la integral.
 
 ∎
 
@@ -6868,7 +6868,7 @@ $$
 
 con $\bar A_{xy}$ el seguro que paga al primer fallecimiento y $\bar A_{\overline{xy}}$ el que paga al segundo (el del último sobreviviente, cap. 12).
 
-**Demostración · [Proposición 13.10](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-rel).** (1) El primer fallecimiento es el de $x$ (si $x$ muere antes) o el de $y$: $\bar A_{xy}=\int v^t{}_tp_{xy}(\mu_{x+t}+\mu_{y+t})\,dt$, que es la suma de las dos integrales. (2) La muerte de $x$ ocurre con $y$ vivo (primero) o con $y$ ya muerto (segundo): $\mu_{x+t}\,{}_tp_x=\mu_{x+t}\,{}_tp_x({}_tp_y+{}_tq_y)$, y se integra con $v^t$. (3) El segundo fallecimiento es el de $y$ si $x$ ya murió, o el de $x$ si $y$ ya murió. $\blacksquare$
+**Demostración · [Proposición 13.10](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-rel).** (1) El primer fallecimiento es el de $x$ (si $x$ muere antes) o el de $y$: $\bar A_{xy}=\int v^t{}_tp_{xy}(\mu_{x+t}+\mu_{y+t})\,dt$, que es la suma de las dos integrales. (2) La muerte de $x$ ocurre con $y$ vivo (primero) o con $y$ ya muerto (segundo): $\mu_{x+t}\,{}_tp_x=\mu_{x+t}\,{}_tp_x({}_tp_y+{}_tq_y)$, y se integra con $v^t$. (3) El segundo fallecimiento es el de $y$ si $x$ ya murió, o el de $x$ si $y$ ya murió.
 
 ∎
 
@@ -6890,7 +6890,7 @@ Para la **reserva** (cap. 10) se usa el **método prospectivo** (*prospective me
 
 **Proposición 13.11** (reserva con ambos vivos). ${}_tV=100\,000\,\bar A^1_{x+t:\,y+t}-P\;\ddot a_{x+t:\,y+t}$, con ${}_0V=0$. Si $y$ muere primero, la póliza termina y no hay reserva; si $x$ muere primero, se paga el beneficio.
 
-**Demostración · [Proposición 13.11](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-reserva).** La pérdida futura en $t$, dado que ambos viven, es el valor actual del beneficio menos el de las primas que faltan, y como el contrato es el mismo con las edades $x+t$ y $y+t$, su esperanza es la que dice la fórmula (el mismo argumento prospectivo del cap. 10). En $t=0$, ${}_0V=100\,000\bar A^1_{xy}-P\ddot a_{xy}=0$ por [(13.9)](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#eq:mact13-prima). $\blacksquare$
+**Demostración · [Proposición 13.11](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-reserva).** La pérdida futura en $t$, dado que ambos viven, es el valor actual del beneficio menos el de las primas que faltan, y como el contrato es el mismo con las edades $x+t$ y $y+t$, su esperanza es la que dice la fórmula (el mismo argumento prospectivo del cap. 10). En $t=0$, ${}_0V=100\,000\bar A^1_{xy}-P\ddot a_{xy}=0$ por [(13.9)](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#eq:mact13-prima).
 
 ∎
 
@@ -7147,7 +7147,7 @@ $$
 \ddot a_{x|y}=\ddot a_y-\ddot a_{xy}.\tag{14.2}
 $$
 
-**Demostración · [Teorema 14.3](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-basica).** Para cada $k\ge1$, si $y$ vive en $k$ ($T_y\ge k$), o bien $x$ ya murió ($T_x<k$) o bien sigue vivo ($T_x\ge k$), y no hay otra opción. Por eso $\mathbf 1_{\{T_x<k\le T_y\}}=\mathbf 1_{\{k\le T_y\}}-\mathbf 1_{\{k\le T_x\wedge T_y\}}$, y como el término $k=0$ de las dos rentas es 1 (ambas viven en el origen), se cancela. Se toma la esperanza: $E[\mathbf 1_{\{k\le T_y\}}]={}_kp_y$ y $E[\mathbf 1_{\{k\le T_x\wedge T_y\}}]={}_kp_{xy}$. Entonces $\ddot a_{x|y}=\sum_{k\ge1}v^k({}_kp_y-{}_kp_{xy})=\ddot a_y-\ddot a_{xy}$. $\blacksquare$
+**Demostración · [Teorema 14.3](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-basica).** Para cada $k\ge1$, si $y$ vive en $k$ ($T_y\ge k$), o bien $x$ ya murió ($T_x<k$) o bien sigue vivo ($T_x\ge k$), y no hay otra opción. Por eso $\mathbf 1_{\{T_x<k\le T_y\}}=\mathbf 1_{\{k\le T_y\}}-\mathbf 1_{\{k\le T_x\wedge T_y\}}$, y como el término $k=0$ de las dos rentas es 1 (ambas viven en el origen), se cancela. Se toma la esperanza: $E[\mathbf 1_{\{k\le T_y\}}]={}_kp_y$ y $E[\mathbf 1_{\{k\le T_x\wedge T_y\}}]={}_kp_{xy}$. Entonces $\ddot a_{x|y}=\sum_{k\ge1}v^k({}_kp_y-{}_kp_{xy})=\ddot a_y-\ddot a_{xy}$.
 
 ∎
 
@@ -7201,7 +7201,7 @@ $$
 \ddot a^{(m)}_{x|y}\approx\ddot a_{x|y}+\frac{m^2-1}{12m^2}\,\mu_x.\tag{14.4}
 $$
 
-**Demostración · [Proposición 14.4](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-wool).** Se aplica Woolhouse de dos términos a $\ddot a_y$ y a $\ddot a_{xy}$, cuyas fuerzas de mortalidad son $\mu_y$ y $\mu_{xy}=\mu_x+\mu_y$ (cap. 12): $\ddot a^{(m)}_y\approx\ddot a_y-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_y+\delta)$ y $\ddot a^{(m)}_{xy}\approx\ddot a_{xy}-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_x+\mu_y+\delta)$. Al restar, el adelanto medio $\frac{m-1}{2m}$ y el término de $\delta$ se cancelan y queda $\frac{m^2-1}{12m^2}\bigl[(\mu_x+\mu_y+\delta)-(\mu_y+\delta)\bigr]=\frac{m^2-1}{12m^2}\mu_x$. $\blacksquare$
+**Demostración · [Proposición 14.4](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-wool).** Se aplica Woolhouse de dos términos a $\ddot a_y$ y a $\ddot a_{xy}$, cuyas fuerzas de mortalidad son $\mu_y$ y $\mu_{xy}=\mu_x+\mu_y$ (cap. 12): $\ddot a^{(m)}_y\approx\ddot a_y-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_y+\delta)$ y $\ddot a^{(m)}_{xy}\approx\ddot a_{xy}-\frac{m-1}{2m}-\frac{m^2-1}{12m^2}(\mu_x+\mu_y+\delta)$. Al restar, el adelanto medio $\frac{m-1}{2m}$ y el término de $\delta$ se cancelan y queda $\frac{m^2-1}{12m^2}\bigl[(\mu_x+\mu_y+\delta)-(\mu_y+\delta)\bigr]=\frac{m^2-1}{12m^2}\mu_x$.
 
 ∎
 
@@ -7219,7 +7219,7 @@ $$
 \ddot a_{x|y}=\sum_{k=0}^{\infty}v^{k+1}\;{}_{k|}q_x\;{}_{k+1}p_y\;\ddot a_{y+k+1}.\tag{14.5}
 $$
 
-**Demostración · [Teorema 14.6](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-seguro).** Se condiciona a la muerte de $x$: $Y_{x|y}=\sum_{k\ge0}\mathbf 1_{\{K_x=k\}}\sum_{j\ge0}v^{k+1+j}\,\mathbf 1_{\{T_y\ge k+1+j\}}$, porque si $K_x=k$ los pagos son en $k+1,k+2,\dots$ mientras $y$ viva. Por independencia, $E[\mathbf 1_{\{K_x=k\}}\mathbf 1_{\{T_y\ge k+1+j\}}]={}_{k|}q_x\,{}_{k+1+j}p_y={}_{k|}q_x\,{}_{k+1}p_y\,{}_jp_{y+k+1}$. Sumando sobre $j$, $\sum_jv^j\,{}_jp_{y+k+1}=\ddot a_{y+k+1}$, y queda [(14.5)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-seguro). $\blacksquare$
+**Demostración · [Teorema 14.6](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-seguro).** Se condiciona a la muerte de $x$: $Y_{x|y}=\sum_{k\ge0}\mathbf 1_{\{K_x=k\}}\sum_{j\ge0}v^{k+1+j}\,\mathbf 1_{\{T_y\ge k+1+j\}}$, porque si $K_x=k$ los pagos son en $k+1,k+2,\dots$ mientras $y$ viva. Por independencia, $E[\mathbf 1_{\{K_x=k\}}\mathbf 1_{\{T_y\ge k+1+j\}}]={}_{k|}q_x\,{}_{k+1+j}p_y={}_{k|}q_x\,{}_{k+1}p_y\,{}_jp_{y+k+1}$. Sumando sobre $j$, $\sum_jv^j\,{}_jp_{y+k+1}=\ddot a_{y+k+1}$, y queda [(14.5)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-seguro).
 
 ∎
 
@@ -7366,7 +7366,7 @@ $$
 \ddot a^{\,\mathrm{gar}(n)}_{x|y}=\ddot a_{x|y}+\sum_{k\ge0}v^{k+1}\,{}_{k|}q_x\;{}_{k+1}p_y\sum_{j=0}^{n-1}v^j\,{}_jq_{y+k+1}.\tag{14.7}
 $$
 
-**Demostración · [Proposición 14.8](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-gar).** En [(14.5)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-seguro) se reemplaza $\ddot a_{y+k+1}$ por $\ddot a^{\,\mathrm{gar}(n)}_{y+k+1}=\ddot a_{y+k+1}+\sum_{j<n}v^j\,{}_jq_{y+k+1}$ (cap. 8) y se separa la suma: el primer término da $\ddot a_{x|y}$. $\blacksquare$
+**Demostración · [Proposición 14.8](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-gar).** En [(14.5)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-seguro) se reemplaza $\ddot a_{y+k+1}$ por $\ddot a^{\,\mathrm{gar}(n)}_{y+k+1}=\ddot a_{y+k+1}+\sum_{j<n}v^j\,{}_jq_{y+k+1}$ (cap. 8) y se separa la suma: el primer término da $\ddot a_{x|y}$.
 
 ∎
 
@@ -7384,7 +7384,7 @@ $$
 \ddot a_{xy|z}=\ddot a_z-\ddot a_{xyz},\qquad \ddot a_{\overline{xy}|z}=\ddot a_z-\ddot a_{xz}-\ddot a_{yz}+\ddot a_{xyz}.\tag{14.8}
 $$
 
-**Demostración · [Proposición 14.9](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-tres).** El pago del año $k$ a partir del primer fallecimiento existe si $z$ vive y no viven los dos, $E_k=\{T_z\ge k\}\setminus\{T_x\ge k,T_y\ge k,T_z\ge k\}$, con probabilidad ${}_kp_z-{}_kp_{xyz}$. El del último fallecimiento exige que $x$ e $y$ hayan muerto y $z$ viva: $P=P(T_z\ge k)(1-{}_kp_x)(1-{}_kp_y)={}_kp_z-{}_kp_x{}_kp_z-{}_kp_y{}_kp_z+{}_kp_x{}_kp_y{}_kp_z$, por independencia. Multiplicando por $v^k$ y sumando se obtiene [(14.8)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-tres). $\blacksquare$
+**Demostración · [Proposición 14.9](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-tres).** El pago del año $k$ a partir del primer fallecimiento existe si $z$ vive y no viven los dos, $E_k=\{T_z\ge k\}\setminus\{T_x\ge k,T_y\ge k,T_z\ge k\}$, con probabilidad ${}_kp_z-{}_kp_{xyz}$. El del último fallecimiento exige que $x$ e $y$ hayan muerto y $z$ viva: $P=P(T_z\ge k)(1-{}_kp_x)(1-{}_kp_y)={}_kp_z-{}_kp_x{}_kp_z-{}_kp_y{}_kp_z+{}_kp_x{}_kp_y{}_kp_z$, por independencia. Multiplicando por $v^k$ y sumando se obtiene [(14.8)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-tres).
 
 ∎
 
@@ -7418,7 +7418,7 @@ $$
 \bigl({}_tV^{(2)}+P_1\bigr)(1+i)=p_{x+t}\,p_{y+t}\;{}_{t+1}V^{(2)}+q_{x+t}\,p_{y+t}\;\ddot a_{y+t+1}.\tag{14.11}
 $$
 
-**Demostración · [Proposición 14.10](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-reserva).** Las tres líneas de [(14.10)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-V) son el valor actual actuarial de lo que falta en cada estado: si murió $x$ no quedan primas y los beneficios son la renta de $y$; si murió $y$ no hay nada. En [(14.11)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-rec), el lado izquierdo es la reserva más la prima, capitalizada un año. Al final del año, con probabilidad $p_{x+t}p_{y+t}$ siguen vivos los dos y la reserva es ${}_{t+1}V^{(2)}$; con probabilidad $q_{x+t}p_{y+t}$ murió $x$ y vive $y$, y la reserva es $\ddot a_{y+t+1}$; si murió $y$ (cualquiera de los otros casos) la reserva es cero. La reserva es la esperanza de la reserva del año siguiente, descontada: esta es la recurrencia de Fackler del [cap. 10](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html). $\blacksquare$
+**Demostración · [Proposición 14.10](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#mact14-reserva).** Las tres líneas de [(14.10)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-V) son el valor actual actuarial de lo que falta en cada estado: si murió $x$ no quedan primas y los beneficios son la renta de $y$; si murió $y$ no hay nada. En [(14.11)](https://aaramirez.github.io/mate-matematica-actuarial/14-rentas-reversibles.html#eq:mact14-rec), el lado izquierdo es la reserva más la prima, capitalizada un año. Al final del año, con probabilidad $p_{x+t}p_{y+t}$ siguen vivos los dos y la reserva es ${}_{t+1}V^{(2)}$; con probabilidad $q_{x+t}p_{y+t}$ murió $x$ y vive $y$, y la reserva es $\ddot a_{y+t+1}$; si murió $y$ (cualquiera de los otros casos) la reserva es cero. La reserva es la esperanza de la reserva del año siguiente, descontada: esta es la recurrencia de Fackler del [cap. 10](https://aaramirez.github.io/mate-matematica-actuarial/10-reservas-matematicas.html).
 
 ∎
 
@@ -7620,7 +7620,7 @@ Dos modelos cubren casi toda la práctica. Con la exposición central, las muert
 
 (c) Con $D\sim\operatorname{Poisson}(\mu E)$ se tiene $E[D]=\operatorname{Var}(D)=\mu E$, de donde $E[\hat\mu]=\mu E/E=\mu$ y $\operatorname{Var}(\hat\mu)=\operatorname{Var}(D)/E^2=\mu/E$. La información de Fisher es $I(\mu)=E[-\ell''(\mu)]=E[D]/\mu^2=E/\mu$ y la cota de Cramér-Rao dice que todo estimador insesgado tiene varianza al menos $1/I(\mu)=\mu/E$: la de $\hat\mu$ la alcanza.
 
-(d) $E[D]=nq$ y $\operatorname{Var}(D)=nq(1-q)$ para una binomial; dividir entre $n$ da los dos resultados. $\blacksquare$
+(d) $E[D]=nq$ y $\operatorname{Var}(D)=nq(1-q)$ para una binomial; dividir entre $n$ da los dos resultados.
 
 ∎
 
@@ -7685,7 +7685,7 @@ Es decir, $y=Hu$ con $H=(W+\lambda K^{\top}K)^{-1}W$ (la **matriz sombrero**, *h
 
 **Demostración · [Teorema 15.3](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#mact15-wh).** El criterio es una función cuadrática de $y$: $Q(y)=(y-u)^{\top}W(y-u)+\lambda y^{\top}K^{\top}Ky$. Su gradiente es $2W(y-u)+2\lambda K^{\top}Ky=2\bigl[(W+\lambda K^{\top}K)y-Wu\bigr]$ y su matriz de segundas derivadas es $2(W+\lambda K^{\top}K)$. Para todo $y\neq0$, $y^{\top}(W+\lambda K^{\top}K)y=\sum w_iy_i^2+\lambda\|Ky\|^2\ge\sum w_iy_i^2>0$: la matriz es definida positiva, por lo que $Q$ es estrictamente convexa, tiene un único punto crítico y ese punto es el mínimo. Igualar el gradiente a cero da [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema).
 
-Sea $\mathbf 1$ el vector de unos. Como $K\mathbf 1=0$ (las diferencias de una constante son nulas), $(W+\lambda K^{\top}K)\mathbf 1=W\mathbf 1$, de donde $H\mathbf 1=\mathbf 1$: cada fila suma 1. Si $W=wI$, multiplicar [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema) por $\mathbf 1^{\top}$ da $w\,\mathbf 1^{\top}y+\lambda(K\mathbf 1)^{\top}Ky=w\,\mathbf 1^{\top}u$, o sea $\sum y_i=\sum u_i$. $\blacksquare$
+Sea $\mathbf 1$ el vector de unos. Como $K\mathbf 1=0$ (las diferencias de una constante son nulas), $(W+\lambda K^{\top}K)\mathbf 1=W\mathbf 1$, de donde $H\mathbf 1=\mathbf 1$: cada fila suma 1. Si $W=wI$, multiplicar [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema) por $\mathbf 1^{\top}$ da $w\,\mathbf 1^{\top}y+\lambda(K\mathbf 1)^{\top}Ky=w\,\mathbf 1^{\top}u$, o sea $\sum y_i=\sum u_i$.
 
 ∎
 
@@ -7701,7 +7701,7 @@ $$
 
 **Proposición 15.4** (Whittaker-Henderson de Poisson). Cada paso del método de Newton para maximizar [(15.5)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-poisson) es una graduación de Whittaker-Henderson con pesos $W=\operatorname{diag}(e_x)$ y datos de trabajo $u_x=v_x+(d_x-e_x)/e_x$. En el máximo, $\sum_x(d_x-e_x)=0$: la graduación conserva el total de muertes.
 
-**Demostración · [Proposición 15.4](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#mact15-irls).** El gradiente de $\ell_p$ es $d-e-\lambda K^{\top}Kv$ y su matriz de segundas derivadas es $-(\operatorname{diag}(e)+\lambda K^{\top}K)$, definida negativa. El paso de Newton $v^{+}=v+(\operatorname{diag}(e)+\lambda K^{\top}K)^{-1}(d-e-\lambda K^{\top}Kv)$ equivale a $(\operatorname{diag}(e)+\lambda K^{\top}K)\,v^{+}=\operatorname{diag}(e)\,v+(d-e)=\operatorname{diag}(e)\,u$, con $u=v+(d-e)/e$: el sistema [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema) con $W=\operatorname{diag}(e)$. Para la última afirmación, multiplica el gradiente nulo por $\mathbf 1^{\top}$: $\sum(d_x-e_x)=\lambda\,(K\mathbf 1)^{\top}Kv=0$. $\blacksquare$
+**Demostración · [Proposición 15.4](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#mact15-irls).** El gradiente de $\ell_p$ es $d-e-\lambda K^{\top}Kv$ y su matriz de segundas derivadas es $-(\operatorname{diag}(e)+\lambda K^{\top}K)$, definida negativa. El paso de Newton $v^{+}=v+(\operatorname{diag}(e)+\lambda K^{\top}K)^{-1}(d-e-\lambda K^{\top}Kv)$ equivale a $(\operatorname{diag}(e)+\lambda K^{\top}K)\,v^{+}=\operatorname{diag}(e)\,v+(d-e)=\operatorname{diag}(e)\,u$, con $u=v+(d-e)/e$: el sistema [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema) con $W=\operatorname{diag}(e)$. Para la última afirmación, multiplica el gradiente nulo por $\mathbf 1^{\top}$: $\sum(d_x-e_x)=\lambda\,(K\mathbf 1)^{\top}Kv=0$.
 
 ∎
 
@@ -8164,7 +8164,7 @@ Se estima el modelo ajustando $a_x$, $b_x$ y $k_t$ a la matriz $Y$ de los $\log 
 
 **Teorema 16.3** (el mejor rango 1). Sea $Z$ una matriz real de $T\times X$ con valores singulares $\sigma_j$ y vectores $u_j$, $v_j$ como arriba, y $\sigma_1>\sigma_2$. Entre todos los vectores $u\in\mathbb R^T$, $v\in\mathbb R^X$, la suma de cuadrados $\|Z-uv^{\top}\|_F^2=\sum_{t,x}(Z_{t,x}-u_tv_x)^2$ se minimiza en $u v^\top=\sigma_1u_1v_1^{\top}$. Además, $\|Z\|_F^2=\sum_j\sigma_j^2$ y el error mínimo es $\sum_{j\ge2}\sigma_j^2$.
 
-**Demostración · [Teorema 16.3](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#mact16-svd).** Fija $v$ con $\|v\|=1$ (la escala se absorbe en $u$). Para ese $v$, el $u$ que minimiza $\|Z-uv^\top\|^2$ es el de mínimos cuadrados, $u=Zv$ (cada fila $Z_t$ se aproxima por $u_tv^\top$ con $u_t=Z_tv$). Con él, $\|Z-Zvv^{\top}\|^2=\|Z\|^2-\|Zv\|^2$, porque $vv^\top$ es una proyección. Minimizar el error es entonces **maximizar** $\|Zv\|^2=v^\top Z^\top Zv$ sobre los $v$ unitarios. La matriz $Z^\top Z$ es simétrica con autovalores $\lambda_j=\sigma_j^2$ y autovectores $v_j$; escribiendo $v=\sum_jc_jv_j$ con $\sum c_j^2=1$, queda $v^\top Z^\top Zv=\sum_j\sigma_j^2c_j^2\le\sigma_1^2$, con igualdad si y solo si $v=\pm v_1$ (aquí se usa $\sigma_1>\sigma_2$). Entonces $u=Zv_1=\sigma_1u_1$ y la mejor aproximación es $\sigma_1u_1v_1^\top$. Por último, $\|Z\|_F^2=\operatorname{tr}(Z^\top Z)=\sum_j\sigma_j^2$, y al restar $\sigma_1^2$ queda el error. $\blacksquare$
+**Demostración · [Teorema 16.3](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#mact16-svd).** Fija $v$ con $\|v\|=1$ (la escala se absorbe en $u$). Para ese $v$, el $u$ que minimiza $\|Z-uv^\top\|^2$ es el de mínimos cuadrados, $u=Zv$ (cada fila $Z_t$ se aproxima por $u_tv^\top$ con $u_t=Z_tv$). Con él, $\|Z-Zvv^{\top}\|^2=\|Z\|^2-\|Zv\|^2$, porque $vv^\top$ es una proyección. Minimizar el error es entonces **maximizar** $\|Zv\|^2=v^\top Z^\top Zv$ sobre los $v$ unitarios. La matriz $Z^\top Z$ es simétrica con autovalores $\lambda_j=\sigma_j^2$ y autovectores $v_j$; escribiendo $v=\sum_jc_jv_j$ con $\sum c_j^2=1$, queda $v^\top Z^\top Zv=\sum_j\sigma_j^2c_j^2\le\sigma_1^2$, con igualdad si y solo si $v=\pm v_1$ (aquí se usa $\sigma_1>\sigma_2$). Entonces $u=Zv_1=\sigma_1u_1$ y la mejor aproximación es $\sigma_1u_1v_1^\top$. Por último, $\|Z\|_F^2=\operatorname{tr}(Z^\top Z)=\sum_j\sigma_j^2$, y al restar $\sigma_1^2$ queda el error.
 
 ∎
 
@@ -8202,7 +8202,7 @@ Con $T=55$ años hay $T-1=54$ diferencias.
 
 **Proposición 16.4** (la deriva estimada y el error del pronóstico). (a) El estimador de máxima verosimilitud de $\varphi$ es $\hat\varphi=(k_T-k_1)/(T-1)$ y $\operatorname{Var}(\hat\varphi)=\sigma^2/(T-1)$. (b) Con $\sigma$ conocida, el valor $k_{T+h}$ tiene, dado el pasado, distribución $N\bigl(k_T+h\varphi,\ h\sigma^2\bigr)$, y el error de pronóstico con $\hat\varphi$ en lugar de $\varphi$ tiene varianza $h\sigma^2+h^2\sigma^2/(T-1)$.
 
-**Demostración · [Proposición 16.4](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#mact16-deriva).** (a) Las diferencias $\Delta k_t$ son independientes $N(\varphi,\sigma^2)$. La verosimilitud en $\varphi$ es máxima donde $\sum_t(\Delta k_t-\varphi)^2$ es mínima, es decir, en el promedio $\hat\varphi=\frac1{T-1}\sum_{t=2}^T\Delta k_t$; la suma se telescopa y da $(k_T-k_1)/(T-1)$. Su varianza es $(T-1)\sigma^2/(T-1)^2=\sigma^2/(T-1)$. (b) Por [(16.6)](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#eq:mact16-rw), $k_{T+h}=k_T+h\varphi+\sigma\sum_{j=1}^hZ_{T+j}$, y la suma de $h$ normales independientes es $N(0,h)$. Con $\hat\varphi$ en lugar de $\varphi$, el error de pronóstico es $\sigma\sum_jZ_{T+j}-h(\hat\varphi-\varphi)$: los dos términos son independientes (el primero usa el futuro y el segundo el pasado), de modo que las varianzas suman, $h\sigma^2+h^2\sigma^2/(T-1)$. $\blacksquare$
+**Demostración · [Proposición 16.4](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#mact16-deriva).** (a) Las diferencias $\Delta k_t$ son independientes $N(\varphi,\sigma^2)$. La verosimilitud en $\varphi$ es máxima donde $\sum_t(\Delta k_t-\varphi)^2$ es mínima, es decir, en el promedio $\hat\varphi=\frac1{T-1}\sum_{t=2}^T\Delta k_t$; la suma se telescopa y da $(k_T-k_1)/(T-1)$. Su varianza es $(T-1)\sigma^2/(T-1)^2=\sigma^2/(T-1)$. (b) Por [(16.6)](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#eq:mact16-rw), $k_{T+h}=k_T+h\varphi+\sigma\sum_{j=1}^hZ_{T+j}$, y la suma de $h$ normales independientes es $N(0,h)$. Con $\hat\varphi$ en lugar de $\varphi$, el error de pronóstico es $\sigma\sum_jZ_{T+j}-h(\hat\varphi-\varphi)$: los dos términos son independientes (el primero usa el futuro y el segundo el pasado), de modo que las varianzas suman, $h\sigma^2+h^2\sigma^2/(T-1)$.
 
 ∎
 
@@ -8407,7 +8407,7 @@ $$
 
 Cuando $N\to\infty$, la varianza tiende a $\operatorname{Var}(m(\theta))$, que es cero solo si $m(\theta)$ es constante (no hay riesgo de tendencia).
 
-**Demostración · [Teorema 16.5](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#mact16-trend).** Por la ley de la varianza total, $\operatorname{Var}(\bar Y_N)=\operatorname{Var}\bigl(E[\bar Y_N\mid\theta]\bigr)+E\bigl[\operatorname{Var}(\bar Y_N\mid\theta)\bigr]$. Dado $\theta$, $E[\bar Y_N\mid\theta]=m(\theta)$ porque cada $Y_i$ tiene media $m(\theta)$. Y por independencia condicional, $\operatorname{Var}(\bar Y_N\mid\theta)=\frac1{N^2}\sum_i\operatorname{Var}(Y_i\mid\theta)=v(\theta)/N$. Sustituyendo se obtiene [(16.9)](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#eq:mact16-var). El primer término no depende de $N$; el segundo es $E[v]/N\to0$. Además, la ley de los grandes números condicional da $\bar Y_N\to m(\theta)$ con probabilidad 1: con infinitas vidas se sabe el costo **dado** el escenario, pero no cuál escenario ocurrirá. $\blacksquare$
+**Demostración · [Teorema 16.5](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#mact16-trend).** Por la ley de la varianza total, $\operatorname{Var}(\bar Y_N)=\operatorname{Var}\bigl(E[\bar Y_N\mid\theta]\bigr)+E\bigl[\operatorname{Var}(\bar Y_N\mid\theta)\bigr]$. Dado $\theta$, $E[\bar Y_N\mid\theta]=m(\theta)$ porque cada $Y_i$ tiene media $m(\theta)$. Y por independencia condicional, $\operatorname{Var}(\bar Y_N\mid\theta)=\frac1{N^2}\sum_i\operatorname{Var}(Y_i\mid\theta)=v(\theta)/N$. Sustituyendo se obtiene [(16.9)](https://aaramirez.github.io/mate-matematica-actuarial/16-proyeccion-de-mortalidad.html#eq:mact16-var). El primer término no depende de $N$; el segundo es $E[v]/N\to0$. Además, la ley de los grandes números condicional da $\bar Y_N\to m(\theta)$ con probabilidad 1: con infinitas vidas se sabe el costo **dado** el escenario, pero no cuál escenario ocurrirá.
 
 ∎
 
@@ -8609,7 +8609,7 @@ $$
 
 y $\sum_j{}_tq^{(j)}_x=1-{}_tp^{(\tau)}_x$.
 
-**Demostración · [Teorema 17.5](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-total).** El evento $\{t<T\le t+h\}$ es la unión disjunta de los eventos $\{t<T\le t+h,\ J=j\}$, $j=1,\dots,m$. Entonces $P(t<T\le t+h\mid T>t)=\sum_jP(t<T\le t+h,\ J=j\mid T>t)$; se divide entre $h$ y se pasa al límite $h\to0^+$ (la suma es finita, el límite de la suma es la suma de los límites), lo que da $\mu^{(\tau)}=\sum_j\mu^{(j)}$. La función de permanencia ${}_tp^{(\tau)}_x=P(T>t)$ cumple $\frac{d}{dt}{}_tp^{(\tau)}_x=-\mu^{(\tau)}_{x+t}\,{}_tp^{(\tau)}_x$ con ${}_0p^{(\tau)}_x=1$ (es el argumento del cap. 4), cuya solución es la exponencial. Por último, $P(t<T\le t+dt,\ J=j)={}_tp^{(\tau)}_x\,\mu^{(j)}_{x+t}\,dt$ por la definición [(17.1)](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#eq:mact17-fuerza), y se integra de 0 a $t$. La suma sobre $j$ da $P(T\le t)=1-{}_tp^{(\tau)}_x$. $\blacksquare$
+**Demostración · [Teorema 17.5](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-total).** El evento $\{t<T\le t+h\}$ es la unión disjunta de los eventos $\{t<T\le t+h,\ J=j\}$, $j=1,\dots,m$. Entonces $P(t<T\le t+h\mid T>t)=\sum_jP(t<T\le t+h,\ J=j\mid T>t)$; se divide entre $h$ y se pasa al límite $h\to0^+$ (la suma es finita, el límite de la suma es la suma de los límites), lo que da $\mu^{(\tau)}=\sum_j\mu^{(j)}$. La función de permanencia ${}_tp^{(\tau)}_x=P(T>t)$ cumple $\frac{d}{dt}{}_tp^{(\tau)}_x=-\mu^{(\tau)}_{x+t}\,{}_tp^{(\tau)}_x$ con ${}_0p^{(\tau)}_x=1$ (es el argumento del cap. 4), cuya solución es la exponencial. Por último, $P(t<T\le t+dt,\ J=j)={}_tp^{(\tau)}_x\,\mu^{(j)}_{x+t}\,dt$ por la definición [(17.1)](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#eq:mact17-fuerza), y se integra de 0 a $t$. La suma sobre $j$ da $P(T\le t)=1-{}_tp^{(\tau)}_x$.
 
 ∎
 
@@ -8655,7 +8655,7 @@ Dos relaciones sostienen toda la sección: la permanencia total es el producto d
 
 **Proposición 17.7** (producto de las permanencias y comparación). (a) ${}_tp^{(\tau)}_x=\prod_{j}{}_tp'^{(j)}_x$. (b) $q^{(j)}_x\le q'^{(j)}_x$ para cada $j$. (c) $q^{(\tau)}_x=1-\prod_jp'^{(j)}_x\le\sum_jq'^{(j)}_x$, con igualdad solo si a lo más una causa tiene $q'>0$.
 
-**Demostración · [Proposición 17.7](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-prod).** (a) Por el teorema anterior, ${}_tp^{(\tau)}_x=\exp(-\int\sum_j\mu^{(j)})=\prod_j\exp(-\int\mu^{(j)})=\prod_j{}_tp'^{(j)}_x$. (b) Como cada factor es $\le1$, ${}_sp^{(\tau)}_x=\prod_h{}_sp'^{(h)}_x\le{}_sp'^{(j)}_x$, y entonces $q^{(j)}_x=\int_0^1{}_sp^{(\tau)}_x\mu^{(j)}_{x+s}ds\le\int_0^1{}_sp'^{(j)}_x\mu^{(j)}_{x+s}ds=q'^{(j)}_x$, que es la probabilidad de salir por $j$ con $j$ actuando sola. (c) Se necesita la desigualdad $\prod_{j}(1-a_j)\ge1-\sum_ja_j$ para $a_j\in[0,1]$: para $m=1$ es una igualdad, y si vale para $m$, se multiplica por $1-a_{m+1}\ge0$: $\prod_{j\le m+1}(1-a_j)\ge(1-a_{m+1})(1-S)=1-S-a_{m+1}+a_{m+1}S\ge1-S-a_{m+1}$, con $S=\sum_{j\le m}a_j$. Con $a_j=q'^{(j)}$ se obtiene (c). $\blacksquare$
+**Demostración · [Proposición 17.7](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-prod).** (a) Por el teorema anterior, ${}_tp^{(\tau)}_x=\exp(-\int\sum_j\mu^{(j)})=\prod_j\exp(-\int\mu^{(j)})=\prod_j{}_tp'^{(j)}_x$. (b) Como cada factor es $\le1$, ${}_sp^{(\tau)}_x=\prod_h{}_sp'^{(h)}_x\le{}_sp'^{(j)}_x$, y entonces $q^{(j)}_x=\int_0^1{}_sp^{(\tau)}_x\mu^{(j)}_{x+s}ds\le\int_0^1{}_sp'^{(j)}_x\mu^{(j)}_{x+s}ds=q'^{(j)}_x$, que es la probabilidad de salir por $j$ con $j$ actuando sola. (c) Se necesita la desigualdad $\prod_{j}(1-a_j)\ge1-\sum_ja_j$ para $a_j\in[0,1]$: para $m=1$ es una igualdad, y si vale para $m$, se multiplica por $1-a_{m+1}\ge0$: $\prod_{j\le m+1}(1-a_j)\ge(1-a_{m+1})(1-S)=1-S-a_{m+1}+a_{m+1}S\ge1-S-a_{m+1}$, con $S=\sum_{j\le m}a_j$. Con $a_j=q'^{(j)}$ se obtiene (c).
 
 ∎
 
@@ -8687,7 +8687,7 @@ $$
 
 Con dos causas, $q^{(1)}_x=q'^{(1)}_x\bigl(1-\tfrac12q'^{(2)}_x\bigr)$; con tres, $q^{(1)}_x=q'^{(1)}_x\bigl(1-\tfrac12(q'^{(2)}_x+q'^{(3)}_x)+\tfrac13q'^{(2)}_xq'^{(3)}_x\bigr)$.
 
-**Demostración · [Teorema 17.8](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-udd).** Con distribución uniforme, ${}_sp'^{(h)}_x=1-s\,q'^{(h)}_x$, y la densidad de la causa $j$ en su tabla, ${}_sp'^{(j)}_x\mu^{(j)}_{x+s}=\frac{d}{ds}{}_sq'^{(j)}_x=q'^{(j)}_x$, es constante. Por el teorema, $q^{(j)}_x=\int_0^1{}_sp^{(\tau)}_x\mu^{(j)}_{x+s}ds$ y ${}_sp^{(\tau)}_x=\prod_h{}_sp'^{(h)}_x$ (proposición anterior), de modo que ${}_sp^{(\tau)}_x\mu^{(j)}_{x+s}=\bigl({}_sp'^{(j)}_x\mu^{(j)}_{x+s}\bigr)\prod_{h\ne j}{}_sp'^{(h)}_x=q'^{(j)}_x\prod_{h\ne j}(1-sq'^{(h)}_x)$; se integra de 0 a 1. Con una sola otra causa, $\int_0^1(1-sq')ds=1-q'/2$; con dos, $\int_0^1(1-sa)(1-sb)ds=1-\tfrac{a+b}{2}+\tfrac{ab}{3}$. $\blacksquare$
+**Demostración · [Teorema 17.8](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-udd).** Con distribución uniforme, ${}_sp'^{(h)}_x=1-s\,q'^{(h)}_x$, y la densidad de la causa $j$ en su tabla, ${}_sp'^{(j)}_x\mu^{(j)}_{x+s}=\frac{d}{ds}{}_sq'^{(j)}_x=q'^{(j)}_x$, es constante. Por el teorema, $q^{(j)}_x=\int_0^1{}_sp^{(\tau)}_x\mu^{(j)}_{x+s}ds$ y ${}_sp^{(\tau)}_x=\prod_h{}_sp'^{(h)}_x$ (proposición anterior), de modo que ${}_sp^{(\tau)}_x\mu^{(j)}_{x+s}=\bigl({}_sp'^{(j)}_x\mu^{(j)}_{x+s}\bigr)\prod_{h\ne j}{}_sp'^{(h)}_x=q'^{(j)}_x\prod_{h\ne j}(1-sq'^{(h)}_x)$; se integra de 0 a 1. Con una sola otra causa, $\int_0^1(1-sq')ds=1-q'/2$; con dos, $\int_0^1(1-sa)(1-sb)ds=1-\tfrac{a+b}{2}+\tfrac{ab}{3}$.
 
 ∎
 
@@ -8699,7 +8699,7 @@ $$
 q'^{(j)}_x=1-\bigl(p^{(\tau)}_x\bigr)^{q^{(j)}_x/q^{(\tau)}_x}.\tag{17.6}
 $$
 
-**Demostración · [Proposición 17.9](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-cte).** Con $\mu^{(\tau)}$ constante, ${}_sp^{(\tau)}_x=e^{-\mu^{(\tau)}s}$ y $q^{(j)}_x=\mu^{(j)}\int_0^1e^{-\mu^{(\tau)}s}ds=\mu^{(j)}(1-e^{-\mu^{(\tau)}})/\mu^{(\tau)}$; como $p^{(\tau)}_x=e^{-\mu^{(\tau)}}$, $\mu^{(j)}/\mu^{(\tau)}=\ln p'^{(j)}_x/\ln p^{(\tau)}_x$ (cocientes de logaritmos de la proposición anterior). Para el camino de vuelta: bajo fuerzas constantes, $q^{(j)}_x/q^{(\tau)}_x=\mu^{(j)}/\mu^{(\tau)}$, así que $p'^{(j)}_x=e^{-\mu^{(j)}}=(e^{-\mu^{(\tau)}})^{\mu^{(j)}/\mu^{(\tau)}}=(p^{(\tau)}_x)^{q^{(j)}_x/q^{(\tau)}_x}$. Bajo distribución uniforme en la tabla múltiple, ${}_tq^{(j)}_x=t\,q^{(j)}_x$ implica ${}_tp^{(\tau)}_x=1-t\,q^{(\tau)}_x$ y la fuerza $\mu^{(j)}_{x+t}=q^{(j)}_x/(1-t\,q^{(\tau)}_x)$; entonces ${}_1p'^{(j)}_x=\exp(-\int_0^1\mu^{(j)})=\exp\bigl(\tfrac{q^{(j)}_x}{q^{(\tau)}_x}\ln(1-q^{(\tau)}_x)\bigr)=(p^{(\tau)}_x)^{q^{(j)}_x/q^{(\tau)}_x}$. $\blacksquare$
+**Demostración · [Proposición 17.9](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-cte).** Con $\mu^{(\tau)}$ constante, ${}_sp^{(\tau)}_x=e^{-\mu^{(\tau)}s}$ y $q^{(j)}_x=\mu^{(j)}\int_0^1e^{-\mu^{(\tau)}s}ds=\mu^{(j)}(1-e^{-\mu^{(\tau)}})/\mu^{(\tau)}$; como $p^{(\tau)}_x=e^{-\mu^{(\tau)}}$, $\mu^{(j)}/\mu^{(\tau)}=\ln p'^{(j)}_x/\ln p^{(\tau)}_x$ (cocientes de logaritmos de la proposición anterior). Para el camino de vuelta: bajo fuerzas constantes, $q^{(j)}_x/q^{(\tau)}_x=\mu^{(j)}/\mu^{(\tau)}$, así que $p'^{(j)}_x=e^{-\mu^{(j)}}=(e^{-\mu^{(\tau)}})^{\mu^{(j)}/\mu^{(\tau)}}=(p^{(\tau)}_x)^{q^{(j)}_x/q^{(\tau)}_x}$. Bajo distribución uniforme en la tabla múltiple, ${}_tq^{(j)}_x=t\,q^{(j)}_x$ implica ${}_tp^{(\tau)}_x=1-t\,q^{(\tau)}_x$ y la fuerza $\mu^{(j)}_{x+t}=q^{(j)}_x/(1-t\,q^{(\tau)}_x)$; entonces ${}_1p'^{(j)}_x=\exp(-\int_0^1\mu^{(j)})=\exp\bigl(\tfrac{q^{(j)}_x}{q^{(\tau)}_x}\ln(1-q^{(\tau)}_x)\bigr)=(p^{(\tau)}_x)^{q^{(j)}_x/q^{(\tau)}_x}$.
 
 ∎
 
@@ -8772,7 +8772,7 @@ $$
 
 y, si el único beneficio es la muerte y la caducidad ocurre al final del año, $P=\sum_t\pi_t\,\pi^N_{t+1}$ con $\pi^N_{t+1}=b\,v\,q_{x+t}$ la prima natural y pesos $\pi_t=v^t\,l^{(\tau)}_t/\ddot a^{(\tau)}$ que suman 1.
 
-**Demostración · [Teorema 17.11](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-prima).** La pérdida del asegurador es una variable de $(T,J)$: el beneficio de la causa $J$ descontado a $T$ menos las primas pagadas hasta $T$. Su esperanza es $E[L]=A-P\,\ddot a^{(\tau)}$, porque la prima del año $t$ se paga si la póliza está en vigor al inicio (probabilidad $l^{(\tau)}_t/l^{(\tau)}_0$). Igualar a 0 despeja [(17.9)](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#eq:mact17-P). Si solo se paga la muerte, $A=\sum_tv^{t+1}\,l^{(\tau)}_t\,q_{x+t}\,b/l_0$ (la caducidad al final del año no altera la probabilidad condicional de morir durante el año, $q_{x+t}$), que es $\sum_tv^t\bigl(l^{(\tau)}_t/l_0\bigr)\,\pi^N_{t+1}$; se divide entre $\ddot a^{(\tau)}$. $\blacksquare$
+**Demostración · [Teorema 17.11](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-prima).** La pérdida del asegurador es una variable de $(T,J)$: el beneficio de la causa $J$ descontado a $T$ menos las primas pagadas hasta $T$. Su esperanza es $E[L]=A-P\,\ddot a^{(\tau)}$, porque la prima del año $t$ se paga si la póliza está en vigor al inicio (probabilidad $l^{(\tau)}_t/l^{(\tau)}_0$). Igualar a 0 despeja [(17.9)](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#eq:mact17-P). Si solo se paga la muerte, $A=\sum_tv^{t+1}\,l^{(\tau)}_t\,q_{x+t}\,b/l_0$ (la caducidad al final del año no altera la probabilidad condicional de morir durante el año, $q_{x+t}$), que es $\sum_tv^t\bigl(l^{(\tau)}_t/l_0\bigr)\,\pi^N_{t+1}$; se divide entre $\ddot a^{(\tau)}$.
 
 ∎
 
@@ -8799,7 +8799,7 @@ La última fila no es casualidad.
 
 **Proposición 17.12** (si el rescate es la reserva, la caducidad no cambia la prima ni la reserva). Sea $P_0$ la prima de equivalencia sin caducidad y ${}_tV$ su reserva (cap. 10). Si el rescate pagado al caducar al final del año $t$ es ${}_tV$, entonces la prima de equivalencia con caducidad es $P_0$ y la reserva por póliza en vigor, ${}_tV$, **para cualquier tasa de caducidad** $w_t$.
 
-**Demostración · [Proposición 17.12](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-resc).** La reserva prospectiva por póliza en vigor satisface, hacia atrás, $({}_tV^{(\tau)}+P)(1+i)=b\,q_{x+t}+p_{x+t}\bigl[w_{t+1}\,{}_{t+1}V+(1-w_{t+1})\,{}_{t+1}V^{(\tau)}\bigr]$ (paga $b$ si muere; si sobrevive, caduca con probabilidad $w_{t+1}$ y cobra el rescate, o sigue con su reserva). Con $P=P_0$ y la hipótesis de inducción hacia atrás ${}_{t+1}V^{(\tau)}={}_{t+1}V$ (cierta en $t+1=n$, donde ambas valen 0), el corchete es ${}_{t+1}V\,[w+(1-w)]={}_{t+1}V$, y la ecuación se reduce a la recurrencia de Fackler del cap. 10: $({}_tV+P_0)(1+i)=b\,q+p\,{}_{t+1}V$. Entonces ${}_tV^{(\tau)}={}_tV$ para todo $t$; en $t=0$, ${}_0V=0$, de modo que $P_0$ cumple la equivalencia. $\blacksquare$
+**Demostración · [Proposición 17.12](https://aaramirez.github.io/mate-matematica-actuarial/17-decrementos-multiples.html#mact17-resc).** La reserva prospectiva por póliza en vigor satisface, hacia atrás, $({}_tV^{(\tau)}+P)(1+i)=b\,q_{x+t}+p_{x+t}\bigl[w_{t+1}\,{}_{t+1}V+(1-w_{t+1})\,{}_{t+1}V^{(\tau)}\bigr]$ (paga $b$ si muere; si sobrevive, caduca con probabilidad $w_{t+1}$ y cobra el rescate, o sigue con su reserva). Con $P=P_0$ y la hipótesis de inducción hacia atrás ${}_{t+1}V^{(\tau)}={}_{t+1}V$ (cierta en $t+1=n$, donde ambas valen 0), el corchete es ${}_{t+1}V\,[w+(1-w)]={}_{t+1}V$, y la ecuación se reduce a la recurrencia de Fackler del cap. 10: $({}_tV+P_0)(1+i)=b\,q+p\,{}_{t+1}V$. Entonces ${}_tV^{(\tau)}={}_tV$ para todo $t$; en $t=0$, ${}_0V=0$, de modo que $P_0$ cumple la equivalencia.
 
 ∎
 
@@ -9109,7 +9109,7 @@ $$
 {}_{t+h}p^{ij}_x={}_tp^{ij}_x\bigl(1-\mu^{j\cdot}_{x+t}h\bigr)+\sum_{k\ne j}{}_tp^{ik}_x\,\mu^{kj}_{x+t}\,h+o(h).
 $$
 
-Se resta ${}_tp^{ij}_x$, se divide entre $h$ y se hace $h\to0^+$: queda [(18.3)](https://aaramirez.github.io/mate-matematica-actuarial/18-modelos-multiestado.html#eq:mact18-kolm). La suma de las probabilidades de una fila se conserva: $\sum_j\partial_t\,{}_tp^{ij}_x=\sum_k{}_tp^{ik}_x\sum_j Q_{kj}=0$, porque cada fila de $Q$ suma cero, y como al inicio vale 1, vale 1 siempre. $\blacksquare$
+Se resta ${}_tp^{ij}_x$, se divide entre $h$ y se hace $h\to0^+$: queda [(18.3)](https://aaramirez.github.io/mate-matematica-actuarial/18-modelos-multiestado.html#eq:mact18-kolm). La suma de las probabilidades de una fila se conserva: $\sum_j\partial_t\,{}_tp^{ij}_x=\sum_k{}_tp^{ik}_x\sum_j Q_{kj}=0$, porque cada fila de $Q$ suma cero, y como al inicio vale 1, vale 1 siempre.
 
 ∎
 
@@ -9245,7 +9245,7 @@ $$
 {}_tV^{(i)}=b_i\,h+e^{-\delta h}\Bigl[\bigl(1-\mu^{i\cdot}h\bigr){}_{t+h}V^{(i)}+\sum_{j\ne i}\mu^{ij}h\bigl(b_{ij}+{}_{t+h}V^{(j)}\bigr)\Bigr]+o(h).
 $$
 
-Se desarrolla $e^{-\delta h}=1-\delta h+o(h)$ y ${}_{t+h}V^{(i)}={}_tV^{(i)}+h\,\tfrac{d}{dt}{}_tV^{(i)}+o(h)$, se agrupa lo que multiplica a $h$, se pasa ${}_tV^{(i)}$ al otro lado, se divide entre $h$ y se hace $h\to0^+$. Queda $\tfrac{d}{dt}{}_tV^{(i)}=\delta\,{}_tV^{(i)}-b_i-\sum_{j\ne i}\mu^{ij}\bigl(b_{ij}+{}_tV^{(j)}-{}_tV^{(i)}\bigr)$, porque $\mu^{i\cdot}{}_tV^{(i)}$ del término «no se mueve» se combina con el $\sum_j\mu^{ij}{}_tV^{(i)}$. $\blacksquare$
+Se desarrolla $e^{-\delta h}=1-\delta h+o(h)$ y ${}_{t+h}V^{(i)}={}_tV^{(i)}+h\,\tfrac{d}{dt}{}_tV^{(i)}+o(h)$, se agrupa lo que multiplica a $h$, se pasa ${}_tV^{(i)}$ al otro lado, se divide entre $h$ y se hace $h\to0^+$. Queda $\tfrac{d}{dt}{}_tV^{(i)}=\delta\,{}_tV^{(i)}-b_i-\sum_{j\ne i}\mu^{ij}\bigl(b_{ij}+{}_tV^{(j)}-{}_tV^{(i)}\bigr)$, porque $\mu^{i\cdot}{}_tV^{(i)}$ del término «no se mueve» se combina con el $\sum_j\mu^{ij}{}_tV^{(i)}$.
 
 ∎
 
@@ -9451,7 +9451,7 @@ $$
 \hat\mu^{ij}=\frac{N_{ij}}{R_i},\qquad \widehat{\operatorname{Var}}\bigl(\hat\mu^{ij}\bigr)=\frac{N_{ij}}{R_i^{\,2}}.\tag{18.10}
 $$
 
-**Demostración · [Proposición 18.6](https://aaramirez.github.io/mate-matematica-actuarial/18-modelos-multiestado.html#mact18-mv).** Una persona que está $r$ años en $i$ antes de saltar a $j$ aporta a la verosimilitud la densidad de permanecer $r$ años, $\exp(-\mu^{i\cdot}r)$, por la fuerza del salto, $\mu^{ij}$; una que no ha saltado al final aporta solo $\exp(-\mu^{i\cdot}r)$. Lo propio de varios estados está en el exponente: como $\mu^{i\cdot}=\sum_{j\ne i}\mu^{ij}$, el tiempo $r$ pasado en $i$ resta a cada flecha que sale de $i$, y al multiplicar sobre las personas queda $\prod_{i\ne j}(\mu^{ij})^{N_{ij}}\exp(-\mu^{ij}R_i)$, con $R_i$ la suma de los tiempos pasados en $i$. Cada flecha $i\to j$ aparece en un solo factor, que depende solo de $\mu^{ij}$: se maximizan por separado. Cada una es la verosimilitud del [cap. 15](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html), $\mu^{D}e^{-\mu E}$, cuyo máximo es $D/E$ y cuya varianza estimada es $D/E^2$. $\blacksquare$
+**Demostración · [Proposición 18.6](https://aaramirez.github.io/mate-matematica-actuarial/18-modelos-multiestado.html#mact18-mv).** Una persona que está $r$ años en $i$ antes de saltar a $j$ aporta a la verosimilitud la densidad de permanecer $r$ años, $\exp(-\mu^{i\cdot}r)$, por la fuerza del salto, $\mu^{ij}$; una que no ha saltado al final aporta solo $\exp(-\mu^{i\cdot}r)$. Lo propio de varios estados está en el exponente: como $\mu^{i\cdot}=\sum_{j\ne i}\mu^{ij}$, el tiempo $r$ pasado en $i$ resta a cada flecha que sale de $i$, y al multiplicar sobre las personas queda $\prod_{i\ne j}(\mu^{ij})^{N_{ij}}\exp(-\mu^{ij}R_i)$, con $R_i$ la suma de los tiempos pasados en $i$. Cada flecha $i\to j$ aparece en un solo factor, que depende solo de $\mu^{ij}$: se maximizan por separado. Cada una es la verosimilitud del [cap. 15](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html), $\mu^{D}e^{-\mu E}$, cuyo máximo es $D/E$ y cuya varianza estimada es $D/E^2$.
 
 ∎
 
@@ -9692,7 +9692,7 @@ $$
 
 y $AL_{65}=\alpha\,(65-x_0)\,S^F\,\ddot a^{(12)}_{65}$, el valor de la pensión completa.
 
-**Demostración · [Teorema 19.4](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-recurrencia).** Con $t=65-x$ y $m=x-x_0$ años de servicio hoy, $AL_x+NC_x={}_tp^{(\tau)}_x\,v^t\,\alpha S^F\ddot a\,(m+1)$, el valor actual de $m+1$ unidades. A la edad $x+1$ quedan $t-1$ años y $AL_{x+1}={}_{t-1}p^{(\tau)}_{x+1}\,v^{t-1}\,\alpha S^F\ddot a\,(m+1)$: el salario final proyectado es el mismo, porque el salario del año $x$ ya sigue la escala. Como ${}_tp^{(\tau)}_x=p^{(\tau)}_x\,{}_{t-1}p^{(\tau)}_{x+1}$ y $v^t=v\,v^{t-1}$, se obtiene $AL_x+NC_x=p^{(\tau)}_x\,v\,AL_{x+1}$, que es la ecuación [(19.6)](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#eq:mact19-rec). Para $x=65$ no hay descuento ni salidas: $AL_{65}$ es el valor de las 30 unidades. $\blacksquare$
+**Demostración · [Teorema 19.4](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-recurrencia).** Con $t=65-x$ y $m=x-x_0$ años de servicio hoy, $AL_x+NC_x={}_tp^{(\tau)}_x\,v^t\,\alpha S^F\ddot a\,(m+1)$, el valor actual de $m+1$ unidades. A la edad $x+1$ quedan $t-1$ años y $AL_{x+1}={}_{t-1}p^{(\tau)}_{x+1}\,v^{t-1}\,\alpha S^F\ddot a\,(m+1)$: el salario final proyectado es el mismo, porque el salario del año $x$ ya sigue la escala. Como ${}_tp^{(\tau)}_x=p^{(\tau)}_x\,{}_{t-1}p^{(\tau)}_{x+1}$ y $v^t=v\,v^{t-1}$, se obtiene $AL_x+NC_x=p^{(\tau)}_x\,v\,AL_{x+1}$, que es la ecuación [(19.6)](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#eq:mact19-rec). Para $x=65$ no hay descuento ni salidas: $AL_{65}$ es el valor de las 30 unidades.
 
 ∎
 
@@ -9704,7 +9704,7 @@ La recurrencia da la identidad $\mathrm{VB}_x=AL_x+\mathrm{VCN}_x$ del método.
 
 **Proposición 19.5** (el valor de los beneficios se reparte exactamente). Con la recurrencia [(19.6)](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#eq:mact19-rec), $\mathrm{VB}_x=AL_x+\mathrm{VCN}_x$ para cada edad $x$.
 
-**Demostración · [Proposición 19.5](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-identidad).** Se multiplica la recurrencia de la edad $y$ por $v^{y-x}\,{}_{y-x}p^{(\tau)}_x$ y se escribe $AL_y+NC_y=v\,p^{(\tau)}_y\,AL_{y+1}$: $v^{y-x}\,{}_{y-x}p^{(\tau)}_x\,NC_y=v^{y+1-x}\,{}_{y+1-x}p^{(\tau)}_x\,AL_{y+1}-v^{y-x}\,{}_{y-x}p^{(\tau)}_x\,AL_y$. Al sumar en $y=x,\dots,64$ los términos se cancelan de a pares (suma telescópica) y queda $\mathrm{VCN}_x=v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,AL_{65}-AL_x$. Pero $v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,AL_{65}$ es el valor actual de la pensión completa, es decir $\mathrm{VB}_x$. $\blacksquare$
+**Demostración · [Proposición 19.5](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-identidad).** Se multiplica la recurrencia de la edad $y$ por $v^{y-x}\,{}_{y-x}p^{(\tau)}_x$ y se escribe $AL_y+NC_y=v\,p^{(\tau)}_y\,AL_{y+1}$: $v^{y-x}\,{}_{y-x}p^{(\tau)}_x\,NC_y=v^{y+1-x}\,{}_{y+1-x}p^{(\tau)}_x\,AL_{y+1}-v^{y-x}\,{}_{y-x}p^{(\tau)}_x\,AL_y$. Al sumar en $y=x,\dots,64$ los términos se cancelan de a pares (suma telescópica) y queda $\mathrm{VCN}_x=v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,AL_{65}-AL_x$. Pero $v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,AL_{65}$ es el valor actual de la pensión completa, es decir $\mathrm{VB}_x$.
 
 ∎
 
@@ -9720,7 +9720,7 @@ con $\mathrm{VS}$ el valor actual de los salarios futuros en servicio. El costo 
 
 **Proposición 19.6** (la edad de entrada cumple la misma recurrencia). Con $AL_x=\mathrm{VB}_x-c\,\mathrm{VS}_x$ y $NC_x=c\,S_x$, vale $(AL_x+NC_x)(1+i)=p^{(\tau)}_x\,AL_{x+1}$, y $AL_x=0$ en la entrada.
 
-**Demostración · [Proposición 19.6](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-een-rec).** $\mathrm{VB}_x=v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,B\ddot a$ y $\mathrm{VB}_x=v\,p^{(\tau)}_x\,\mathrm{VB}_{x+1}$ (mismo argumento que en la demostración anterior, con todo el beneficio). Por otro lado $\mathrm{VS}_x=S_x+v\,p^{(\tau)}_x\,\mathrm{VS}_{x+1}$ separando el primer término de la suma. Entonces $AL_x+c\,S_x=\mathrm{VB}_x-c\,\mathrm{VS}_x+c\,S_x=v\,p^{(\tau)}_x\bigl(\mathrm{VB}_{x+1}-c\,\mathrm{VS}_{x+1}\bigr)=v\,p^{(\tau)}_x\,AL_{x+1}$. En la entrada, $\mathrm{VS}_{x_0}$ y $c$ se definen para que $AL_{x_0}=\mathrm{VB}_{x_0}-c\,\mathrm{VS}_{x_0}=0$. $\blacksquare$
+**Demostración · [Proposición 19.6](https://aaramirez.github.io/mate-matematica-actuarial/19-financiamiento-de-pensiones.html#mact19-een-rec).** $\mathrm{VB}_x=v^{65-x}\,{}_{65-x}p^{(\tau)}_x\,B\ddot a$ y $\mathrm{VB}_x=v\,p^{(\tau)}_x\,\mathrm{VB}_{x+1}$ (mismo argumento que en la demostración anterior, con todo el beneficio). Por otro lado $\mathrm{VS}_x=S_x+v\,p^{(\tau)}_x\,\mathrm{VS}_{x+1}$ separando el primer término de la suma. Entonces $AL_x+c\,S_x=\mathrm{VB}_x-c\,\mathrm{VS}_x+c\,S_x=v\,p^{(\tau)}_x\bigl(\mathrm{VB}_{x+1}-c\,\mathrm{VS}_{x+1}\bigr)=v\,p^{(\tau)}_x\,AL_{x+1}$. En la entrada, $\mathrm{VS}_{x_0}$ y $c$ se definen para que $AL_{x_0}=\mathrm{VB}_{x_0}-c\,\mathrm{VS}_{x_0}=0$.
 
 ∎
 
@@ -10186,7 +10186,7 @@ Si $\mathrm{VA}_0+RA_0>0$ el contrato es oneroso, el CSM es cero y la pérdida $
 
 **Teorema 20.4** (no hay ganancia el primer día). Sea $L_0=\mathrm{VA}_0+RA_0+\mathrm{CSM}_0$ el pasivo del grupo al reconocerlo, antes de los flujos del primer día. Entonces $L_0=\max(0,\mathrm{VA}_0+RA_0)$. En consecuencia, el resultado de reconocer el grupo es **cero** si el grupo no es oneroso, y **una pérdida igual a $\mathrm{VA}_0+RA_0$** si lo es: nunca una ganancia.
 
-**Demostración · [Teorema 20.4](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#mact20-dia1).** Hay dos casos. Si $\mathrm{VA}_0+RA_0\le0$, por [(20.3)](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#eq:mact20-csm0) $\mathrm{CSM}_0=-(\mathrm{VA}_0+RA_0)$ y $L_0=\mathrm{VA}_0+RA_0-(\mathrm{VA}_0+RA_0)=0$: el pasivo inicial es cero y, como el balance cuadra sin tocar el patrimonio, el resultado es cero. Si $\mathrm{VA}_0+RA_0>0$, $\mathrm{CSM}_0=0$ y $L_0=\mathrm{VA}_0+RA_0>0$: el pasivo se reconoce completo y el aumento se carga a resultados, una pérdida de $\mathrm{VA}_0+RA_0$. En ambos casos $L_0\ge0$ y el resultado es $-\max(0,\mathrm{VA}_0+RA_0)\le0$. $\blacksquare$
+**Demostración · [Teorema 20.4](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#mact20-dia1).** Hay dos casos. Si $\mathrm{VA}_0+RA_0\le0$, por [(20.3)](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#eq:mact20-csm0) $\mathrm{CSM}_0=-(\mathrm{VA}_0+RA_0)$ y $L_0=\mathrm{VA}_0+RA_0-(\mathrm{VA}_0+RA_0)=0$: el pasivo inicial es cero y, como el balance cuadra sin tocar el patrimonio, el resultado es cero. Si $\mathrm{VA}_0+RA_0>0$, $\mathrm{CSM}_0=0$ y $L_0=\mathrm{VA}_0+RA_0>0$: el pasivo se reconoce completo y el aumento se carga a resultados, una pérdida de $\mathrm{VA}_0+RA_0$. En ambos casos $L_0\ge0$ y el resultado es $-\max(0,\mathrm{VA}_0+RA_0)\le0$.
 
 ∎
 
@@ -10231,7 +10231,7 @@ $$
 
 **Demostración · [Teorema 20.6](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#mact20-rec).** Sea $A_s=(1+r_0)(\mathrm{CSM}_s+\Delta_s)$ el saldo con ajuste e interés, antes de liberar: el ajuste se mide al inicio del año y el interés corre sobre el saldo ya ajustado. Por B119, $A_s$ se reparte en partes iguales entre las $U_s$ unidades, de modo que cada unidad recibe $A_s/U_s$ y la del año $s$ libera $\mathrm{lib}_s=A_s\,u_s/U_s$. El saldo de cierre es lo que queda: $\mathrm{CSM}_{s+1}=A_s-\mathrm{lib}_s=A_s(1-u_s/U_s)=A_s\,U_{s+1}/U_s$, porque $U_s-u_s=U_{s+1}$. Esto es [(20.4)](https://aaramirez.github.io/mate-matematica-actuarial/20-medicion-niif-17.html#eq:mact20-rec).
 
-Sin cambios, $\mathrm{CSM}_{s+1}/U_{s+1}=(1+r_0)\,\mathrm{CSM}_s/U_s$: el CSM por unidad crece a la tasa $r_0$. Por inducción, $\mathrm{CSM}_s/U_s=(1+r_0)^s \kappa $ y $\mathrm{lib}_s=(1+r_0)\,\mathrm{CSM}_s\,u_s/U_s=\kappa (1+r_0)^{s+1}u_s$. En el último año $U_{n}=0$, luego $\mathrm{CSM}_n=0$. Finalmente $\sum_s v_0^{s+1}\mathrm{lib}_s=\kappa \sum_s u_s=\kappa U_0=\mathrm{CSM}_0$. $\blacksquare$
+Sin cambios, $\mathrm{CSM}_{s+1}/U_{s+1}=(1+r_0)\,\mathrm{CSM}_s/U_s$: el CSM por unidad crece a la tasa $r_0$. Por inducción, $\mathrm{CSM}_s/U_s=(1+r_0)^s \kappa $ y $\mathrm{lib}_s=(1+r_0)\,\mathrm{CSM}_s\,u_s/U_s=\kappa (1+r_0)^{s+1}u_s$. En el último año $U_{n}=0$, luego $\mathrm{CSM}_n=0$. Finalmente $\sum_s v_0^{s+1}\mathrm{lib}_s=\kappa \sum_s u_s=\kappa U_0=\mathrm{CSM}_0$.
 
 ∎
 
@@ -10603,7 +10603,7 @@ $$
 
 Además, $I=\int_t^{t+h}r_s\,ds$ es normal conjunta con $r_{t+h}$ y con $\Delta W=W_{t+h}-W_t$, y $I=bh+(r_t-b)\dfrac{1-e^{-ah}}{a}+\dfrac{\sigma\,\Delta W-X}{a}$, con $X=\sigma\int_t^{t+h}e^{-a(t+h-s)}dW_s$.
 
-**Demostración · [Proposición 21.3](https://aaramirez.github.io/mate-matematica-actuarial/21-escenarios-economicos-y-model-points.html#mact21-paso).** Por la regla del producto de Itô, $d\bigl(e^{at}(r_t-b)\bigr)=e^{at}\bigl[a(r_t-b)\,dt+dr_t\bigr]=\sigma e^{at}\,dW_t$. Integrando de $t$ a $t+h$ y multiplicando por $e^{-a(t+h)}$: $r_{t+h}-b=(r_t-b)e^{-ah}+X$, con $X=\sigma\int_t^{t+h}e^{-a(t+h-s)}dW_s$. La integral de una función determinista contra $dW$ es normal de media 0 y, por la isometría de Itô, de varianza $\sigma^2\int_0^he^{-2au}du=\sigma^2(1-e^{-2ah})/(2a)$. Para la integral de la tasa, de $r_s-b=(r_t-b)e^{-a(s-t)}+\sigma\int_t^se^{-a(s-u)}dW_u$ se integra en $s$ y se cambia el orden de integración: $\int_t^{t+h}r_s\,ds=bh+(r_t-b)\frac{1-e^{-ah}}{a}+\frac{\sigma}{a}\int_t^{t+h}\bigl(1-e^{-a(t+h-u)}\bigr)dW_u$, que es la expresión de $I$. Como $X$, $\Delta W$ e $I$ son integrales de funciones deterministas contra el mismo $W$, son conjuntamente normales. Por la isometría de Itô, $\operatorname{Var}(\Delta W)=h$ y $\operatorname{Cov}(X,\Delta W)=\sigma\int_0^he^{-au}du=\sigma(1-e^{-ah})/a$. $\blacksquare$
+**Demostración · [Proposición 21.3](https://aaramirez.github.io/mate-matematica-actuarial/21-escenarios-economicos-y-model-points.html#mact21-paso).** Por la regla del producto de Itô, $d\bigl(e^{at}(r_t-b)\bigr)=e^{at}\bigl[a(r_t-b)\,dt+dr_t\bigr]=\sigma e^{at}\,dW_t$. Integrando de $t$ a $t+h$ y multiplicando por $e^{-a(t+h)}$: $r_{t+h}-b=(r_t-b)e^{-ah}+X$, con $X=\sigma\int_t^{t+h}e^{-a(t+h-s)}dW_s$. La integral de una función determinista contra $dW$ es normal de media 0 y, por la isometría de Itô, de varianza $\sigma^2\int_0^he^{-2au}du=\sigma^2(1-e^{-2ah})/(2a)$. Para la integral de la tasa, de $r_s-b=(r_t-b)e^{-a(s-t)}+\sigma\int_t^se^{-a(s-u)}dW_u$ se integra en $s$ y se cambia el orden de integración: $\int_t^{t+h}r_s\,ds=bh+(r_t-b)\frac{1-e^{-ah}}{a}+\frac{\sigma}{a}\int_t^{t+h}\bigl(1-e^{-a(t+h-u)}\bigr)dW_u$, que es la expresión de $I$. Como $X$, $\Delta W$ e $I$ son integrales de funciones deterministas contra el mismo $W$, son conjuntamente normales. Por la isometría de Itô, $\operatorname{Var}(\Delta W)=h$ y $\operatorname{Cov}(X,\Delta W)=\sigma\int_0^he^{-au}du=\sigma(1-e^{-ah})/a$.
 
 ∎
 
@@ -10657,7 +10657,7 @@ $$
 
 En particular $E_Q[D_tS_t]=S_0$.
 
-**Demostración · [Teorema 21.4](https://aaramirez.github.io/mate-matematica-actuarial/21-escenarios-economicos-y-model-points.html#mact21-martingala).** Por la fórmula de Itô, $d\ln S_t=(r_t-\tfrac12\sigma_S^2)\,dt+\sigma_S\,dW^S_t$, de modo que $\ln S_t=\ln S_0+\int_0^tr_s\,ds-\tfrac12\sigma_S^2t+\sigma_SW^S_t$. Como $\ln D_t=-\int_0^tr_s\,ds$, al sumar **la integral de la tasa se cancela** y queda $\ln(D_tS_t)=\ln S_0-\tfrac12\sigma_S^2t+\sigma_SW^S_t$, que es la primera igualdad. Para $s\le t$, $D_tS_t=D_sS_s\exp\bigl(\sigma_S(W^S_t-W^S_s)-\tfrac12\sigma_S^2(t-s)\bigr)$, y el incremento $W^S_t-W^S_s$ es independiente de $\mathcal F_s$ y normal $N(0,t-s)$. Con la función generadora de momentos de una normal, $E[e^{uZ}]=e^{u^2v/2}$ si $Z\sim N(0,v)$, tomando $u=\sigma_S$ y $v=t-s$ se tiene $E\bigl[\exp(\sigma_S(W^S_t-W^S_s))\bigr]=e^{\sigma_S^2(t-s)/2}$, que cancela exactamente el factor $e^{-\sigma_S^2(t-s)/2}$. Luego $E_Q[D_tS_t\mid\mathcal F_s]=D_sS_s$. $\blacksquare$
+**Demostración · [Teorema 21.4](https://aaramirez.github.io/mate-matematica-actuarial/21-escenarios-economicos-y-model-points.html#mact21-martingala).** Por la fórmula de Itô, $d\ln S_t=(r_t-\tfrac12\sigma_S^2)\,dt+\sigma_S\,dW^S_t$, de modo que $\ln S_t=\ln S_0+\int_0^tr_s\,ds-\tfrac12\sigma_S^2t+\sigma_SW^S_t$. Como $\ln D_t=-\int_0^tr_s\,ds$, al sumar **la integral de la tasa se cancela** y queda $\ln(D_tS_t)=\ln S_0-\tfrac12\sigma_S^2t+\sigma_SW^S_t$, que es la primera igualdad. Para $s\le t$, $D_tS_t=D_sS_s\exp\bigl(\sigma_S(W^S_t-W^S_s)-\tfrac12\sigma_S^2(t-s)\bigr)$, y el incremento $W^S_t-W^S_s$ es independiente de $\mathcal F_s$ y normal $N(0,t-s)$. Con la función generadora de momentos de una normal, $E[e^{uZ}]=e^{u^2v/2}$ si $Z\sim N(0,v)$, tomando $u=\sigma_S$ y $v=t-s$ se tiene $E\bigl[\exp(\sigma_S(W^S_t-W^S_s))\bigr]=e^{\sigma_S^2(t-s)/2}$, que cancela exactamente el factor $e^{-\sigma_S^2(t-s)/2}$. Luego $E_Q[D_tS_t\mid\mathcal F_s]=D_sS_s$.
 
 ∎
 
@@ -10726,7 +10726,7 @@ Esta garantía es una opción con $S_t$ lognormal bajo la medida del bono a $t$ 
 
 **Teorema 21.6** (el error de Monte Carlo es $\sigma/\sqrt N$). Sean $X_1,\dots,X_N$ independientes, con la misma esperanza $G$ y varianza $\sigma^2<\infty$. Entonces $\hat G=\bar X$ es insesgado, $\operatorname{Var}(\hat G)=\sigma^2/N$ y, por el teorema central del límite, $\sqrt N(\hat G-G)/\sigma\to N(0,1)$; con $\sigma$ estimada por $s$, $\hat G\pm1{,}96\,s/\sqrt N$ cubre a $G$ con probabilidad cercana a 95 %.
 
-**Demostración · [Teorema 21.6](https://aaramirez.github.io/mate-matematica-actuarial/21-escenarios-economicos-y-model-points.html#mact21-ee).** $E[\hat G]=\frac1N\sum E[X_j]=G$. Por independencia, las covarianzas entre sumandos son cero y $\operatorname{Var}(\hat G)=\frac1{N^2}\sum\operatorname{Var}(X_j)=\frac{N\sigma^2}{N^2}=\frac{\sigma^2}N$. El teorema central del límite da la convergencia a la normal estándar de $\sqrt N(\hat G-G)/\sigma$, y como $s\to\sigma$ casi seguramente (ley de los grandes números), el reemplazo de $\sigma$ por $s$ no cambia el límite (lema de Slutsky). $\blacksquare$
+**Demostración · [Teorema 21.6](https://aaramirez.github.io/mate-matematica-actuarial/21-escenarios-economicos-y-model-points.html#mact21-ee).** $E[\hat G]=\frac1N\sum E[X_j]=G$. Por independencia, las covarianzas entre sumandos son cero y $\operatorname{Var}(\hat G)=\frac1{N^2}\sum\operatorname{Var}(X_j)=\frac{N\sigma^2}{N^2}=\frac{\sigma^2}N$. El teorema central del límite da la convergencia a la normal estándar de $\sqrt N(\hat G-G)/\sigma$, y como $s\to\sigma$ casi seguramente (ley de los grandes números), el reemplazo de $\sigma$ por $s$ no cambia el límite (lema de Slutsky).
 
 ∎
 

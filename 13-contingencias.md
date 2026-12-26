@@ -47,7 +47,7 @@ $$
 P(T_x<T_y)=\int_0^\infty P(T_y>t\mid T_x=t)\,f_{T_x}(t)\,dt=\int_0^\infty{}_tp_y\,{}_tp_x\,\mu_{x+t}\,dt .
 $$
 
-El segundo igual usa ${}_tp_x{}_tp_y={}_tp_{xy}$ (cap. 12). Con término cierto, la integral se corta en $n$: ${}_nq^1_{xy}=\int_0^n{}_tp_{xy}\mu_{x+t}\,dt$. $\blacksquare$
+El segundo igual usa ${}_tp_x{}_tp_y={}_tp_{xy}$ (cap. 12). Con término cierto, la integral se corta en $n$: ${}_nq^1_{xy}=\int_0^n{}_tp_{xy}\mu_{x+t}\,dt$.
 
 ∎
 
@@ -59,7 +59,7 @@ La probabilidad opuesta sale con el papel de las dos personas cambiado, y juntas
 
 **Proposición 13.4** (alguien muere primero). $q^1_{xy}+q^1_{yx}=1$.
 
-**Demostración · [Proposición 13.4](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-suma).** Se suman las dos integrales: $\int_0^\infty{}_tp_{xy}(\mu_{x+t}+\mu_{y+t})\,dt$. La suma de las fuerzas es la fuerza de la vida conjunta, $\mu_{xy}(t)=\mu_{x+t}+\mu_{y+t}$ (cap. 12), y ${}_tp_{xy}\mu_{xy}(t)=-\frac{d}{dt}{}_tp_{xy}$. Entonces la integral es ${}_0p_{xy}-{}_\infty p_{xy}=1-0=1$. $\blacksquare$
+**Demostración · [Proposición 13.4](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-suma).** Se suman las dos integrales: $\int_0^\infty{}_tp_{xy}(\mu_{x+t}+\mu_{y+t})\,dt$. La suma de las fuerzas es la fuerza de la vida conjunta, $\mu_{xy}(t)=\mu_{x+t}+\mu_{y+t}$ (cap. 12), y ${}_tp_{xy}\mu_{xy}(t)=-\frac{d}{dt}{}_tp_{xy}$. Entonces la integral es ${}_0p_{xy}-{}_\infty p_{xy}=1-0=1$.
 
 ∎
 
@@ -88,7 +88,7 @@ Dos extensiones naturales de la contingencia simple: ponerle un **plazo** y suma
 1. ${}_nq^{1}_{xy}+{}_nq^{1}_{yx}+{}_np_{xy}=1$.
 2. Si ${}_nq^{\ 2}_{xy}=P(T_x<T_y\le n)$ es la probabilidad de que $x$ muera primero y $y$ muera segundo, ambos dentro del plazo, entonces ${}_nq^{\ 2}_{xy}={}_nq_y-{}_nq^{1}_{yx}$.
 
-**Demostración · [Proposición 13.5](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-plazo).** (1) Los eventos «$T_x<T_y$ y $T_x\le n$», «$T_y<T_x$ y $T_y\le n$» y «$T_x>n$ y $T_y>n$» son excluyentes (el primero y el segundo no pueden ocurrir a la vez, y el tercero niega que alguien muera en $n$ años) y exhaustivos: si alguien muere dentro de $n$ años, muere primero el que muere antes; si nadie, ambos pasan de $n$. La probabilidad del tercero es ${}_np_x{}_np_y={}_np_{xy}$. (2) El evento «$y$ muere dentro de $n$ años» se parte en «$y$ muere antes que $x$» (probabilidad ${}_nq^1_{yx}$) y «$x$ muere antes que $y$, y $y$ muere dentro de $n$ años», que es $T_x<T_y\le n$. Restando, sale la fórmula. $\blacksquare$
+**Demostración · [Proposición 13.5](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-plazo).** (1) Los eventos «$T_x<T_y$ y $T_x\le n$», «$T_y<T_x$ y $T_y\le n$» y «$T_x>n$ y $T_y>n$» son excluyentes (el primero y el segundo no pueden ocurrir a la vez, y el tercero niega que alguien muera en $n$ años) y exhaustivos: si alguien muere dentro de $n$ años, muere primero el que muere antes; si nadie, ambos pasan de $n$. La probabilidad del tercero es ${}_np_x{}_np_y={}_np_{xy}$. (2) El evento «$y$ muere dentro de $n$ años» se parte en «$y$ muere antes que $x$» (probabilidad ${}_nq^1_{yx}$) y «$x$ muere antes que $y$, y $y$ muere dentro de $n$ años», que es $T_x<T_y\le n$. Restando, sale la fórmula.
 
 ∎
 
@@ -144,7 +144,7 @@ $$
 Se hace el cambio de variable $u=B(c^x+c^y)(c^t-1)/\ln c$, que crece de $0$ a $\infty$ y cuyo diferencial es $du=B(c^x+c^y)c^t\,dt$. Entonces ${}_tp_{xy}\mu_{x+t}\,dt=e^{-u}\,\dfrac{Bc^xc^t\,dt}{1}=e^{-u}\,\dfrac{c^x}{c^x+c^y}\,du$, y
 
 $$
-q^1_{xy}=\frac{c^x}{c^x+c^y}\int_0^\infty e^{-u}\,du=\frac{c^x}{c^x+c^y}. \qquad\blacksquare
+q^1_{xy}=\frac{c^x}{c^x+c^y}\int_0^\infty e^{-u}\,du=\frac{c^x}{c^x+c^y}.
 $$
 
 ∎
@@ -165,7 +165,7 @@ $$
 \mu_{x+t}=\frac{c^x}{c^x+c^y}\,\mu_{xy}(t)+\Bigl(A-\frac{2Ac^x}{c^x+c^y}\Bigr)=\frac{c^x}{c^x+c^y}\,\mu_{xy}(t)+A\,\frac{c^y-c^x}{c^x+c^y}.
 $$
 
-Al multiplicar por ${}_tp_{xy}$ e integrar, el primer sumando da $\frac{c^x}{c^x+c^y}\int_0^\infty{}_tp_{xy}\mu_{xy}(t)\,dt=\frac{c^x}{c^x+c^y}\cdot1$, porque ${}_tp_{xy}\mu_{xy}(t)$ es la densidad del primer fallecimiento y suma 1; el segundo da $A\frac{c^y-c^x}{c^x+c^y}\int_0^\infty{}_tp_{xy}\,dt$. $\blacksquare$
+Al multiplicar por ${}_tp_{xy}$ e integrar, el primer sumando da $\frac{c^x}{c^x+c^y}\int_0^\infty{}_tp_{xy}\mu_{xy}(t)\,dt=\frac{c^x}{c^x+c^y}\cdot1$, porque ${}_tp_{xy}\mu_{xy}(t)$ es la densidad del primer fallecimiento y suma 1; el segundo da $A\frac{c^y-c^x}{c^x+c^y}\int_0^\infty{}_tp_{xy}\,dt$.
 
 ∎
 
@@ -199,7 +199,7 @@ $$
 P(T_x<T_y<T_z)=\int_0^\infty{}_tp_y\,\mu_{y+t}\;{}_tq_x\;{}_tp_z\,dt .\tag{13.7}
 $$
 
-**Demostración · [Teorema 13.8](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-orden).** Se condiciona en el instante $T_y=t$ de la muerte **del medio**, cuya densidad es ${}_tp_y\mu_{y+t}$. En ese instante el orden exige dos cosas: que $x$ ya haya muerto ($T_x<t$, con probabilidad ${}_tq_x=1-{}_tp_x$) y que $z$ todavía viva ($T_z>t$, con probabilidad ${}_tp_z$). Por independencia, las tres se multiplican, y la ley de la probabilidad total (como en [Teorema 13.3](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-integral)) da la integral. $\blacksquare$
+**Demostración · [Teorema 13.8](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-orden).** Se condiciona en el instante $T_y=t$ de la muerte **del medio**, cuya densidad es ${}_tp_y\mu_{y+t}$. En ese instante el orden exige dos cosas: que $x$ ya haya muerto ($T_x<t$, con probabilidad ${}_tq_x=1-{}_tp_x$) y que $z$ todavía viva ($T_z>t$, con probabilidad ${}_tp_z$). Por independencia, las tres se multiplican, y la ley de la probabilidad total (como en [Teorema 13.3](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-integral)) da la integral.
 
 ∎
 
@@ -253,7 +253,7 @@ $$
 
 con $\bar A_{xy}$ el seguro que paga al primer fallecimiento y $\bar A_{\overline{xy}}$ el que paga al segundo (el del último sobreviviente, cap. 12).
 
-**Demostración · [Proposición 13.10](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-rel).** (1) El primer fallecimiento es el de $x$ (si $x$ muere antes) o el de $y$: $\bar A_{xy}=\int v^t{}_tp_{xy}(\mu_{x+t}+\mu_{y+t})\,dt$, que es la suma de las dos integrales. (2) La muerte de $x$ ocurre con $y$ vivo (primero) o con $y$ ya muerto (segundo): $\mu_{x+t}\,{}_tp_x=\mu_{x+t}\,{}_tp_x({}_tp_y+{}_tq_y)$, y se integra con $v^t$. (3) El segundo fallecimiento es el de $y$ si $x$ ya murió, o el de $x$ si $y$ ya murió. $\blacksquare$
+**Demostración · [Proposición 13.10](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-rel).** (1) El primer fallecimiento es el de $x$ (si $x$ muere antes) o el de $y$: $\bar A_{xy}=\int v^t{}_tp_{xy}(\mu_{x+t}+\mu_{y+t})\,dt$, que es la suma de las dos integrales. (2) La muerte de $x$ ocurre con $y$ vivo (primero) o con $y$ ya muerto (segundo): $\mu_{x+t}\,{}_tp_x=\mu_{x+t}\,{}_tp_x({}_tp_y+{}_tq_y)$, y se integra con $v^t$. (3) El segundo fallecimiento es el de $y$ si $x$ ya murió, o el de $x$ si $y$ ya murió.
 
 ∎
 
@@ -275,7 +275,7 @@ Para la **reserva** (cap. 10) se usa el **método prospectivo** (*prospective me
 
 **Proposición 13.11** (reserva con ambos vivos). ${}_tV=100\,000\,\bar A^1_{x+t:\,y+t}-P\;\ddot a_{x+t:\,y+t}$, con ${}_0V=0$. Si $y$ muere primero, la póliza termina y no hay reserva; si $x$ muere primero, se paga el beneficio.
 
-**Demostración · [Proposición 13.11](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-reserva).** La pérdida futura en $t$, dado que ambos viven, es el valor actual del beneficio menos el de las primas que faltan, y como el contrato es el mismo con las edades $x+t$ y $y+t$, su esperanza es la que dice la fórmula (el mismo argumento prospectivo del cap. 10). En $t=0$, ${}_0V=100\,000\bar A^1_{xy}-P\ddot a_{xy}=0$ por [(13.9)](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#eq:mact13-prima). $\blacksquare$
+**Demostración · [Proposición 13.11](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#mact13-reserva).** La pérdida futura en $t$, dado que ambos viven, es el valor actual del beneficio menos el de las primas que faltan, y como el contrato es el mismo con las edades $x+t$ y $y+t$, su esperanza es la que dice la fórmula (el mismo argumento prospectivo del cap. 10). En $t=0$, ${}_0V=100\,000\bar A^1_{xy}-P\ddot a_{xy}=0$ por [(13.9)](https://aaramirez.github.io/mate-matematica-actuarial/13-contingencias.html#eq:mact13-prima).
 
 ∎
 

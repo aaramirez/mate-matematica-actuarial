@@ -59,7 +59,7 @@ $$
 \frac{P(t+1)-P(t)}{E_t}=\underbrace{\frac{B}{E_t}}_{\text{natalidad}}-\underbrace{\frac{D}{E_t}}_{\text{mortalidad}}+\underbrace{\frac{M}{E_t}}_{\text{migración neta}}.\tag{2.3}
 $$
 
-**Demostración · [Proposición 2.3](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-tasas).** Se divide la ecuación [(2.1)](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#eq:mact02-comp) entre $E_t>0$; vale con cualquier denominador positivo, y el curso elige uno según la tasa (ver abajo). $\blacksquare$
+**Demostración · [Proposición 2.3](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-tasas).** Se divide la ecuación [(2.1)](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#eq:mact02-comp) entre $E_t>0$; vale con cualquier denominador positivo, y el curso elige uno según la tasa (ver abajo).
 
 ∎
 
@@ -117,7 +117,7 @@ y con edades simples, $\sum_x f_x$.
 
 **Proposición 2.7** (lectura de la TGF). La TGF es el número esperado de hijos de una mujer que viviera todos sus años fértiles con las tasas por edad de un año y no muriera antes de los 50.
 
-**Demostración · [Proposición 2.7](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-tgf-lectura).** Una mujer sin mortalidad pasa un año en cada edad simple $x$ y, en ese año, tiene en promedio $f_x$ hijos (una tasa es nacimientos por mujer-año). Por linealidad de la esperanza, el número esperado de hijos es la suma de $f_x$ de 15 a 49. Si la tasa es constante en cada grupo de cinco años, la suma de cinco edades iguales es $5f_g$. $\blacksquare$
+**Demostración · [Proposición 2.7](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-tgf-lectura).** Una mujer sin mortalidad pasa un año en cada edad simple $x$ y, en ese año, tiene en promedio $f_x$ hijos (una tasa es nacimientos por mujer-año). Por linealidad de la esperanza, el número esperado de hijos es la suma de $f_x$ de 15 a 49. Si la tasa es constante en cada grupo de cinco años, la suma de cinco edades iguales es $5f_g$.
 
 ∎
 
@@ -149,7 +149,7 @@ $$
 
 con $\bar S$ la supervivencia media de las madres.
 
-**Demostración · [Proposición 2.9](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-reemplazo).** Por definición $\text{TBR}=a\cdot\text{TGF}$ y $\bar S=\text{TNR}/\text{TBR}$, luego $\text{TNR}=a\bar S\cdot\text{TGF}$. Si $\bar S$ no cambia (misma forma de las tasas y misma mortalidad), $\text{TNR}=1$ exactamente cuando $\text{TGF}=1/(a\bar S)$. $\blacksquare$
+**Demostración · [Proposición 2.9](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-reemplazo).** Por definición $\text{TBR}=a\cdot\text{TGF}$ y $\bar S=\text{TNR}/\text{TBR}$, luego $\text{TNR}=a\bar S\cdot\text{TGF}$. Si $\bar S$ no cambia (misma forma de las tasas y misma mortalidad), $\text{TNR}=1$ exactamente cuando $\text{TGF}=1/(a\bar S)$.
 
 ∎
 
@@ -165,7 +165,7 @@ $$
 r\approx\frac{\ln R_0}{T}.\tag{2.7}
 $$
 
-**Demostración · [Proposición 2.10](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-r).** Sea $Y$ una variable con densidad $\varphi(y)/R_0$, media $T$ y varianza $\sigma^2$ (la edad de la madre al nacer una hija). La ecuación de Lotka dice $R_0\,E[e^{-rY}]=1$. Al tomar logaritmos, $\ln R_0=-\ln E[e^{-rY}]$, y el desarrollo de los cumulantes da $-\ln E[e^{-rY}]=rT-\tfrac12r^2\sigma^2+O(r^3)$. Si $r$ es pequeña, $\ln R_0\approx rT$. $\blacksquare$
+**Demostración · [Proposición 2.10](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-r).** Sea $Y$ una variable con densidad $\varphi(y)/R_0$, media $T$ y varianza $\sigma^2$ (la edad de la madre al nacer una hija). La ecuación de Lotka dice $R_0\,E[e^{-rY}]=1$. Al tomar logaritmos, $\ln R_0=-\ln E[e^{-rY}]$, y el desarrollo de los cumulantes da $-\ln E[e^{-rY}]=rT-\tfrac12r^2\sigma^2+O(r^3)$. Si $r$ es pequeña, $\ln R_0\approx rT$.
 
 ∎
 
@@ -297,7 +297,7 @@ $$
 \text{TBM}=\frac DE=\sum_g c_g\,m_g,\qquad c_g\ge0,\ \sum_gc_g=1.\tag{2.8}
 $$
 
-**Demostración · [Proposición 2.11](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-promedio).** $D=\sum_gD_g=\sum_gm_gE_g$; se divide entre $E$. $\blacksquare$
+**Demostración · [Proposición 2.11](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-promedio).** $D=\sum_gD_g=\sum_gm_gE_g$; se divide entre $E$.
 
 ∎
 
@@ -317,7 +317,7 @@ Es la tasa bruta que tendría la población si tuviera la composición por edad 
 
 **Proposición 2.13** (propiedades de la estandarización). Sean $A$ y $B$ dos poblaciones con tasas $m^A_g$, $m^B_g$ y composiciones $c^A_g$, $c^B_g$. 1. $\text{TBM}^{\text{est}}$ es un promedio de las tasas específicas: queda entre $\min_gm_g$ y $\max_gm_g$. 2. Si $m^A_g=k\,m^B_g$ en todos los grupos, las tasas estandarizadas están en la razón $k$, sea cual sea el estándar. 3. (Descomposición) $\text{TBM}^A-\text{TBM}^B=\sum_g(c^A_g-c^B_g)\,\bar m_g+\sum_g(m^A_g-m^B_g)\,\bar c_g$, con $\bar m_g=\tfrac12(m^A_g+m^B_g)$ y $\bar c_g=\tfrac12(c^A_g+c^B_g)$: el primer sumando es el **efecto de composición** y el segundo, el **efecto de las tasas**. 4. Si $m^A_g<m^B_g$ en todos los grupos, entonces $\sum_gw_gm^A_g<\sum_gw_gm^B_g$ para todo estándar $w$.
 
-**Demostración · [Proposición 2.13](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-prop-est).** (1) Los $w_g$ son no negativos y suman 1: la suma ponderada de números está entre su mínimo y su máximo. (2) $\sum_gw_gkm^B_g=k\sum_gw_gm^B_g$. (3) Se desarrolla $\sum_g\bigl(c^A_gm^A_g-c^B_gm^B_g\bigr)$ con la identidad $ab-cd=\tfrac12(a-c)(b+d)+\tfrac12(b-d)(a+c)$, que se comprueba abriendo los dos productos: $\tfrac12(ab+ad-cb-cd)+\tfrac12(ab+bc-ad-cd)=ab-cd$. Aplicada con $a=c^A_g$, $b=m^A_g$, $c=c^B_g$ y $d=m^B_g$ y sumada sobre $g$, da la fórmula. (4) Los $w_g$ son no negativos y suman 1, así que alguno es positivo y $\sum_gw_g(m^B_g-m^A_g)>0$. $\blacksquare$
+**Demostración · [Proposición 2.13](https://aaramirez.github.io/mate-matematica-actuarial/02-componentes-del-crecimiento.html#mact02-prop-est).** (1) Los $w_g$ son no negativos y suman 1: la suma ponderada de números está entre su mínimo y su máximo. (2) $\sum_gw_gkm^B_g=k\sum_gw_gm^B_g$. (3) Se desarrolla $\sum_g\bigl(c^A_gm^A_g-c^B_gm^B_g\bigr)$ con la identidad $ab-cd=\tfrac12(a-c)(b+d)+\tfrac12(b-d)(a+c)$, que se comprueba abriendo los dos productos: $\tfrac12(ab+ad-cb-cd)+\tfrac12(ab+bc-ad-cd)=ab-cd$. Aplicada con $a=c^A_g$, $b=m^A_g$, $c=c^B_g$ y $d=m^B_g$ y sumada sobre $g$, da la fórmula. (4) Los $w_g$ son no negativos y suman 1, así que alguno es positivo y $\sum_gw_g(m^B_g-m^A_g)>0$.
 
 ∎
 

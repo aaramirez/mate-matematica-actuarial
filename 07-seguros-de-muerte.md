@@ -59,7 +59,7 @@ $$
 
 con ${}_kp_x\,q_{x+k}={}_{k|}q_x$ la probabilidad de que la muerte ocurra en el año $k+1$.
 
-**Demostración · [Teorema 7.3](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-vaa).** $K=k$ equivale a $k\le T_x<k+1$, de modo que $P(K=k)={}_kp_x-{}_{k+1}p_x={}_kp_x(1-p_{x+k})={}_kp_x\,q_{x+k}$. Como $Z=g(K)$ es función de $K$, que es discreta, $E[Z]=\sum_kg(k)P(K=k)$. $\blacksquare$
+**Demostración · [Teorema 7.3](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-vaa).** $K=k$ equivale a $k\le T_x<k+1$, de modo que $P(K=k)={}_kp_x-{}_{k+1}p_x={}_kp_x(1-p_{x+k})={}_kp_x\,q_{x+k}$. Como $Z=g(K)$ es función de $K$, que es discreta, $E[Z]=\sum_kg(k)P(K=k)$.
 
 ∎
 
@@ -79,7 +79,7 @@ Con la SULT, $A_{35}=0{,}096535$: el vitalicio de 100 000 de Emilia cuesta $9\,6
 
 **Proposición 7.5** (recurrencia de Aₓ). $A_x=v\,q_x+v\,p_x\,A_{x+1}$.
 
-**Demostración · [Proposición 7.5](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-rec).** Se condiciona en el primer año. Si $(x)$ muere en él (probabilidad $q_x$), el pago es 1 al final del año, con valor actual $v$. Si sobrevive ($p_x$), el seguro que queda es el de una persona de $x+1$, que vale $A_{x+1}$ al comenzar el segundo año y $v\,A_{x+1}$ hoy. Se suman los dos casos. $\blacksquare$
+**Demostración · [Proposición 7.5](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-rec).** Se condiciona en el primer año. Si $(x)$ muere en él (probabilidad $q_x$), el pago es 1 al final del año, con valor actual $v$. Si sobrevive ($p_x$), el seguro que queda es el de una persona de $x+1$, que vale $A_{x+1}$ al comenzar el segundo año y $v\,A_{x+1}$ hoy. Se suman los dos casos.
 
 ∎
 
@@ -146,7 +146,7 @@ $$
 \sum_{k\ge m}v^{k+1}{}_kp_xq_{x+k}=v^m{}_mp_x\sum_{j\ge0}v^{j+1}{}_jp_{x+m}q_{x+m+j}={}_mE_x\,A_{x+m},
 $$
 
-con $j=k-m$. $\blacksquare$
+con $j=k-m$.
 
 ∎
 
@@ -195,7 +195,7 @@ $$
 E[v^U]=\int_0^1e^{-\delta s}\,ds=\frac{1-e^{-\delta}}{\delta}=\frac{1-v}{\delta}=\frac{d}{\delta},
 $$
 
-con $d=i/(1+i)=1-v$. Así, $\bar A_x=(1+i)A_x\,d/\delta=(i/\delta)A_x$, porque $(1+i)d=i$. $\blacksquare$
+con $d=i/(1+i)=1-v$. Así, $\bar A_x=(1+i)A_x\,d/\delta=(i/\delta)A_x$, porque $(1+i)d=i$.
 
 ∎
 
@@ -239,7 +239,7 @@ $$
 v^{k+1}{}_kp_xq_{x+k}=\frac{v^{x+k+1}\,d_{x+k}}{v^x\,l_x}=\frac{C_{x+k}}{D_x}.
 $$
 
-Sumando de $k=0$ a infinito sale $M_x/D_x$; sumando solo hasta $n-1$ sale $(M_x-M_{x+n})/D_x$ porque la diferencia de dos sumas hacia atrás deja los términos de $x$ a $x+n-1$. Del dotal, ${}_nE_x=v^n\,l_{x+n}/l_x=v^{x+n}l_{x+n}/(v^xl_x)=D_{x+n}/D_x$. El mixto es la suma de la temporal y el dotal, y el diferido sale de omitir los primeros $m$ términos. $\blacksquare$
+Sumando de $k=0$ a infinito sale $M_x/D_x$; sumando solo hasta $n-1$ sale $(M_x-M_{x+n})/D_x$ porque la diferencia de dos sumas hacia atrás deja los términos de $x$ a $x+n-1$. Del dotal, ${}_nE_x=v^n\,l_{x+n}/l_x=v^{x+n}l_{x+n}/(v^xl_x)=D_{x+n}/D_x$. El mixto es la suma de la temporal y el dotal, y el diferido sale de omitir los primeros $m$ términos.
 
 ∎
 
@@ -269,7 +269,7 @@ $$
 
 y ${}^2A_x$ es el mismo $A_x$ **calculado con la tasa** $i'=2i+i^2$ (con $\delta'=2\delta$).
 
-**Demostración · [Teorema 7.13](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-var).** La fórmula de la varianza es la definición. Como $Z^2=v^{2(K+1)}=(v^2)^{K+1}$, es el valor actual del mismo pago pero con factor de descuento $v^2$, y su esperanza es [(7.3)](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#eq:mact07-ax) con $v^2$ en lugar de $v$. Ese factor corresponde a una tasa $i'$ con $1+i'=(1+i)^2$, es decir, $i'=2i+i^2$. $\blacksquare$
+**Demostración · [Teorema 7.13](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-var).** La fórmula de la varianza es la definición. Como $Z^2=v^{2(K+1)}=(v^2)^{K+1}$, es el valor actual del mismo pago pero con factor de descuento $v^2$, y su esperanza es [(7.3)](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#eq:mact07-ax) con $v^2$ en lugar de $v$. Ese factor corresponde a una tasa $i'$ con $1+i'=(1+i)^2$, es decir, $i'=2i+i^2$.
 
 ∎
 
@@ -426,7 +426,7 @@ Los seguros no son independientes: unos se arman con otros. Las dos relaciones b
 1. $A_{x:\overline{n}|}=A^1_{x:\overline{n}|}+{}_nE_x$ (el mixto es la temporal más el dotal).
 2. $A_x=A^1_{x:\overline{n}|}+{}_nE_x\,A_{x+n}$ (el vitalicio es la temporal más el diferido).
 
-**Demostración · [Proposición 7.14](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-rel).** (1) es la identidad entre las variables $Z_{mixto}=Z_{temporal}+Z_{dotal}$: si la muerte ocurre en los $n$ años solo el primer sumando es distinto de cero, y si no, solo el segundo, y vale $v^n$; se toma esperanza. (2) Se parte la suma [(7.3)](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#eq:mact07-ax) en $k<n$ y $k\ge n$: la primera parte es $A^1_{x:\overline{n}|}$ y la segunda es ${}_{n|}A_x={}_nE_xA_{x+n}$ por [Proposición 7.7](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-dif). $\blacksquare$
+**Demostración · [Proposición 7.14](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-rel).** (1) es la identidad entre las variables $Z_{mixto}=Z_{temporal}+Z_{dotal}$: si la muerte ocurre en los $n$ años solo el primer sumando es distinto de cero, y si no, solo el segundo, y vale $v^n$; se toma esperanza. (2) Se parte la suma [(7.3)](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#eq:mact07-ax) en $k<n$ y $k\ge n$: la primera parte es $A^1_{x:\overline{n}|}$ y la segunda es ${}_{n|}A_x={}_nE_xA_{x+n}$ por [Proposición 7.7](https://aaramirez.github.io/mate-matematica-actuarial/07-seguros-de-muerte.html#mact07-dif).
 
 ∎
 

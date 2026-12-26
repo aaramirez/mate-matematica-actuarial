@@ -39,7 +39,7 @@ $$
 \ddot a_x=E[Y_x]=\sum_{k=0}^{\infty}v^k\,{}_kp_x.\tag{8.2}
 $$
 
-**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-vaa).** El pago del año $k$ se hace si y solo si $(x)$ llega viva al instante $k$, es decir, si $K_x\ge k$. Con el indicador $\mathbf 1_{\{K_x\ge k\}}$ se puede escribir $Y_x=\sum_{k=0}^{\infty}v^k\,\mathbf 1_{\{K_x\ge k\}}$ (para $k>K_x$ el término es cero). La esperanza es lineal y $E[\mathbf 1_{\{K_x\ge k\}}]=P(T_x\ge k)={}_kp_x$, de modo que $E[Y_x]=\sum_kv^k\,{}_kp_x$. $\blacksquare$
+**Demostración · [Proposición 8.3](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-vaa).** El pago del año $k$ se hace si y solo si $(x)$ llega viva al instante $k$, es decir, si $K_x\ge k$. Con el indicador $\mathbf 1_{\{K_x\ge k\}}$ se puede escribir $Y_x=\sum_{k=0}^{\infty}v^k\,\mathbf 1_{\{K_x\ge k\}}$ (para $k>K_x$ el término es cero). La esperanza es lineal y $E[\mathbf 1_{\{K_x\ge k\}}]=P(T_x\ge k)={}_kp_x$, de modo que $E[Y_x]=\sum_kv^k\,{}_kp_x$.
 
 ∎
 
@@ -69,7 +69,7 @@ porque el primer pago de la anticipada, el del instante 0, es seguro y vale 1. C
 
 **Proposición 8.5** (recurrencia de la renta). $\ddot a_x=1+v\,p_x\,\ddot a_{x+1}$.
 
-**Demostración · [Proposición 8.5](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-rec).** Separando el primer término, $\ddot a_x=1+\sum_{k\ge1}v^k\,{}_kp_x$. Como ${}_kp_x=p_x\,{}_{k-1}p_{x+1}$, con $j=k-1$ queda $\sum_{k\ge1}v^k\,{}_kp_x=v\,p_x\sum_{j\ge0}v^j\,{}_jp_{x+1}=v\,p_x\,\ddot a_{x+1}$. $\blacksquare$
+**Demostración · [Proposición 8.5](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-rec).** Separando el primer término, $\ddot a_x=1+\sum_{k\ge1}v^k\,{}_kp_x$. Como ${}_kp_x=p_x\,{}_{k-1}p_{x+1}$, con $j=k-1$ queda $\sum_{k\ge1}v^k\,{}_kp_x=v\,p_x\sum_{j\ge0}v^j\,{}_jp_{x+1}=v\,p_x\,\ddot a_{x+1}$.
 
 ∎
 
@@ -110,7 +110,7 @@ $$
 
 o, lo que es igual, $d\,\ddot a_x+A_x=1$.
 
-**Demostración · [Teorema 8.7](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-A).** De [(8.1)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-Y), $d\,Y_x=1-v^{K_x+1}=1-Z_x$, una igualdad entre variables aleatorias que vale en todo resultado posible. Tomando esperanzas, $d\,E[Y_x]=1-E[Z_x]$, es decir, $d\,\ddot a_x=1-A_x$. $\blacksquare$
+**Demostración · [Teorema 8.7](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-A).** De [(8.1)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-Y), $d\,Y_x=1-v^{K_x+1}=1-Z_x$, una igualdad entre variables aleatorias que vale en todo resultado posible. Tomando esperanzas, $d\,E[Y_x]=1-E[Z_x]$, es decir, $d\,\ddot a_x=1-A_x$.
 
 ∎
 
@@ -168,7 +168,7 @@ $$
 \ddot a^{(m)}_x-\ddot a_x=\Bigl(\frac1{2m}-\frac12\Bigr)f(0)-\Bigl(\frac1{12m^2}-\frac1{12}\Bigr)f'(0)+\cdots=-\frac{m-1}{2m}\,f(0)+\frac{m^2-1}{12m^2}\,f'(0)+\cdots.
 $$
 
-Pero $f(0)=1$ y, como $\dfrac{d}{dt}\,{}_tp_x=-\mu_{x+t}\,{}_tp_x$ y $\dfrac{d}{dt}v^t=-\delta v^t$, $f'(0)=-(\delta+\mu_x)$. Sustituyendo se obtiene [(8.9)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-wool). El término siguiente lleva $f'''(0)$ y el factor $(1-m^{-4})/720$: es de orden 10⁻⁷ a las edades usuales. $\blacksquare$
+Pero $f(0)=1$ y, como $\dfrac{d}{dt}\,{}_tp_x=-\mu_{x+t}\,{}_tp_x$ y $\dfrac{d}{dt}v^t=-\delta v^t$, $f'(0)=-(\delta+\mu_x)$. Sustituyendo se obtiene [(8.9)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-wool). El término siguiente lleva $f'''(0)$ y el factor $(1-m^{-4})/720$: es de orden 10⁻⁷ a las edades usuales.
 
 ∎
 
@@ -302,7 +302,7 @@ $$
 \bar A_x=1-\delta\,\bar a_x.\tag{8.12}
 $$
 
-**Demostración · [Teorema 8.11](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-Abar).** El valor actual de la renta continua es $\bar Y_x=(1-v^{T_x})/\delta$. Despejando, $\delta\bar Y_x=1-v^{T_x}$ en todo resultado posible. Se toman esperanzas: $\delta\,\bar a_x=1-\bar A_x$. $\blacksquare$
+**Demostración · [Teorema 8.11](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-Abar).** El valor actual de la renta continua es $\bar Y_x=(1-v^{T_x})/\delta$. Despejando, $\delta\bar Y_x=1-v^{T_x}$ en todo resultado posible. Se toman esperanzas: $\delta\,\bar a_x=1-\bar A_x$.
 
 ∎
 
@@ -334,7 +334,7 @@ $$
 \ddot a^{\,\mathrm{gar}(n)}_x=\ddot a_x+\sum_{k=0}^{n-1}v^k\,{}_kq_x.\tag{8.15}
 $$
 
-**Demostración · [Proposición 8.13](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-costo).** De [(8.4)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-td), $\ddot a_x=\ddot a_{x:\overline{n}|}+{}_{n|}\ddot a_x$, de modo que ${}_{n|}\ddot a_x=\ddot a_x-\sum_{k=0}^{n-1}v^k\,{}_kp_x$. Además $\ddot a_{\overline{n}|}=\sum_{k=0}^{n-1}v^k$. Sumando, $\ddot a^{\,\mathrm{gar}(n)}_x=\ddot a_x+\sum_{k=0}^{n-1}v^k\bigl(1-{}_kp_x\bigr)=\ddot a_x+\sum_{k=0}^{n-1}v^k\,{}_kq_x$. $\blacksquare$
+**Demostración · [Proposición 8.13](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#mact08-costo).** De [(8.4)](https://aaramirez.github.io/mate-matematica-actuarial/08-rentas-vitalicias.html#eq:mact08-td), $\ddot a_x=\ddot a_{x:\overline{n}|}+{}_{n|}\ddot a_x$, de modo que ${}_{n|}\ddot a_x=\ddot a_x-\sum_{k=0}^{n-1}v^k\,{}_kp_x$. Además $\ddot a_{\overline{n}|}=\sum_{k=0}^{n-1}v^k$. Sumando, $\ddot a^{\,\mathrm{gar}(n)}_x=\ddot a_x+\sum_{k=0}^{n-1}v^k\bigl(1-{}_kp_x\bigr)=\ddot a_x+\sum_{k=0}^{n-1}v^k\,{}_kq_x$.
 
 ∎
 

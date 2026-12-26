@@ -56,7 +56,7 @@ Dos modelos cubren casi toda la práctica. Con la exposición central, las muert
 
 (c) Con $D\sim\operatorname{Poisson}(\mu E)$ se tiene $E[D]=\operatorname{Var}(D)=\mu E$, de donde $E[\hat\mu]=\mu E/E=\mu$ y $\operatorname{Var}(\hat\mu)=\operatorname{Var}(D)/E^2=\mu/E$. La información de Fisher es $I(\mu)=E[-\ell''(\mu)]=E[D]/\mu^2=E/\mu$ y la cota de Cramér-Rao dice que todo estimador insesgado tiene varianza al menos $1/I(\mu)=\mu/E$: la de $\hat\mu$ la alcanza.
 
-(d) $E[D]=nq$ y $\operatorname{Var}(D)=nq(1-q)$ para una binomial; dividir entre $n$ da los dos resultados. $\blacksquare$
+(d) $E[D]=nq$ y $\operatorname{Var}(D)=nq(1-q)$ para una binomial; dividir entre $n$ da los dos resultados.
 
 ∎
 
@@ -121,7 +121,7 @@ Es decir, $y=Hu$ con $H=(W+\lambda K^{\top}K)^{-1}W$ (la **matriz sombrero**, *h
 
 **Demostración · [Teorema 15.3](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#mact15-wh).** El criterio es una función cuadrática de $y$: $Q(y)=(y-u)^{\top}W(y-u)+\lambda y^{\top}K^{\top}Ky$. Su gradiente es $2W(y-u)+2\lambda K^{\top}Ky=2\bigl[(W+\lambda K^{\top}K)y-Wu\bigr]$ y su matriz de segundas derivadas es $2(W+\lambda K^{\top}K)$. Para todo $y\neq0$, $y^{\top}(W+\lambda K^{\top}K)y=\sum w_iy_i^2+\lambda\|Ky\|^2\ge\sum w_iy_i^2>0$: la matriz es definida positiva, por lo que $Q$ es estrictamente convexa, tiene un único punto crítico y ese punto es el mínimo. Igualar el gradiente a cero da [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema).
 
-Sea $\mathbf 1$ el vector de unos. Como $K\mathbf 1=0$ (las diferencias de una constante son nulas), $(W+\lambda K^{\top}K)\mathbf 1=W\mathbf 1$, de donde $H\mathbf 1=\mathbf 1$: cada fila suma 1. Si $W=wI$, multiplicar [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema) por $\mathbf 1^{\top}$ da $w\,\mathbf 1^{\top}y+\lambda(K\mathbf 1)^{\top}Ky=w\,\mathbf 1^{\top}u$, o sea $\sum y_i=\sum u_i$. $\blacksquare$
+Sea $\mathbf 1$ el vector de unos. Como $K\mathbf 1=0$ (las diferencias de una constante son nulas), $(W+\lambda K^{\top}K)\mathbf 1=W\mathbf 1$, de donde $H\mathbf 1=\mathbf 1$: cada fila suma 1. Si $W=wI$, multiplicar [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema) por $\mathbf 1^{\top}$ da $w\,\mathbf 1^{\top}y+\lambda(K\mathbf 1)^{\top}Ky=w\,\mathbf 1^{\top}u$, o sea $\sum y_i=\sum u_i$.
 
 ∎
 
@@ -137,7 +137,7 @@ $$
 
 **Proposición 15.4** (Whittaker-Henderson de Poisson). Cada paso del método de Newton para maximizar [(15.5)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-poisson) es una graduación de Whittaker-Henderson con pesos $W=\operatorname{diag}(e_x)$ y datos de trabajo $u_x=v_x+(d_x-e_x)/e_x$. En el máximo, $\sum_x(d_x-e_x)=0$: la graduación conserva el total de muertes.
 
-**Demostración · [Proposición 15.4](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#mact15-irls).** El gradiente de $\ell_p$ es $d-e-\lambda K^{\top}Kv$ y su matriz de segundas derivadas es $-(\operatorname{diag}(e)+\lambda K^{\top}K)$, definida negativa. El paso de Newton $v^{+}=v+(\operatorname{diag}(e)+\lambda K^{\top}K)^{-1}(d-e-\lambda K^{\top}Kv)$ equivale a $(\operatorname{diag}(e)+\lambda K^{\top}K)\,v^{+}=\operatorname{diag}(e)\,v+(d-e)=\operatorname{diag}(e)\,u$, con $u=v+(d-e)/e$: el sistema [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema) con $W=\operatorname{diag}(e)$. Para la última afirmación, multiplica el gradiente nulo por $\mathbf 1^{\top}$: $\sum(d_x-e_x)=\lambda\,(K\mathbf 1)^{\top}Kv=0$. $\blacksquare$
+**Demostración · [Proposición 15.4](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#mact15-irls).** El gradiente de $\ell_p$ es $d-e-\lambda K^{\top}Kv$ y su matriz de segundas derivadas es $-(\operatorname{diag}(e)+\lambda K^{\top}K)$, definida negativa. El paso de Newton $v^{+}=v+(\operatorname{diag}(e)+\lambda K^{\top}K)^{-1}(d-e-\lambda K^{\top}Kv)$ equivale a $(\operatorname{diag}(e)+\lambda K^{\top}K)\,v^{+}=\operatorname{diag}(e)\,v+(d-e)=\operatorname{diag}(e)\,u$, con $u=v+(d-e)/e$: el sistema [(15.4)](https://aaramirez.github.io/mate-matematica-actuarial/15-graduacion-de-tasas.html#eq:mact15-sistema) con $W=\operatorname{diag}(e)$. Para la última afirmación, multiplica el gradiente nulo por $\mathbf 1^{\top}$: $\sum(d_x-e_x)=\lambda\,(K\mathbf 1)^{\top}Kv=0$.
 
 ∎
 

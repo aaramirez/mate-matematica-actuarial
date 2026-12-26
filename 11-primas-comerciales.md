@@ -59,7 +59,7 @@ $$
 
 Si todos los gastos son cero, $G=b\,A/\ddot a_{x:\overline{n}|}=P$, la prima neta.
 
-**Demostración · [Teorema 11.3](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-g).** En [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv) se pasan al lado izquierdo los términos que llevan $G$: $G\,\ddot a-c_0G-c_rG(\ddot a-1)=bA+e+m\ddot a$. Se saca $G$ como factor común: $G\,[\ddot a-c_0-c_r(\ddot a-1)]=bA+e+m\ddot a$, y se divide. El denominador vale $(1-c_0)+(1-c_r)(\ddot a-1)$, que es positivo porque $c_0$ y $c_r$ son menores que uno y $\ddot a\ge1$. Con gastos nulos queda $G\ddot a=bA$, la prima neta del [cap. 9](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html). $\blacksquare$
+**Demostración · [Teorema 11.3](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-g).** En [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv) se pasan al lado izquierdo los términos que llevan $G$: $G\,\ddot a-c_0G-c_rG(\ddot a-1)=bA+e+m\ddot a$. Se saca $G$ como factor común: $G\,[\ddot a-c_0-c_r(\ddot a-1)]=bA+e+m\ddot a$, y se divide. El denominador vale $(1-c_0)+(1-c_r)(\ddot a-1)$, que es positivo porque $c_0$ y $c_r$ son menores que uno y $\ddot a\ge1$. Con gastos nulos queda $G\ddot a=bA$, la prima neta del [cap. 9](https://aaramirez.github.io/mate-matematica-actuarial/09-primas-netas.html).
 
 ∎
 
@@ -78,7 +78,7 @@ $$
 G-P=\underbrace{\frac{c_0G+e}{\ddot a}}_{\text{adquisición}}+\underbrace{\frac{c_rG(\ddot a-1)}{\ddot a}}_{\text{renovación}}+\underbrace{m}_{\text{administración}}.\tag{11.3}
 $$
 
-**Demostración · [Proposición 11.5](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-reparto).** Se divide [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv) entre $\ddot a$: $G=bA/\ddot a+(c_0G+e)/\ddot a+c_rG(\ddot a-1)/\ddot a+m$. Como $bA/\ddot a=P$, se pasa $P$ al lado izquierdo. $\blacksquare$
+**Demostración · [Proposición 11.5](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-reparto).** Se divide [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv) entre $\ddot a$: $G=bA/\ddot a+(c_0G+e)/\ddot a+c_rG(\ddot a-1)/\ddot a+m$. Como $bA/\ddot a=P$, se pasa $P$ al lado izquierdo.
 
 ∎
 
@@ -137,7 +137,7 @@ $$
 
 **Teorema 11.9** (las tres opciones valen lo mismo). Por el principio de equivalencia, el valor actual de los beneficios de un seguro saldado o prorrogado, sin primas futuras, es igual a $CSV_t$.
 
-**Demostración · [Teorema 11.9](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-equivalencia).** En [(11.5)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-saldado) el valor actual del seguro saldado es $b_t\,A_{x+t:\overline{n-t}|}=CSV_t$ por definición de $b_t$. El valor del prorrogado es $b\,A^1_{x+t:\overline{m}|}+F_t\,{}_mE_{x+t}=b\,A^1_{x+t:\overline{m}|}+CSV_t-b\,A^1_{x+t:\overline{m}|}=CSV_t$. Ninguno cobra primas futuras, de modo que su reserva inmediata es ese mismo valor. $\blacksquare$
+**Demostración · [Teorema 11.9](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-equivalencia).** En [(11.5)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-saldado) el valor actual del seguro saldado es $b_t\,A_{x+t:\overline{n-t}|}=CSV_t$ por definición de $b_t$. El valor del prorrogado es $b\,A^1_{x+t:\overline{m}|}+F_t\,{}_mE_{x+t}=b\,A^1_{x+t:\overline{m}|}+CSV_t-b\,A^1_{x+t:\overline{m}|}=CSV_t$. Ninguno cobra primas futuras, de modo que su reserva inmediata es ese mismo valor.
 
 ∎
 
@@ -194,7 +194,7 @@ $$
 
 En particular ${}_0V^Z=-\alpha$ y ${}_nV^Z={}_nV$.
 
-**Demostración · [Teorema 11.11](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-zil-formula).** Se sustituye $P^Z=P+\alpha/\ddot a_{x:\overline{n}|}$ en [(11.6)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-zillmer): ${}_tV^Z=\bigl[b\,A_{x+t:\overline{n-t}|}-P\,\ddot a_{x+t:\overline{n-t}|}\bigr]-\alpha\,\ddot a_{x+t:\overline{n-t}|}/\ddot a_{x:\overline{n}|}$, y el corchete es la reserva neta ${}_tV$. En $t=0$ la reserva neta es cero y la razón de rentas es 1, de modo que ${}_0V^Z=-\alpha$. En $t=n$ no quedan primas y ${}_nV^Z={}_nV$. $\blacksquare$
+**Demostración · [Teorema 11.11](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-zil-formula).** Se sustituye $P^Z=P+\alpha/\ddot a_{x:\overline{n}|}$ en [(11.6)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-zillmer): ${}_tV^Z=\bigl[b\,A_{x+t:\overline{n-t}|}-P\,\ddot a_{x+t:\overline{n-t}|}\bigr]-\alpha\,\ddot a_{x+t:\overline{n-t}|}/\ddot a_{x:\overline{n}|}$, y el corchete es la reserva neta ${}_tV$. En $t=0$ la reserva neta es cero y la razón de rentas es 1, de modo que ${}_0V^Z=-\alpha$. En $t=n$ no quedan primas y ${}_nV^Z={}_nV$.
 
 ∎
 
@@ -235,7 +235,7 @@ $$
 
 con $\alpha=c_0G+e$: la reserva de Zillmer con $\alpha-c_rG$ en lugar de $\alpha$.
 
-**Demostración · [Proposición 11.12](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-comercial-zillmer).** Cada año futuro cuesta $m+c_rG$ al inicio y trae $G$, de modo que ${}_tV^g=b\,A_{x+t:\overline{n-t}|}-\bigl[G(1-c_r)-m\bigr]\ddot a_{x+t:\overline{n-t}|}$. De [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv): $G\ddot a(1-c_r)-m\ddot a=bA+(c_0-c_r)G+e$, de modo que $G(1-c_r)-m=P+(\alpha-c_rG)/\ddot a$. Se sustituye y queda [(11.7)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-zil) con $\alpha-c_rG$. $\blacksquare$
+**Demostración · [Proposición 11.12](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-comercial-zillmer).** Cada año futuro cuesta $m+c_rG$ al inicio y trae $G$, de modo que ${}_tV^g=b\,A_{x+t:\overline{n-t}|}-\bigl[G(1-c_r)-m\bigr]\ddot a_{x+t:\overline{n-t}|}$. De [(11.1)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-equiv): $G\ddot a(1-c_r)-m\ddot a=bA+(c_0-c_r)G+e$, de modo que $G(1-c_r)-m=P+(\alpha-c_rG)/\ddot a$. Se sustituye y queda [(11.7)](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#eq:mact11-zil) con $\alpha-c_rG$.
 
 ∎
 
@@ -254,7 +254,7 @@ El FPT trata el primer año como un seguro de un año, con lo justo para pagar s
 
 **Proposición 11.14** (reserva de los comisionados y reserva neta). ${}_tV^C={}_tV-(\beta_c-P)\,\ddot a_{x+t:\overline{n-t}|}$, y en el FPT ${}_1V^C=0$.
 
-**Demostración · [Proposición 11.14](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-crvm-formula).** Se restan las dos reservas prospectivas. En el FPT, ${}_1V^C=b\,A_{x+1:\overline{n-1}|}-\beta_c\,\ddot a_{x+1:\overline{n-1}|}=0$ por la definición de $\beta_c$. $\blacksquare$
+**Demostración · [Proposición 11.14](https://aaramirez.github.io/mate-matematica-actuarial/11-primas-comerciales.html#mact11-crvm-formula).** Se restan las dos reservas prospectivas. En el FPT, ${}_1V^C=b\,A_{x+1:\overline{n-1}|}-\beta_c\,\ddot a_{x+1:\overline{n-1}|}=0$ por la definición de $\beta_c$.
 
 ∎
 
